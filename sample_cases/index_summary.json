@@ -1,0 +1,174 @@
+[
+  {
+    "subject_id": 10865278,
+    "markdown_file": "/hpcfs/users/a1866823/project/sample_cases/patient_10865278.md",
+    "json_file": "/hpcfs/users/a1866823/project/sample_cases/patient_10865278.json",
+    "overview": {
+      "gender": "F",
+      "anchor_age": 65,
+      "anchor_year_group": "2011 - 2013",
+      "dod_recorded": false,
+      "total_admissions": 4,
+      "total_icu_stays": 3,
+      "total_cxr_studies_all": 12,
+      "total_cxr_studies_in_visits": 12,
+      "total_ecgs_all": 11,
+      "total_ecgs_in_visits": 8,
+      "primary_archetype": "Heart Failure",
+      "syndrome_tags": [
+        "CAD/ACS",
+        "CKD/Renal",
+        "Diabetes",
+        "Heart Failure"
+      ],
+      "recurring_diagnoses_summary": [
+        "Personal history of malignant neoplasm of breast (4 visits)",
+        "Unspecified essential hypertension (4 visits)",
+        "Unspecified acquired hypothyroidism (4 visits)",
+        "Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled (4 visits)",
+        "Long-term (current) use of insulin (4 visits)",
+        "Restless legs syndrome (RLS) (3 visits)",
+        "Personal history of venous thrombosis and embolism (3 visits)",
+        "Aortocoronary bypass status (3 visits)"
+      ]
+    }
+  },
+  {
+    "subject_id": 11282823,
+    "markdown_file": "/hpcfs/users/a1866823/project/sample_cases/patient_11282823.md",
+    "json_file": "/hpcfs/users/a1866823/project/sample_cases/patient_11282823.json",
+    "overview": {
+      "gender": "M",
+      "anchor_age": 69,
+      "anchor_year_group": "2014 - 2016",
+      "dod_recorded": false,
+      "total_admissions": 4,
+      "total_icu_stays": 2,
+      "total_cxr_studies_all": 9,
+      "total_cxr_studies_in_visits": 9,
+      "total_ecgs_all": 4,
+      "total_ecgs_in_visits": 4,
+      "primary_archetype": "Heart Failure",
+      "syndrome_tags": [
+        "CKD/Renal",
+        "Cirrhosis/Liver",
+        "Diabetes",
+        "Heart Failure"
+      ],
+      "recurring_diagnoses_summary": [
+        "Chronic kidney disease, unspecified (4 visits)",
+        "Alcoholic cirrhosis of liver (4 visits)",
+        "Rheumatoid arthritis (4 visits)",
+        "Long-term (current) use of insulin (4 visits)",
+        "Chronic hepatitis C without mention of hepatic coma (4 visits)",
+        "Congestive heart failure, unspecified (4 visits)",
+        "Other specified disorders of stomach and duodenum (3 visits)",
+        "Asthma, unspecified type, unspecified (3 visits)"
+      ]
+    }
+  },
+  {
+    "subject_id": 11119242,
+    "markdown_file": "/hpcfs/users/a1866823/project/sample_cases/patient_11119242.md",
+    "json_file": "/hpcfs/users/a1866823/project/sample_cases/patient_11119242.json",
+    "overview": {
+      "gender": "M",
+      "anchor_age": 65,
+      "anchor_year_group": "2011 - 2013",
+      "dod_recorded": true,
+      "total_admissions": 5,
+      "total_icu_stays": 2,
+      "total_cxr_studies_all": 12,
+      "total_cxr_studies_in_visits": 9,
+      "total_ecgs_all": 24,
+      "total_ecgs_in_visits": 9,
+      "primary_archetype": "COPD/Resp",
+      "syndrome_tags": [
+        "AFib/Arrhythmia",
+        "COPD/Resp",
+        "Diabetes",
+        "Sepsis"
+      ],
+      "recurring_diagnoses_summary": [
+        "Personal history of tobacco use (5 visits)",
+        "Atrial fibrillation (5 visits)",
+        "Other and unspecified hyperlipidemia (5 visits)",
+        "Unspecified essential hypertension (4 visits)",
+        "Malignant neoplasm of head of pancreas (3 visits)",
+        "Secondary and unspecified malignant neoplasm of intra-abdominal lymph nodes (3 visits)",
+        "Malignant neoplasm of liver, secondary (3 visits)",
+        "Secondary malignant neoplasm of lung (3 visits)"
+      ]
+    }
+  },
+  {
+    "subject_id": 10398209,
+    "markdown_file": "/hpcfs/users/a1866823/project/sample_cases/patient_10398209.md",
+    "json_file": "/hpcfs/users/a1866823/project/sample_cases/patient_10398209.json",
+    "overview": {
+      "gender": "M",
+      "anchor_age": 80,
+      "anchor_year_group": "2014 - 2016",
+      "dod_recorded": false,
+      "total_admissions": 4,
+      "total_icu_stays": 1,
+      "total_cxr_studies_all": 10,
+      "total_cxr_studies_in_visits": 10,
+      "total_ecgs_all": 13,
+      "total_ecgs_in_visits": 12,
+      "primary_archetype": "COPD/Resp",
+      "syndrome_tags": [
+        "AFib/Arrhythmia",
+        "CAD/ACS",
+        "COPD/Resp",
+        "Diabetes"
+      ],
+      "recurring_diagnoses_summary": [
+        "Obesity, unspecified (4 visits)",
+        "Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled (3 visits)",
+        "Atrial fibrillation (3 visits)",
+        "Other and unspecified hyperlipidemia (3 visits)",
+        "Coronary atherosclerosis of native coronary artery (3 visits)",
+        "Obstructive sleep apnea (adult)(pediatric) (2 visits)",
+        "Personal history of tobacco use (2 visits)",
+        "Unspecified essential hypertension (2 visits)"
+      ]
+    }
+  },
+  {
+    "subject_id": 12509843,
+    "markdown_file": "/hpcfs/users/a1866823/project/sample_cases/patient_12509843.md",
+    "json_file": "/hpcfs/users/a1866823/project/sample_cases/patient_12509843.json",
+    "overview": {
+      "gender": "M",
+      "anchor_age": 68,
+      "anchor_year_group": "2011 - 2013",
+      "dod_recorded": false,
+      "total_admissions": 4,
+      "total_icu_stays": 2,
+      "total_cxr_studies_all": 7,
+      "total_cxr_studies_in_visits": 7,
+      "total_ecgs_all": 7,
+      "total_ecgs_in_visits": 7,
+      "primary_archetype": "Heart Failure",
+      "syndrome_tags": [
+        "AFib/Arrhythmia",
+        "CAD/ACS",
+        "CKD/Renal",
+        "Diabetes",
+        "Heart Failure",
+        "Sepsis"
+      ],
+      "recurring_diagnoses_summary": [
+        "Atrial fibrillation (4 visits)",
+        "Unspecified essential hypertension (4 visits)",
+        "Ulcer of heel and midfoot (4 visits)",
+        "Venous (peripheral) insufficiency, unspecified (3 visits)",
+        "Hereditary edema of legs (3 visits)",
+        "Long-term (current) use of insulin (2 visits)",
+        "Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled (2 visits)",
+        "Congestive heart failure, unspecified (2 visits)"
+      ]
+    }
+  }
+]

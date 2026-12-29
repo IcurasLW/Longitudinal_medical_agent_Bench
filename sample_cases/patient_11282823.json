@@ -1,0 +1,1945 @@
+{
+  "subject_id": 11282823,
+  "data_modules_status": {
+    "ehr_core_hosp_icu": true,
+    "mimic_cxr_images_and_txt_reports": true,
+    "mimic_iv_ecg": true,
+    "mimic_iv_note_discharge_csv": false,
+    "mimic_iv_ed_module": false
+  },
+  "patient_overview": {
+    "gender": "M",
+    "anchor_age": 69,
+    "anchor_year_group": "2014 - 2016",
+    "dod_recorded": false,
+    "total_admissions": 4,
+    "total_icu_stays": 2,
+    "total_cxr_studies_all": 9,
+    "total_cxr_studies_in_visits": 9,
+    "total_ecgs_all": 4,
+    "total_ecgs_in_visits": 4,
+    "primary_archetype": "Heart Failure",
+    "syndrome_tags": [
+      "CKD/Renal",
+      "Cirrhosis/Liver",
+      "Diabetes",
+      "Heart Failure"
+    ],
+    "recurring_diagnoses_summary": [
+      "Chronic kidney disease, unspecified (4 visits)",
+      "Alcoholic cirrhosis of liver (4 visits)",
+      "Rheumatoid arthritis (4 visits)",
+      "Long-term (current) use of insulin (4 visits)",
+      "Chronic hepatitis C without mention of hepatic coma (4 visits)",
+      "Congestive heart failure, unspecified (4 visits)",
+      "Other specified disorders of stomach and duodenum (3 visits)",
+      "Asthma, unspecified type, unspecified (3 visits)"
+    ]
+  },
+  "visits": [
+    {
+      "visit_number": 1,
+      "hadm_id": 27413619,
+      "basic_info": {
+        "admittime": "2172-04-01 22:37:00",
+        "dischtime": "2172-04-15 20:00:00",
+        "los_days": 13.89,
+        "days_since_prev_discharge": null,
+        "is_30d_readmission": false,
+        "entered_icu": true,
+        "in_hospital_death": false,
+        "admission_type": "URGENT",
+        "admission_location": "TRANSFER FROM HOSPITAL",
+        "discharge_location": "OTHER FACILITY",
+        "initial_service": "MED",
+        "careunit_trajectory": [
+          "Transplant",
+          "Medical Intensive Care Unit (MICU)",
+          "Transplant"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2172-04-01 22:37:00",
+          "t_cut": "2172-04-02 02:37:00",
+          "t_cut_hours_from_arrival": 4.0,
+          "t_first_escalation": "2172-04-07 12:36:38",
+          "first_escalation_trigger": "ICU admission (Medical Intensive Care Unit (MICU))",
+          "task1a_pre_escalation_eligible": true
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": null,
+          "edouttime": null,
+          "ed_boarding_hours": null,
+          "pre_t_cut_cxr_clinical_indication": null
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [],
+        "prior_visit_discharge_medications": {},
+        "pre_t_cut_initial_labs": [
+          {
+            "biomarker": "Creatinine",
+            "charttime": "2172-04-02 01:45:00",
+            "storetime": "2172-04-02 02:37:00",
+            "hours_from_arrival": 4.0,
+            "value": 3.3,
+            "uom": "mg/dL",
+            "flag": "abnormal",
+            "ref_range": "0.5-1.2",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "BUN",
+            "charttime": "2172-04-02 01:45:00",
+            "storetime": "2172-04-02 02:37:00",
+            "hours_from_arrival": 4.0,
+            "value": 58.0,
+            "uom": "mg/dL",
+            "flag": "abnormal",
+            "ref_range": "6-20",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "Potassium",
+            "charttime": "2172-04-02 01:45:00",
+            "storetime": "2172-04-02 02:37:00",
+            "hours_from_arrival": 4.0,
+            "value": 4.0,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "3.3-5.1",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "Sodium",
+            "charttime": "2172-04-02 01:45:00",
+            "storetime": "2172-04-02 02:37:00",
+            "hours_from_arrival": 4.0,
+            "value": 137.0,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "133-145",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "charttime": "2172-04-02 01:45:00",
+            "storetime": "2172-04-02 02:37:00",
+            "hours_from_arrival": 4.0,
+            "value": 17.0,
+            "uom": "mEq/L",
+            "flag": "abnormal",
+            "ref_range": "22-32",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "charttime": "2172-04-02 01:45:00",
+            "storetime": "2172-04-02 02:12:00",
+            "hours_from_arrival": 3.58,
+            "value": 9.4,
+            "uom": "g/dL",
+            "flag": "abnormal",
+            "ref_range": "14-18",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "WBC",
+            "charttime": "2172-04-02 01:45:00",
+            "storetime": "2172-04-02 02:12:00",
+            "hours_from_arrival": 3.58,
+            "value": 9.1,
+            "uom": "K/uL",
+            "flag": "",
+            "ref_range": "4-11",
+            "delta_vs_prev_visit_discharge": null
+          }
+        ]
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "56581416",
+            "study_time": "2172-04-09 10:06:39",
+            "hours_from_arrival": 179.49,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11282823/s56581416/9ae86def-b49b19ae-50dfca92-9849bc2e-e3e7bf94.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11282823/s56581416.txt",
+            "chexpert_positive": [
+              "Atelectasis",
+              "Edema(?)"
+            ],
+            "indication": "Cirrhosis complicated by ascites and volume overload, evaluate for edema or effusions.",
+            "comparison": "___.",
+            "findings": "AP portable view of the chest. There is bibasilar atelectasis, but no focal consolidation, pleural effusion or pneumothorax. Mild pulmonary vascular congestion. The cardiomediastinal and hilar contours are normal. There are low lung volumes. The right PICC ends in the mid SVC.",
+            "impression": "Bibasilar atelectasis and low lung volumes. Mild pulmonary vascular congestion."
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "47395126",
+            "ecg_time": "2172-04-10 15:15:00",
+            "hours_from_arrival": 208.63,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1128/p11282823/s47395126/47395126",
+            "intervals": {
+              "hr_bpm": 86.1,
+              "rr_ms": 697,
+              "pr_ms": 146,
+              "qrs_ms": 80,
+              "qt_ms": 380,
+              "qtc_bazett_ms": 455.2,
+              "p_axis_deg": 69,
+              "qrs_axis_deg": 29,
+              "t_axis_deg": 37
+            },
+            "machine_reports": [
+              "Sinus rhythm.",
+              "Possible septal infarct - age undetermined",
+              "Generalized low QRS voltages",
+              "Abnormal ECG"
+            ]
+          }
+        ],
+        "icu_stays": [
+          {
+            "stay_id": 30371586,
+            "first_careunit": "Medical Intensive Care Unit (MICU)",
+            "last_careunit": "Medical Intensive Care Unit (MICU)",
+            "intime": "2172-04-07 12:36:38",
+            "outtime": "2172-04-08 17:06:03",
+            "los_days": 1.19,
+            "used_vasopressors": false,
+            "vasopressors": [],
+            "used_mechanical_ventilation": false,
+            "ventilation_procedures": [],
+            "ventilator_modes": [],
+            "vital_extremes": {
+              "Heart Rate": "min=71.0, max=94.0 bpm",
+              "NIBP SBP": "min=123.0, max=161.0 mmHg",
+              "NIBP MAP": "min=73.0, max=138.0 mmHg",
+              "Respiratory Rate": "min=10.0, max=23.0 /min",
+              "SpO2": "min=93.0, max=100.0 %",
+              "Temp (F)": "min=97.7, max=99.1 F"
+            }
+          }
+        ]
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "5712",
+            "icd_version": 9,
+            "long_title": "Alcoholic cirrhosis of liver",
+            "syndrome_tags": [
+              "Cirrhosis/Liver"
+            ]
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "56723",
+            "icd_version": 9,
+            "long_title": "Spontaneous bacterial peritonitis",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "5845",
+            "icd_version": 9,
+            "long_title": "Acute kidney failure with lesion of tubular necrosis",
+            "syndrome_tags": [
+              "CKD/Renal"
+            ]
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "42833",
+            "icd_version": 9,
+            "long_title": "Acute on chronic diastolic heart failure",
+            "syndrome_tags": [
+              "Heart Failure"
+            ]
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "486",
+            "icd_version": 9,
+            "long_title": "Pneumonia, organism unspecified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "53783",
+            "icd_version": 9,
+            "long_title": "Angiodysplasia of stomach and duodenum with hemorrhage",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "4280",
+            "icd_version": 9,
+            "long_title": "Congestive heart failure, unspecified",
+            "syndrome_tags": [
+              "Heart Failure"
+            ]
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "8670",
+            "icd_version": 9,
+            "long_title": "Injury to bladder and urethra, without mention of open wound into cavity",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "2761",
+            "icd_version": 9,
+            "long_title": "Hyposmolality and/or hyponatremia",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "07054",
+            "icd_version": 9,
+            "long_title": "Chronic hepatitis C without mention of hepatic coma",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "chartdate": "2172-04-09",
+            "icd_code": "4443",
+            "long_title": "Endoscopic control of gastric or duodenal bleeding"
+          },
+          {
+            "seq_num": 2,
+            "chartdate": "2172-04-05",
+            "icd_code": "3897",
+            "long_title": "Central venous catheter placement with guidance"
+          }
+        ],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "280",
+          "description": "ALCOHOLIC LIVER DISEASE",
+          "severity": "4",
+          "mortality": "4"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 3.3,
+            "first_time": "2172-04-02 01:45:00",
+            "min": 2.4,
+            "max": 3.3,
+            "last": 2.4,
+            "last_time": "2172-04-15 06:24:00",
+            "n_measurements": 17
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 58.0,
+            "first_time": "2172-04-02 01:45:00",
+            "min": 33.0,
+            "max": 58.0,
+            "last": 33.0,
+            "last_time": "2172-04-15 06:24:00",
+            "n_measurements": 17
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 4.0,
+            "first_time": "2172-04-02 01:45:00",
+            "min": 3.6,
+            "max": 4.4,
+            "last": 4.0,
+            "last_time": "2172-04-15 12:50:00",
+            "n_measurements": 23
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 137.0,
+            "first_time": "2172-04-02 01:45:00",
+            "min": 130.0,
+            "max": 139.0,
+            "last": 135.0,
+            "last_time": "2172-04-15 12:50:00",
+            "n_measurements": 23
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 17.0,
+            "first_time": "2172-04-02 01:45:00",
+            "min": 17.0,
+            "max": 28.0,
+            "last": 24.0,
+            "last_time": "2172-04-15 06:24:00",
+            "n_measurements": 17
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 9.4,
+            "first_time": "2172-04-02 01:45:00",
+            "min": 6.8,
+            "max": 9.4,
+            "last": 7.3,
+            "last_time": "2172-04-15 06:24:00",
+            "n_measurements": 16
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 9.1,
+            "first_time": "2172-04-02 01:45:00",
+            "min": 5.1,
+            "max": 10.5,
+            "last": 5.1,
+            "last_time": "2172-04-15 06:24:00",
+            "n_measurements": 16
+          },
+          {
+            "biomarker": "NT-proBNP",
+            "uom": "pg/mL",
+            "first": 343.0,
+            "first_time": "2172-04-02 05:56:00",
+            "min": 343.0,
+            "max": 343.0,
+            "last": 343.0,
+            "last_time": "2172-04-02 05:56:00",
+            "n_measurements": 1
+          },
+          {
+            "biomarker": "Troponin-T",
+            "uom": "ng/mL",
+            "first": 0.03,
+            "first_time": "2172-04-10 14:31:00",
+            "min": 0.03,
+            "max": 0.03,
+            "last": 0.03,
+            "last_time": "2172-04-10 14:31:00",
+            "n_measurements": 1
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Heparin Flush": "1 mL (IV)",
+          "Heparin": "5000 UNIT (SC)",
+          "Azithromycin": "250 mg (PO/NG)",
+          "CeftriaXONE": "2 gm (IV)",
+          "Ipratropium Bromide Neb": "1 NEB (IH)",
+          "Lactulose": "30 mL (PO/NG)",
+          "Midodrine": "10 mg (PO)",
+          "Tiotropium Bromide": "1 CAP (IH)",
+          "Insulin": "25 UNIT (SC)",
+          "Furosemide": "40 mg (IV)",
+          "Rifaximin": "550 mg (PO/NG)"
+        },
+        "discharge_phase_active_medications": {
+          "Rifaximin": "550 mg (PO/NG)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Ipratropium Bromide Neb": "1 NEB (IH)",
+          "Insulin": "25 UNIT (SC)",
+          "Ciprofloxacin HCl": "250 mg (PO/NG)",
+          "Lactulose": "30 mL (PO/NG)",
+          "Furosemide": "40 mg (IV)",
+          "Heparin Flush": "2 mL (IV)",
+          "Potassium Chloride": "20 mEq (PO)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 0,
+          "within_visit_added_vs_first24h": [
+            "Albuterol 0.083% Neb Soln",
+            "Ciprofloxacin HCl",
+            "Potassium Chloride"
+          ],
+          "within_visit_stopped_vs_first24h": [
+            "Azithromycin",
+            "CeftriaXONE",
+            "Heparin",
+            "Midodrine",
+            "Tiotropium Bromide"
+          ],
+          "cross_visit_added_vs_prev_discharge": [],
+          "cross_visit_stopped_vs_prev_discharge": [],
+          "cross_visit_dose_or_route_changed": []
+        }
+      }
+    },
+    {
+      "visit_number": 2,
+      "hadm_id": 23639245,
+      "basic_info": {
+        "admittime": "2172-05-07 04:35:00",
+        "dischtime": "2172-05-10 20:00:00",
+        "los_days": 3.64,
+        "days_since_prev_discharge": 21.36,
+        "is_30d_readmission": true,
+        "entered_icu": true,
+        "in_hospital_death": false,
+        "admission_type": "EW EMER.",
+        "admission_location": "EMERGENCY ROOM",
+        "discharge_location": "OTHER FACILITY",
+        "initial_service": "MED",
+        "careunit_trajectory": [
+          "Emergency Department",
+          "Trauma SICU (TSICU)",
+          "Transplant"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2172-05-07 02:23:00",
+          "t_cut": "2172-05-07 03:25:00",
+          "t_cut_hours_from_arrival": 1.03,
+          "t_first_escalation": "2172-05-07 06:18:00",
+          "first_escalation_trigger": "ICU admission (Trauma SICU (TSICU))",
+          "task1a_pre_escalation_eligible": true
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": "2172-05-07 02:23:00",
+          "edouttime": "2172-05-07 06:18:00",
+          "ed_boarding_hours": 3.92,
+          "pre_t_cut_cxr_clinical_indication": null
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [
+          "Alcoholic cirrhosis of liver",
+          "Spontaneous bacterial peritonitis",
+          "Acute kidney failure with lesion of tubular necrosis",
+          "Acute on chronic diastolic heart failure",
+          "Pneumonia, organism unspecified",
+          "Angiodysplasia of stomach and duodenum with hemorrhage"
+        ],
+        "prior_visit_discharge_medications": {
+          "Rifaximin": "550 mg (PO/NG)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Ipratropium Bromide Neb": "1 NEB (IH)",
+          "Insulin": "25 UNIT (SC)",
+          "Ciprofloxacin HCl": "250 mg (PO/NG)",
+          "Lactulose": "30 mL (PO/NG)",
+          "Furosemide": "40 mg (IV)",
+          "Heparin Flush": "2 mL (IV)",
+          "Potassium Chloride": "20 mEq (PO)"
+        },
+        "pre_t_cut_initial_labs": [
+          {
+            "biomarker": "Creatinine",
+            "charttime": "2172-05-07 02:35:00",
+            "storetime": "2172-05-07 03:25:00",
+            "hours_from_arrival": 1.03,
+            "value": 2.8,
+            "uom": "mg/dL",
+            "flag": "abnormal",
+            "ref_range": "0.5-1.2",
+            "delta_vs_prev_visit_discharge": 0.4
+          },
+          {
+            "biomarker": "BUN",
+            "charttime": "2172-05-07 02:35:00",
+            "storetime": "2172-05-07 03:25:00",
+            "hours_from_arrival": 1.03,
+            "value": 63.0,
+            "uom": "mg/dL",
+            "flag": "abnormal",
+            "ref_range": "6-20",
+            "delta_vs_prev_visit_discharge": 30.0
+          },
+          {
+            "biomarker": "Potassium",
+            "charttime": "2172-05-07 02:35:00",
+            "storetime": "2172-05-07 03:25:00",
+            "hours_from_arrival": 1.03,
+            "value": 3.8,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "3.3-5.1",
+            "delta_vs_prev_visit_discharge": -0.2
+          },
+          {
+            "biomarker": "Sodium",
+            "charttime": "2172-05-07 02:35:00",
+            "storetime": "2172-05-07 03:25:00",
+            "hours_from_arrival": 1.03,
+            "value": 138.0,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "133-145",
+            "delta_vs_prev_visit_discharge": 3.0
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "charttime": "2172-05-07 02:35:00",
+            "storetime": "2172-05-07 03:25:00",
+            "hours_from_arrival": 1.03,
+            "value": 25.0,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "22-32",
+            "delta_vs_prev_visit_discharge": 1.0
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "charttime": "2172-05-07 02:35:00",
+            "storetime": "2172-05-07 03:02:00",
+            "hours_from_arrival": 0.65,
+            "value": 8.0,
+            "uom": "g/dL",
+            "flag": "abnormal",
+            "ref_range": "14-18",
+            "delta_vs_prev_visit_discharge": 0.7
+          },
+          {
+            "biomarker": "WBC",
+            "charttime": "2172-05-07 02:35:00",
+            "storetime": "2172-05-07 03:02:00",
+            "hours_from_arrival": 0.65,
+            "value": 5.8,
+            "uom": "K/uL",
+            "flag": "",
+            "ref_range": "4-11",
+            "delta_vs_prev_visit_discharge": 0.7
+          },
+          {
+            "biomarker": "Lactate",
+            "charttime": "2172-05-07 02:46:00",
+            "storetime": "2172-05-07 02:49:00",
+            "hours_from_arrival": 0.43,
+            "value": 2.4,
+            "uom": "mmol/L",
+            "flag": "abnormal",
+            "ref_range": "0.5-2",
+            "delta_vs_prev_visit_discharge": null
+          }
+        ]
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "53833613",
+            "study_time": "2172-05-07 17:59:26",
+            "hours_from_arrival": 15.61,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11282823/s53833613/a266c2a3-28cf07b6-fa3b0315-b0862ef5-bb7b5321.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11282823/s53833613.txt",
+            "chexpert_positive": [
+              "Support Devices"
+            ],
+            "indication": "___-year-old man with decompensated cirrhosis and melena. Is there pneumonia?",
+            "comparison": "",
+            "findings": "",
+            "impression": "AP chest compared to ___ through ___: Lungs are low in volume but clear. Normal cardiomediastinal and hilar silhouettes and pleural surfaces. Right jugular line ends at the origin of the SVC. No pneumothorax or evidence of pneumonia."
+          },
+          {
+            "study_id": "56475198",
+            "study_time": "2172-05-08 19:45:51",
+            "hours_from_arrival": 41.38,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "LL",
+              "PA"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11282823/s56475198/28079bed-ad16a37d-42f0a3b2-dd63c058-f3ce23dd.jpg",
+              "CXR/files/p11/p11282823/s56475198/fa89bbc1-457347e3-04769e88-5586ec7d-de03b1f9.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11282823/s56475198.txt",
+            "chexpert_positive": [
+              "Support Devices"
+            ],
+            "indication": "Hepatic cirrhosis, evaluation.",
+            "comparison": "___.",
+            "findings": "As compared to the previous radiograph, there is no relevant change. Low lung volumes. Normal size of the cardiac silhouette. Mild tortuosity of the thoracic aorta. Right internal jugular vein catheter in correct position. No pleural effusions. No pneumonia.",
+            "impression": "As compared to the previous radiograph, there is no relevant change. Low lung volumes. Normal size of the cardiac silhouette. Mild tortuosity of the thoracic aorta. Right internal jugular vein catheter in correct position. No pleural effusions. No pneumonia."
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "49977654",
+            "ecg_time": "2172-05-07 02:35:00",
+            "hours_from_arrival": 0.2,
+            "is_pre_t_cut_input": true,
+            "waveform_rel_path": "files/p1128/p11282823/s49977654/49977654",
+            "intervals": {
+              "hr_bpm": 91.0,
+              "rr_ms": 659,
+              "pr_ms": 144,
+              "qrs_ms": 88,
+              "qt_ms": 398,
+              "qtc_bazett_ms": 490.3,
+              "p_axis_deg": 69,
+              "qrs_axis_deg": 6,
+              "t_axis_deg": 37
+            },
+            "machine_reports": [
+              "Sinus rhythm",
+              "Generalized low QRS voltages",
+              "Borderline ECG"
+            ]
+          }
+        ],
+        "icu_stays": [
+          {
+            "stay_id": 38373149,
+            "first_careunit": "Trauma SICU (TSICU)",
+            "last_careunit": "Trauma SICU (TSICU)",
+            "intime": "2172-05-07 06:18:00",
+            "outtime": "2172-05-07 17:12:01",
+            "los_days": 0.45,
+            "used_vasopressors": false,
+            "vasopressors": [],
+            "used_mechanical_ventilation": false,
+            "ventilation_procedures": [],
+            "ventilator_modes": [],
+            "vital_extremes": {
+              "Heart Rate": "min=88.0, max=94.0 bpm",
+              "NIBP SBP": "min=127.0, max=147.0 mmHg",
+              "NIBP MAP": "min=76.0, max=93.0 mmHg",
+              "Respiratory Rate": "min=11.0, max=34.0 /min",
+              "SpO2": "min=96.0, max=99.0 %",
+              "Temp (F)": "min=98.1, max=98.3 F"
+            }
+          }
+        ]
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "5781",
+            "icd_version": 9,
+            "long_title": "Blood in stool",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "42832",
+            "icd_version": 9,
+            "long_title": "Chronic diastolic heart failure",
+            "syndrome_tags": [
+              "Heart Failure"
+            ]
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "5849",
+            "icd_version": 9,
+            "long_title": "Acute kidney failure, unspecified",
+            "syndrome_tags": [
+              "CKD/Renal"
+            ]
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "78959",
+            "icd_version": 9,
+            "long_title": "Other ascites",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "4280",
+            "icd_version": 9,
+            "long_title": "Congestive heart failure, unspecified",
+            "syndrome_tags": [
+              "Heart Failure"
+            ]
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "5712",
+            "icd_version": 9,
+            "long_title": "Alcoholic cirrhosis of liver",
+            "syndrome_tags": [
+              "Cirrhosis/Liver"
+            ]
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "25000",
+            "icd_version": 9,
+            "long_title": "Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled",
+            "syndrome_tags": [
+              "Diabetes"
+            ]
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "V5867",
+            "icd_version": 9,
+            "long_title": "Long-term (current) use of insulin",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "7140",
+            "icd_version": 9,
+            "long_title": "Rheumatoid arthritis",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "49390",
+            "icd_version": 9,
+            "long_title": "Asthma, unspecified type, unspecified",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "chartdate": "2172-05-08",
+            "icd_code": "4523",
+            "long_title": "Colonoscopy"
+          },
+          {
+            "seq_num": 2,
+            "chartdate": "2172-05-08",
+            "icd_code": "4513",
+            "long_title": "Other endoscopy of small intestine"
+          }
+        ],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "254",
+          "description": "OTHER DIGESTIVE SYSTEM DIAGNOSES",
+          "severity": "3",
+          "mortality": "3"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 2.8,
+            "first_time": "2172-05-07 02:35:00",
+            "min": 2.5,
+            "max": 2.8,
+            "last": 2.5,
+            "last_time": "2172-05-10 06:12:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 63.0,
+            "first_time": "2172-05-07 02:35:00",
+            "min": 42.0,
+            "max": 65.0,
+            "last": 42.0,
+            "last_time": "2172-05-10 06:12:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 3.8,
+            "first_time": "2172-05-07 02:35:00",
+            "min": 3.5,
+            "max": 4.2,
+            "last": 4.2,
+            "last_time": "2172-05-10 06:12:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 138.0,
+            "first_time": "2172-05-07 02:35:00",
+            "min": 135.0,
+            "max": 141.0,
+            "last": 135.0,
+            "last_time": "2172-05-10 06:12:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 25.0,
+            "first_time": "2172-05-07 02:35:00",
+            "min": 20.0,
+            "max": 27.0,
+            "last": 22.0,
+            "last_time": "2172-05-10 06:12:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 8.0,
+            "first_time": "2172-05-07 02:35:00",
+            "min": 7.7,
+            "max": 8.1,
+            "last": 7.8,
+            "last_time": "2172-05-10 06:12:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 5.8,
+            "first_time": "2172-05-07 02:35:00",
+            "min": 5.2,
+            "max": 7.0,
+            "last": 7.0,
+            "last_time": "2172-05-10 06:12:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "Lactate",
+            "uom": "mmol/L",
+            "first": 2.4,
+            "first_time": "2172-05-07 02:46:00",
+            "min": 2.4,
+            "max": 2.4,
+            "last": 2.4,
+            "last_time": "2172-05-07 02:46:00",
+            "n_measurements": 1
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Heparin": "5000 UNIT (SC)",
+          "Insulin": "25 UNIT (SC)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Ciprofloxacin HCl": "250 mg (PO/NG)",
+          "Lactulose": "30 mL (PO/NG)",
+          "Rifaximin": "550 mg (PO/NG)",
+          "Tiotropium Bromide": "1 CAP (IH)",
+          "Heparin Flush": "1 mL (IV)"
+        },
+        "discharge_phase_active_medications": {
+          "Insulin": "25 UNIT (SC)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Ciprofloxacin HCl": "250 mg (PO/NG)",
+          "Lactulose": "30 mL (PO/NG)",
+          "Rifaximin": "550 mg (PO/NG)",
+          "Tiotropium Bromide": "1 CAP (IH)",
+          "Heparin Flush": "1 mL (IV)",
+          "Torsemide": "20 mg (PO)",
+          "Potassium Chloride": "40 mEq (PO)",
+          "Furosemide": "40 mg (IV)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 0,
+          "within_visit_added_vs_first24h": [
+            "Furosemide",
+            "Potassium Chloride",
+            "Torsemide"
+          ],
+          "within_visit_stopped_vs_first24h": [
+            "Heparin"
+          ],
+          "cross_visit_added_vs_prev_discharge": [
+            "Tiotropium Bromide [1 CAP (IH)]",
+            "Torsemide [20 mg (PO)]"
+          ],
+          "cross_visit_stopped_vs_prev_discharge": [
+            "Ipratropium Bromide Neb [1 NEB (IH)]"
+          ],
+          "cross_visit_dose_or_route_changed": [
+            "Heparin Flush: 2 mL (IV) -> 1 mL (IV)",
+            "Potassium Chloride: 20 mEq (PO) -> 40 mEq (PO)"
+          ]
+        }
+      }
+    },
+    {
+      "visit_number": 3,
+      "hadm_id": 21904604,
+      "basic_info": {
+        "admittime": "2172-05-14 20:31:00",
+        "dischtime": "2172-05-22 16:07:00",
+        "los_days": 7.82,
+        "days_since_prev_discharge": 4.02,
+        "is_30d_readmission": true,
+        "entered_icu": false,
+        "in_hospital_death": false,
+        "admission_type": "EW EMER.",
+        "admission_location": "EMERGENCY ROOM",
+        "discharge_location": "OTHER FACILITY",
+        "initial_service": "MED",
+        "careunit_trajectory": [
+          "Emergency Department",
+          "Medicine"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2172-05-14 17:07:00",
+          "t_cut": "2172-05-14 19:36:43",
+          "t_cut_hours_from_arrival": 2.5,
+          "t_first_escalation": null,
+          "first_escalation_trigger": null,
+          "task1a_pre_escalation_eligible": true
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": "2172-05-14 17:07:00",
+          "edouttime": "2172-05-14 22:15:00",
+          "ed_boarding_hours": 5.13,
+          "pre_t_cut_cxr_clinical_indication": "Central line placement. COMPARISONS: ___."
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [
+          "Alcoholic cirrhosis of liver",
+          "Spontaneous bacterial peritonitis",
+          "Acute kidney failure with lesion of tubular necrosis",
+          "Acute on chronic diastolic heart failure",
+          "Pneumonia, organism unspecified",
+          "Angiodysplasia of stomach and duodenum with hemorrhage",
+          "Blood in stool",
+          "Chronic diastolic heart failure",
+          "Acute kidney failure, unspecified",
+          "Other ascites",
+          "Congestive heart failure, unspecified"
+        ],
+        "prior_visit_discharge_medications": {
+          "Insulin": "25 UNIT (SC)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Ciprofloxacin HCl": "250 mg (PO/NG)",
+          "Lactulose": "30 mL (PO/NG)",
+          "Rifaximin": "550 mg (PO/NG)",
+          "Tiotropium Bromide": "1 CAP (IH)",
+          "Heparin Flush": "1 mL (IV)",
+          "Torsemide": "20 mg (PO)",
+          "Potassium Chloride": "40 mEq (PO)",
+          "Furosemide": "40 mg (IV)"
+        },
+        "pre_t_cut_initial_labs": [
+          {
+            "biomarker": "Creatinine",
+            "charttime": "2172-05-14 18:25:00",
+            "storetime": "2172-05-14 19:14:00",
+            "hours_from_arrival": 2.12,
+            "value": 3.1,
+            "uom": "mg/dL",
+            "flag": "abnormal",
+            "ref_range": "0.5-1.2",
+            "delta_vs_prev_visit_discharge": 0.6
+          },
+          {
+            "biomarker": "BUN",
+            "charttime": "2172-05-14 18:25:00",
+            "storetime": "2172-05-14 19:14:00",
+            "hours_from_arrival": 2.12,
+            "value": 68.0,
+            "uom": "mg/dL",
+            "flag": "abnormal",
+            "ref_range": "6-20",
+            "delta_vs_prev_visit_discharge": 26.0
+          },
+          {
+            "biomarker": "Potassium",
+            "charttime": "2172-05-14 18:25:00",
+            "storetime": "2172-05-14 19:14:00",
+            "hours_from_arrival": 2.12,
+            "value": 3.8,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "3.3-5.1",
+            "delta_vs_prev_visit_discharge": -0.4
+          },
+          {
+            "biomarker": "Sodium",
+            "charttime": "2172-05-14 18:25:00",
+            "storetime": "2172-05-14 19:14:00",
+            "hours_from_arrival": 2.12,
+            "value": 126.0,
+            "uom": "mEq/L",
+            "flag": "abnormal",
+            "ref_range": "133-145",
+            "delta_vs_prev_visit_discharge": -9.0
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "charttime": "2172-05-14 18:25:00",
+            "storetime": "2172-05-14 19:14:00",
+            "hours_from_arrival": 2.12,
+            "value": 21.0,
+            "uom": "mEq/L",
+            "flag": "abnormal",
+            "ref_range": "22-32",
+            "delta_vs_prev_visit_discharge": -1.0
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "charttime": "2172-05-14 18:25:00",
+            "storetime": "2172-05-14 18:55:00",
+            "hours_from_arrival": 1.8,
+            "value": 5.9,
+            "uom": "g/dL",
+            "flag": "abnormal",
+            "ref_range": "14-18",
+            "delta_vs_prev_visit_discharge": -1.9
+          },
+          {
+            "biomarker": "WBC",
+            "charttime": "2172-05-14 18:25:00",
+            "storetime": "2172-05-14 19:27:00",
+            "hours_from_arrival": 2.33,
+            "value": 6.4,
+            "uom": "K/uL",
+            "flag": "",
+            "ref_range": "4-11",
+            "delta_vs_prev_visit_discharge": -0.6
+          },
+          {
+            "biomarker": "Lactate",
+            "charttime": "2172-05-14 18:40:00",
+            "storetime": "2172-05-14 18:42:00",
+            "hours_from_arrival": 1.58,
+            "value": 2.4,
+            "uom": "mmol/L",
+            "flag": "abnormal",
+            "ref_range": "0.5-2",
+            "delta_vs_prev_visit_discharge": 0.0
+          }
+        ]
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "50359878",
+            "study_time": "2172-05-14 19:36:43",
+            "hours_from_arrival": 2.5,
+            "is_pre_t_cut_input": true,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11282823/s50359878/a96f1881-348d1729-5f8fcb90-f6d7ecc6-fd90a14b.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11282823/s50359878.txt",
+            "chexpert_positive": [
+              "Support Devices"
+            ],
+            "indication": "Central line placement. COMPARISONS: ___.",
+            "comparison": "",
+            "findings": "A right internal jugular central venous catheter terminates immediately upstream of the cavoatrial junction. The cardiac, mediastinal and hilar contours appear stable. There is no pleural effusion or pneumothorax. The lung volumes are low. The lungs appear clear.",
+            "impression": "Central venous catheter terminating in the lower superior vena cava. No evidence of acute disease. No pneumothorax."
+          },
+          {
+            "study_id": "55644747",
+            "study_time": "2172-05-19 13:36:16",
+            "hours_from_arrival": 116.49,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11282823/s55644747/2bafc5bc-a7533b44-502fc8ca-5a0b80d0-e1b172ab.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11282823/s55644747.txt",
+            "chexpert_positive": [
+              "Atelectasis",
+              "Support Devices",
+              "Cardiomegaly(?)",
+              "Enlarged Cardiomediastinum(?)"
+            ],
+            "indication": "Right internal jugular line placement. AP radiograph of the chest was reviewed in comparison to ___. The right internal jugular line tip is at the level of low SVC. Heart size and mediastinum are stable. Lungs are essentially clear, and there is minimal bibasal atelectasis. No pneumothorax is seen.",
+            "comparison": "",
+            "findings": "",
+            "impression": ""
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "46443751",
+            "ecg_time": "2172-05-18 17:36:00",
+            "hours_from_arrival": 96.48,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1128/p11282823/s46443751/46443751",
+            "intervals": {
+              "hr_bpm": 79.1,
+              "rr_ms": 759,
+              "pr_ms": 138,
+              "qrs_ms": 86,
+              "qt_ms": 410,
+              "qtc_bazett_ms": 470.6,
+              "p_axis_deg": 68,
+              "qrs_axis_deg": 1,
+              "t_axis_deg": 16
+            },
+            "machine_reports": [
+              "Sinus rhythm",
+              "Possible septal infarct - age undetermined",
+              "Low QRS voltages in precordial leads",
+              "Abnormal ECG"
+            ]
+          }
+        ],
+        "icu_stays": []
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "5789",
+            "icd_version": 9,
+            "long_title": "Hemorrhage of gastrointestinal tract, unspecified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "5724",
+            "icd_version": 9,
+            "long_title": "Hepatorenal syndrome",
+            "syndrome_tags": [
+              "Cirrhosis/Liver"
+            ]
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "2867",
+            "icd_version": 9,
+            "long_title": "Acquired coagulation factor deficiency",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "5849",
+            "icd_version": 9,
+            "long_title": "Acute kidney failure, unspecified",
+            "syndrome_tags": [
+              "CKD/Renal"
+            ]
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "5712",
+            "icd_version": 9,
+            "long_title": "Alcoholic cirrhosis of liver",
+            "syndrome_tags": [
+              "Cirrhosis/Liver"
+            ]
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "42832",
+            "icd_version": 9,
+            "long_title": "Chronic diastolic heart failure",
+            "syndrome_tags": [
+              "Heart Failure"
+            ]
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "4280",
+            "icd_version": 9,
+            "long_title": "Congestive heart failure, unspecified",
+            "syndrome_tags": [
+              "Heart Failure"
+            ]
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "25000",
+            "icd_version": 9,
+            "long_title": "Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled",
+            "syndrome_tags": [
+              "Diabetes"
+            ]
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "2859",
+            "icd_version": 9,
+            "long_title": "Anemia, unspecified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "07054",
+            "icd_version": 9,
+            "long_title": "Chronic hepatitis C without mention of hepatic coma",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "chartdate": "2172-05-17",
+            "icd_code": "4513",
+            "long_title": "Other endoscopy of small intestine"
+          },
+          {
+            "seq_num": 2,
+            "chartdate": "2172-05-20",
+            "icd_code": "4519",
+            "long_title": "Other diagnostic procedures on small intestine"
+          },
+          {
+            "seq_num": 3,
+            "chartdate": "2172-05-14",
+            "icd_code": "3897",
+            "long_title": "Central venous catheter placement with guidance"
+          }
+        ],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "253",
+          "description": "OTHER & UNSPECIFIED GASTROINTESTINAL HEMORRHAGE",
+          "severity": "4",
+          "mortality": "4"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 3.1,
+            "first_time": "2172-05-14 18:25:00",
+            "min": 2.3,
+            "max": 3.1,
+            "last": 2.8,
+            "last_time": "2172-05-22 05:21:00",
+            "n_measurements": 9
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 68.0,
+            "first_time": "2172-05-14 18:25:00",
+            "min": 43.0,
+            "max": 70.0,
+            "last": 56.0,
+            "last_time": "2172-05-22 05:21:00",
+            "n_measurements": 9
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 3.8,
+            "first_time": "2172-05-14 18:25:00",
+            "min": 3.3,
+            "max": 3.9,
+            "last": 3.9,
+            "last_time": "2172-05-22 05:21:00",
+            "n_measurements": 9
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 126.0,
+            "first_time": "2172-05-14 18:25:00",
+            "min": 126.0,
+            "max": 141.0,
+            "last": 138.0,
+            "last_time": "2172-05-22 05:21:00",
+            "n_measurements": 9
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 21.0,
+            "first_time": "2172-05-14 18:25:00",
+            "min": 21.0,
+            "max": 30.0,
+            "last": 29.0,
+            "last_time": "2172-05-22 05:21:00",
+            "n_measurements": 9
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 5.9,
+            "first_time": "2172-05-14 18:25:00",
+            "min": 5.5,
+            "max": 9.2,
+            "last": 8.6,
+            "last_time": "2172-05-22 05:21:00",
+            "n_measurements": 20
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 6.4,
+            "first_time": "2172-05-14 18:25:00",
+            "min": 3.7,
+            "max": 6.4,
+            "last": 4.6,
+            "last_time": "2172-05-22 05:21:00",
+            "n_measurements": 13
+          },
+          {
+            "biomarker": "Lactate",
+            "uom": "mmol/L",
+            "first": 2.4,
+            "first_time": "2172-05-14 18:40:00",
+            "min": 2.4,
+            "max": 3.4,
+            "last": 3.4,
+            "last_time": "2172-05-15 17:45:00",
+            "n_measurements": 3
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Heparin Flush": "1 mL (IV)",
+          "CeftriaXONE": "1 gm (IV)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Lactulose": "30 mL (PO/NG)",
+          "Rifaximin": "550 mg (PO/NG)",
+          "Tiotropium Bromide": "1 CAP (IH)",
+          "Insulin": "0 UNIT (SC)",
+          "Potassium Chloride": "20 mEq (PO)"
+        },
+        "discharge_phase_active_medications": {
+          "Heparin Flush": "1 mL (IV)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Lactulose": "30 mL (PO/NG)",
+          "Rifaximin": "550 mg (PO/NG)",
+          "Tiotropium Bromide": "1 CAP (IH)",
+          "Insulin": "25 UNIT (SC)",
+          "Ciprofloxacin HCl": "250 mg (PO/NG)",
+          "Torsemide": "10 mg (PO)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 0,
+          "within_visit_added_vs_first24h": [
+            "Ciprofloxacin HCl",
+            "Torsemide"
+          ],
+          "within_visit_stopped_vs_first24h": [
+            "CeftriaXONE",
+            "Potassium Chloride"
+          ],
+          "cross_visit_added_vs_prev_discharge": [],
+          "cross_visit_stopped_vs_prev_discharge": [
+            "Potassium Chloride [40 mEq (PO)]",
+            "Furosemide [40 mg (IV)]"
+          ],
+          "cross_visit_dose_or_route_changed": [
+            "Torsemide: 20 mg (PO) -> 10 mg (PO)"
+          ]
+        }
+      }
+    },
+    {
+      "visit_number": 4,
+      "hadm_id": 24273793,
+      "basic_info": {
+        "admittime": "2172-09-06 05:46:00",
+        "dischtime": "2172-09-14 15:35:00",
+        "los_days": 8.41,
+        "days_since_prev_discharge": 106.57,
+        "is_30d_readmission": false,
+        "entered_icu": false,
+        "in_hospital_death": false,
+        "admission_type": "EW EMER.",
+        "admission_location": "EMERGENCY ROOM",
+        "discharge_location": "OTHER FACILITY",
+        "initial_service": "MED",
+        "careunit_trajectory": [
+          "Emergency Department",
+          "Medicine"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2172-09-06 01:05:00",
+          "t_cut": "2172-09-06 02:45:00",
+          "t_cut_hours_from_arrival": 1.67,
+          "t_first_escalation": null,
+          "first_escalation_trigger": null,
+          "task1a_pre_escalation_eligible": true
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": "2172-09-06 01:05:00",
+          "edouttime": "2172-09-06 07:21:00",
+          "ed_boarding_hours": 6.27,
+          "pre_t_cut_cxr_clinical_indication": "Title history of liver cirrhosis presenting with increased shortness of breath and ascites."
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [
+          "Alcoholic cirrhosis of liver",
+          "Spontaneous bacterial peritonitis",
+          "Acute kidney failure with lesion of tubular necrosis",
+          "Acute on chronic diastolic heart failure",
+          "Pneumonia, organism unspecified",
+          "Angiodysplasia of stomach and duodenum with hemorrhage",
+          "Blood in stool",
+          "Chronic diastolic heart failure",
+          "Acute kidney failure, unspecified",
+          "Other ascites",
+          "Congestive heart failure, unspecified",
+          "Hemorrhage of gastrointestinal tract, unspecified"
+        ],
+        "prior_visit_discharge_medications": {
+          "Heparin Flush": "1 mL (IV)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Lactulose": "30 mL (PO/NG)",
+          "Rifaximin": "550 mg (PO/NG)",
+          "Tiotropium Bromide": "1 CAP (IH)",
+          "Insulin": "25 UNIT (SC)",
+          "Ciprofloxacin HCl": "250 mg (PO/NG)",
+          "Torsemide": "10 mg (PO)"
+        },
+        "pre_t_cut_initial_labs": [
+          {
+            "biomarker": "Creatinine",
+            "charttime": "2172-09-06 02:03:00",
+            "storetime": "2172-09-06 02:35:00",
+            "hours_from_arrival": 1.5,
+            "value": 3.5,
+            "uom": "mg/dL",
+            "flag": "abnormal",
+            "ref_range": "0.5-1.2",
+            "delta_vs_prev_visit_discharge": 0.7
+          },
+          {
+            "biomarker": "BUN",
+            "charttime": "2172-09-06 02:03:00",
+            "storetime": "2172-09-06 02:35:00",
+            "hours_from_arrival": 1.5,
+            "value": 60.0,
+            "uom": "mg/dL",
+            "flag": "abnormal",
+            "ref_range": "6-20",
+            "delta_vs_prev_visit_discharge": 4.0
+          },
+          {
+            "biomarker": "Potassium",
+            "charttime": "2172-09-06 02:03:00",
+            "storetime": "2172-09-06 02:35:00",
+            "hours_from_arrival": 1.5,
+            "value": 3.8,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "3.3-5.1",
+            "delta_vs_prev_visit_discharge": -0.1
+          },
+          {
+            "biomarker": "Sodium",
+            "charttime": "2172-09-06 02:03:00",
+            "storetime": "2172-09-06 02:35:00",
+            "hours_from_arrival": 1.5,
+            "value": 131.0,
+            "uom": "mEq/L",
+            "flag": "abnormal",
+            "ref_range": "133-145",
+            "delta_vs_prev_visit_discharge": -7.0
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "charttime": "2172-09-06 02:03:00",
+            "storetime": "2172-09-06 02:35:00",
+            "hours_from_arrival": 1.5,
+            "value": 20.0,
+            "uom": "mEq/L",
+            "flag": "abnormal",
+            "ref_range": "22-32",
+            "delta_vs_prev_visit_discharge": -9.0
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "charttime": "2172-09-06 02:03:00",
+            "storetime": "2172-09-06 02:19:00",
+            "hours_from_arrival": 1.23,
+            "value": 8.9,
+            "uom": "g/dL",
+            "flag": "abnormal",
+            "ref_range": "14-18",
+            "delta_vs_prev_visit_discharge": 0.3
+          },
+          {
+            "biomarker": "WBC",
+            "charttime": "2172-09-06 02:03:00",
+            "storetime": "2172-09-06 02:19:00",
+            "hours_from_arrival": 1.23,
+            "value": 9.6,
+            "uom": "K/uL",
+            "flag": "",
+            "ref_range": "4-11",
+            "delta_vs_prev_visit_discharge": 5.0
+          },
+          {
+            "biomarker": "Lactate",
+            "charttime": "2172-09-06 02:43:00",
+            "storetime": "2172-09-06 02:45:00",
+            "hours_from_arrival": 1.67,
+            "value": 0.9,
+            "uom": "mmol/L",
+            "flag": "",
+            "ref_range": "0.5-2",
+            "delta_vs_prev_visit_discharge": -2.5
+          }
+        ]
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "53698150",
+            "study_time": "2172-09-06 02:23:45",
+            "hours_from_arrival": 1.31,
+            "is_pre_t_cut_input": true,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11282823/s53698150/d65f54f8-b7a2b436-9b0eb6ac-1d7b1df3-24869a62.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11282823/s53698150.txt",
+            "chexpert_positive": [
+              "Atelectasis"
+            ],
+            "indication": "Title history of liver cirrhosis presenting with increased shortness of breath and ascites.",
+            "comparison": "Prior radiograph from ___ and ___.",
+            "findings": "Lung volumes are decreased, accentuating the cardiac silhouette and bronchovascular structures. There is bibasilar atelectasis . No large pleural effusions appreciated on this portable radiograph. There is no pneumothorax.",
+            "impression": "Low lung volumes with bibasilar atelectasis. No large pleural effusion identified."
+          },
+          {
+            "study_id": "53991399",
+            "study_time": "2172-09-07 15:59:11",
+            "hours_from_arrival": 38.9,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11282823/s53991399/ba0d316a-3a6c54cf-34c7bc42-f7b8d033-618b0118.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11282823/s53991399.txt",
+            "chexpert_positive": [
+              "Pneumonia",
+              "Edema(?)",
+              "Enlarged Cardiomediastinum(?)"
+            ],
+            "indication": "___ year old man cirrhosis with dypsnea and worsening cough // r/o pneumonia, aspiration r/o pneumonia, aspiration",
+            "comparison": "Comparison to prior study dated ___ at 02:23",
+            "findings": "",
+            "impression": "Lung volumes remain low. There has been interval appearance of perihilar vascular fullness and indistinctness of the vasculature which raises concern for perihilar edema, less likely an infectious process. Overall cardiomediastinal contours are unchanged. No pneumothorax."
+          },
+          {
+            "study_id": "57863283",
+            "study_time": "2172-09-11 09:08:14",
+            "hours_from_arrival": 128.05,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11282823/s57863283/94abe683-a2a6d22e-791218cb-ae6b239f-45f68412.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11282823/s57863283.txt",
+            "chexpert_positive": [
+              "Edema",
+              "Lung Opacity",
+              "Pneumonia(?)"
+            ],
+            "indication": "___ year old man PMH sig for cirrhosis, with dypsnea, right sided pleuritic chest pain // eval pnuemonia, effusion, pulm edema",
+            "comparison": "Multiple chest radiographs and ___, most recently ___.",
+            "findings": "Low lung volumes bilaterally. Asymmetrical perihilar opacities are re-demonstrated, but is significantly worse on the left side compared to ___. No large pleural effusions or pneumothorax. The mediastinum and heart are within normal limits. The left PICC line is unchanged in position, with the tip terminating in the low SVC. No acute osseous abnormalities.",
+            "impression": "Asymmetrical perihilar opacities, significantly worse on the left side compared to prior CXR. This most likely represents pulmonary edema, but cannot exclude pneumonia in the appropriate clinical setting."
+          },
+          {
+            "study_id": "52367776",
+            "study_time": "2172-09-12 19:41:44",
+            "hours_from_arrival": 162.61,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11282823/s52367776/b71771f1-cf0726ba-4606813d-b7502f8a-7ba8ebbc.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11282823/s52367776.txt",
+            "chexpert_positive": [
+              "Lung Opacity",
+              "Support Devices"
+            ],
+            "indication": "___ year old man with worsening cough, SOB. // Worsening pulmonary edema vs PNA?",
+            "comparison": "___",
+            "findings": "",
+            "impression": "As compared to the previous radiograph, no relevant change is seen in extent and severity of the large left perihilar parenchymal opacity and a right basal opacity. No new opacities have occurred. The lung volumes remain low. The course of the left PICC line is unchanged."
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "46467214",
+            "ecg_time": "2172-09-12 20:00:00",
+            "hours_from_arrival": 162.92,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1128/p11282823/s46467214/46467214",
+            "intervals": {
+              "hr_bpm": 87.1,
+              "rr_ms": 689,
+              "pr_ms": 132,
+              "qrs_ms": 84,
+              "qt_ms": 382,
+              "qtc_bazett_ms": 460.2,
+              "p_axis_deg": 67,
+              "qrs_axis_deg": 0,
+              "t_axis_deg": 9
+            },
+            "machine_reports": [
+              "--- Warning: Data quality may affect interpretation ---",
+              "Sinus rhythm",
+              "Lead(s) unsuitable for analysis: V6",
+              "Low QRS voltages in limb leads",
+              "Borderline ECG"
+            ]
+          }
+        ],
+        "icu_stays": []
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "5724",
+            "icd_version": 9,
+            "long_title": "Hepatorenal syndrome",
+            "syndrome_tags": [
+              "Cirrhosis/Liver"
+            ]
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "2866",
+            "icd_version": 9,
+            "long_title": "Defibrination syndrome",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "514",
+            "icd_version": 9,
+            "long_title": "Pulmonary congestion and hypostasis",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "4280",
+            "icd_version": 9,
+            "long_title": "Congestive heart failure, unspecified",
+            "syndrome_tags": [
+              "Heart Failure"
+            ]
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "42832",
+            "icd_version": 9,
+            "long_title": "Chronic diastolic heart failure",
+            "syndrome_tags": [
+              "Heart Failure"
+            ]
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "78959",
+            "icd_version": 9,
+            "long_title": "Other ascites",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "5723",
+            "icd_version": 9,
+            "long_title": "Portal hypertension",
+            "syndrome_tags": [
+              "Cirrhosis/Liver"
+            ]
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "25082",
+            "icd_version": 9,
+            "long_title": "Diabetes with other specified manifestations, type II or unspecified type, uncontrolled",
+            "syndrome_tags": [
+              "Diabetes"
+            ]
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "5990",
+            "icd_version": 9,
+            "long_title": "Urinary tract infection, site not specified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "78639",
+            "icd_version": 9,
+            "long_title": "Other hemoptysis",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "chartdate": "2172-09-06",
+            "icd_code": "5491",
+            "long_title": "Percutaneous abdominal drainage"
+          },
+          {
+            "seq_num": 2,
+            "chartdate": "2172-09-08",
+            "icd_code": "3897",
+            "long_title": "Central venous catheter placement with guidance"
+          }
+        ],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "279",
+          "description": "HEPATIC COMA & OTHER MAJOR ACUTE LIVER DISORDERS",
+          "severity": "2",
+          "mortality": "4"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 3.5,
+            "first_time": "2172-09-06 02:03:00",
+            "min": 2.9,
+            "max": 3.7,
+            "last": 2.9,
+            "last_time": "2172-09-14 04:59:00",
+            "n_measurements": 14
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 60.0,
+            "first_time": "2172-09-06 02:03:00",
+            "min": 57.0,
+            "max": 69.0,
+            "last": 69.0,
+            "last_time": "2172-09-14 04:59:00",
+            "n_measurements": 14
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 3.8,
+            "first_time": "2172-09-06 02:03:00",
+            "min": 3.4,
+            "max": 5.3,
+            "last": 5.1,
+            "last_time": "2172-09-14 04:59:00",
+            "n_measurements": 14
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 131.0,
+            "first_time": "2172-09-06 02:03:00",
+            "min": 130.0,
+            "max": 138.0,
+            "last": 135.0,
+            "last_time": "2172-09-14 04:59:00",
+            "n_measurements": 14
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 20.0,
+            "first_time": "2172-09-06 02:03:00",
+            "min": 20.0,
+            "max": 29.0,
+            "last": 27.0,
+            "last_time": "2172-09-14 04:59:00",
+            "n_measurements": 14
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 8.9,
+            "first_time": "2172-09-06 02:03:00",
+            "min": 7.1,
+            "max": 8.9,
+            "last": 7.1,
+            "last_time": "2172-09-14 04:59:00",
+            "n_measurements": 10
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 9.6,
+            "first_time": "2172-09-06 02:03:00",
+            "min": 4.1,
+            "max": 9.6,
+            "last": 4.1,
+            "last_time": "2172-09-14 04:59:00",
+            "n_measurements": 9
+          },
+          {
+            "biomarker": "Lactate",
+            "uom": "mmol/L",
+            "first": 0.9,
+            "first_time": "2172-09-06 02:43:00",
+            "min": 0.9,
+            "max": 0.9,
+            "last": 0.9,
+            "last_time": "2172-09-06 02:43:00",
+            "n_measurements": 1
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Heparin": "5000 UNIT (SC)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Ciprofloxacin HCl": "250 mg (PO/NG)",
+          "Lactulose": "30 mL (PO/NG)",
+          "Rifaximin": "550 mg (PO/NG)",
+          "Insulin": "0 UNIT (SC)"
+        },
+        "discharge_phase_active_medications": {
+          "Heparin": "5000 UNIT (SC)",
+          "Ciprofloxacin HCl": "250 mg (PO/NG)",
+          "Rifaximin": "550 mg (PO/NG)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Insulin": "0 UNIT (SC)",
+          "Lactulose": "30 mL (PO/NG)",
+          "Furosemide": "40 mg (IV)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 398,
+          "within_visit_added_vs_first24h": [
+            "Furosemide"
+          ],
+          "within_visit_stopped_vs_first24h": [],
+          "cross_visit_added_vs_prev_discharge": [
+            "Heparin [5000 UNIT (SC)]",
+            "Furosemide [40 mg (IV)]"
+          ],
+          "cross_visit_stopped_vs_prev_discharge": [
+            "Heparin Flush [1 mL (IV)]",
+            "Tiotropium Bromide [1 CAP (IH)]",
+            "Torsemide [10 mg (PO)]"
+          ],
+          "cross_visit_dose_or_route_changed": [
+            "Insulin: 25 UNIT (SC) -> 0 UNIT (SC)"
+          ]
+        }
+      }
+    }
+  ],
+  "inter_visit_outpatient_records": {
+    "outpatient_cxr_count": 0,
+    "outpatient_ecg_count": 0,
+    "outpatient_cxr_samples": [],
+    "outpatient_ecg_samples": []
+  }
+}

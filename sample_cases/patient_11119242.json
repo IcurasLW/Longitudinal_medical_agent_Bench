@@ -1,0 +1,2484 @@
+{
+  "subject_id": 11119242,
+  "data_modules_status": {
+    "ehr_core_hosp_icu": true,
+    "mimic_cxr_images_and_txt_reports": true,
+    "mimic_iv_ecg": true,
+    "mimic_iv_note_discharge_csv": false,
+    "mimic_iv_ed_module": false
+  },
+  "patient_overview": {
+    "gender": "M",
+    "anchor_age": 65,
+    "anchor_year_group": "2011 - 2013",
+    "dod_recorded": true,
+    "total_admissions": 5,
+    "total_icu_stays": 2,
+    "total_cxr_studies_all": 12,
+    "total_cxr_studies_in_visits": 9,
+    "total_ecgs_all": 24,
+    "total_ecgs_in_visits": 9,
+    "primary_archetype": "COPD/Resp",
+    "syndrome_tags": [
+      "AFib/Arrhythmia",
+      "COPD/Resp",
+      "Diabetes",
+      "Sepsis"
+    ],
+    "recurring_diagnoses_summary": [
+      "Personal history of tobacco use (5 visits)",
+      "Atrial fibrillation (5 visits)",
+      "Other and unspecified hyperlipidemia (5 visits)",
+      "Unspecified essential hypertension (4 visits)",
+      "Malignant neoplasm of head of pancreas (3 visits)",
+      "Secondary and unspecified malignant neoplasm of intra-abdominal lymph nodes (3 visits)",
+      "Malignant neoplasm of liver, secondary (3 visits)",
+      "Secondary malignant neoplasm of lung (3 visits)"
+    ]
+  },
+  "visits": [
+    {
+      "visit_number": 1,
+      "hadm_id": 23483420,
+      "basic_info": {
+        "admittime": "2185-07-13 22:55:00",
+        "dischtime": "2185-07-17 14:00:00",
+        "los_days": 3.63,
+        "days_since_prev_discharge": null,
+        "is_30d_readmission": false,
+        "entered_icu": false,
+        "in_hospital_death": false,
+        "admission_type": "EW EMER.",
+        "admission_location": "EMERGENCY ROOM",
+        "discharge_location": "HOME",
+        "initial_service": "MED",
+        "careunit_trajectory": [
+          "Emergency Department",
+          "Med/Surg/GYN"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2185-07-13 20:56:00",
+          "t_cut": null,
+          "t_cut_hours_from_arrival": null,
+          "t_first_escalation": null,
+          "first_escalation_trigger": null,
+          "task1a_pre_escalation_eligible": false
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": "2185-07-13 20:56:00",
+          "edouttime": "2185-07-14 00:50:00",
+          "ed_boarding_hours": 3.9,
+          "pre_t_cut_cxr_clinical_indication": null
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [],
+        "prior_visit_discharge_medications": {},
+        "pre_t_cut_initial_labs": []
+      },
+      "multimodal_records": {
+        "cxr_studies": [],
+        "ecg_studies": [
+          {
+            "study_id": "48935377",
+            "ecg_time": "2185-07-14 10:34:00",
+            "hours_from_arrival": 13.63,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1111/p11119242/s48935377/48935377",
+            "intervals": {
+              "hr_bpm": 79.1,
+              "rr_ms": 759,
+              "pr_ms": null,
+              "qrs_ms": 84,
+              "qt_ms": 364,
+              "qtc_bazett_ms": 417.8,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -10,
+              "t_axis_deg": 35
+            },
+            "machine_reports": [
+              "ATRIAL FIBRILLATION",
+              "NO OTHER FINDING",
+              "Summary: ABNORMAL"
+            ]
+          }
+        ],
+        "icu_stays": []
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "1570",
+            "icd_version": 9,
+            "long_title": "Malignant neoplasm of head of pancreas",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "78959",
+            "icd_version": 9,
+            "long_title": "Other ascites",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "42731",
+            "icd_version": 9,
+            "long_title": "Atrial fibrillation",
+            "syndrome_tags": [
+              "AFib/Arrhythmia"
+            ]
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "2724",
+            "icd_version": 9,
+            "long_title": "Other and unspecified hyperlipidemia",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "V5861",
+            "icd_version": 9,
+            "long_title": "Long-term (current) use of anticoagulants",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "6989",
+            "icd_version": 9,
+            "long_title": "Unspecified pruritic disorder",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "V1582",
+            "icd_version": 9,
+            "long_title": "Personal history of tobacco use",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "79319",
+            "icd_version": 9,
+            "long_title": "Other nonspecific abnormal finding of lung field",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "7856",
+            "icd_version": 9,
+            "long_title": "Enlargement of lymph nodes",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "78321",
+            "icd_version": 9,
+            "long_title": "Loss of weight",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "chartdate": "2185-07-15",
+            "icd_code": "5114",
+            "long_title": "Other closed [endoscopic] biopsy of biliary duct or sphincter of Oddi"
+          },
+          {
+            "seq_num": 2,
+            "chartdate": "2185-07-15",
+            "icd_code": "5187",
+            "long_title": "Endoscopic insertion of stent (tube) into bile duct"
+          },
+          {
+            "seq_num": 3,
+            "chartdate": "2185-07-15",
+            "icd_code": "5185",
+            "long_title": "Endoscopic sphincterotomy and papillotomy"
+          },
+          {
+            "seq_num": 4,
+            "chartdate": "2185-07-16",
+            "icd_code": "8874",
+            "long_title": "Diagnostic ultrasound of digestive system"
+          },
+          {
+            "seq_num": 5,
+            "chartdate": "2185-07-16",
+            "icd_code": "4516",
+            "long_title": "Esophagogastroduodenoscopy [EGD] with closed biopsy"
+          }
+        ],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "281",
+          "description": "MALIGNANCY OF HEPATOBILIARY SYSTEM & PANCREAS",
+          "severity": "2",
+          "mortality": "2"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 1.1,
+            "first_time": "2185-07-14 07:50:00",
+            "min": 0.9,
+            "max": 1.1,
+            "last": 0.9,
+            "last_time": "2185-07-17 07:00:00",
+            "n_measurements": 4
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 15.0,
+            "first_time": "2185-07-14 07:50:00",
+            "min": 12.0,
+            "max": 15.0,
+            "last": 13.0,
+            "last_time": "2185-07-17 07:00:00",
+            "n_measurements": 4
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 4.5,
+            "first_time": "2185-07-14 07:50:00",
+            "min": 3.9,
+            "max": 4.8,
+            "last": 3.9,
+            "last_time": "2185-07-17 07:00:00",
+            "n_measurements": 4
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 141.0,
+            "first_time": "2185-07-14 07:50:00",
+            "min": 139.0,
+            "max": 143.0,
+            "last": 139.0,
+            "last_time": "2185-07-17 07:00:00",
+            "n_measurements": 4
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 23.0,
+            "first_time": "2185-07-14 07:50:00",
+            "min": 23.0,
+            "max": 29.0,
+            "last": 29.0,
+            "last_time": "2185-07-17 07:00:00",
+            "n_measurements": 4
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 14.3,
+            "first_time": "2185-07-14 07:50:00",
+            "min": 13.7,
+            "max": 14.4,
+            "last": 13.7,
+            "last_time": "2185-07-17 07:00:00",
+            "n_measurements": 4
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 6.2,
+            "first_time": "2185-07-14 07:50:00",
+            "min": 5.4,
+            "max": 6.5,
+            "last": 6.5,
+            "last_time": "2185-07-17 07:00:00",
+            "n_measurements": 4
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Metoprolol Tartrate": "100 mg (PO/NG)",
+          "Sodium Chloride 0.9% Flush": "3 mL (IV)",
+          "PNEUMOcoccal 23-valent": "0.5 mL (IM)"
+        },
+        "discharge_phase_active_medications": {
+          "Metoprolol Tartrate": "100 mg (PO/NG)",
+          "Sodium Chloride 0.9% Flush": "3 mL (IV)",
+          "PNEUMOcoccal 23-valent": "0.5 mL (IM)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 0,
+          "within_visit_added_vs_first24h": [],
+          "within_visit_stopped_vs_first24h": [],
+          "cross_visit_added_vs_prev_discharge": [],
+          "cross_visit_stopped_vs_prev_discharge": [],
+          "cross_visit_dose_or_route_changed": []
+        }
+      }
+    },
+    {
+      "visit_number": 2,
+      "hadm_id": 26399087,
+      "basic_info": {
+        "admittime": "2185-08-01 07:15:00",
+        "dischtime": "2185-08-12 13:00:00",
+        "los_days": 11.24,
+        "days_since_prev_discharge": 14.72,
+        "is_30d_readmission": true,
+        "entered_icu": false,
+        "in_hospital_death": false,
+        "admission_type": "SURGICAL SAME DAY ADMISSION",
+        "admission_location": "PHYSICIAN REFERRAL",
+        "discharge_location": "HOME HEALTH CARE",
+        "initial_service": "SURG",
+        "careunit_trajectory": [
+          "PACU",
+          "Med/Surg"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2185-08-01 07:15:00",
+          "t_cut": "2185-08-01 08:48:00",
+          "t_cut_hours_from_arrival": 1.55,
+          "t_first_escalation": null,
+          "first_escalation_trigger": null,
+          "task1a_pre_escalation_eligible": true
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": null,
+          "edouttime": null,
+          "ed_boarding_hours": null,
+          "pre_t_cut_cxr_clinical_indication": null
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [
+          "Malignant neoplasm of head of pancreas",
+          "Other ascites",
+          "Atrial fibrillation",
+          "Other and unspecified hyperlipidemia",
+          "Long-term (current) use of anticoagulants",
+          "Unspecified pruritic disorder"
+        ],
+        "prior_visit_discharge_medications": {
+          "Metoprolol Tartrate": "100 mg (PO/NG)",
+          "Sodium Chloride 0.9% Flush": "3 mL (IV)",
+          "PNEUMOcoccal 23-valent": "0.5 mL (IM)"
+        },
+        "pre_t_cut_initial_labs": [
+          {
+            "biomarker": "Potassium",
+            "charttime": "2185-08-01 08:44:00",
+            "storetime": "2185-08-01 08:48:00",
+            "hours_from_arrival": 1.55,
+            "value": 4.4,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "3.3-5.1",
+            "delta_vs_prev_visit_discharge": 0.5
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "charttime": "2185-08-01 08:44:00",
+            "storetime": "2185-08-01 08:48:00",
+            "hours_from_arrival": 1.55,
+            "value": 13.3,
+            "uom": "g/dL",
+            "flag": "abnormal",
+            "ref_range": "14-18",
+            "delta_vs_prev_visit_discharge": -0.4
+          },
+          {
+            "biomarker": "Lactate",
+            "charttime": "2185-08-01 08:44:00",
+            "storetime": "2185-08-01 08:48:00",
+            "hours_from_arrival": 1.55,
+            "value": 1.1,
+            "uom": "mmol/L",
+            "flag": "",
+            "ref_range": "0.5-2",
+            "delta_vs_prev_visit_discharge": null
+          }
+        ]
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "53807001",
+            "study_time": "2185-08-09 16:38:17",
+            "hours_from_arrival": 201.39,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11119242/s53807001/7dd480f7-2bcdf0c8-44a6f9a2-c4d719c0-d0e10192.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11119242/s53807001.txt",
+            "chexpert_positive": [
+              "Atelectasis",
+              "Enlarged Cardiomediastinum(?)",
+              "Pleural Effusion(?)"
+            ],
+            "indication": "",
+            "comparison": "___.",
+            "findings": "Interval removal of nasogastric tube. Cardiomediastinal contours are stable. Minor areas of atelectasis are present at both lung bases with otherwise clear lungs. Possible small pleural effusions, but no evidence of pneumothorax.",
+            "impression": "Interval removal of nasogastric tube. Cardiomediastinal contours are stable. Minor areas of atelectasis are present at both lung bases with otherwise clear lungs. Possible small pleural effusions, but no evidence of pneumothorax."
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "49467659",
+            "ecg_time": "2185-08-05 08:55:00",
+            "hours_from_arrival": 97.67,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1111/p11119242/s49467659/49467659",
+            "intervals": {
+              "hr_bpm": 93.0,
+              "rr_ms": 645,
+              "pr_ms": null,
+              "qrs_ms": 82,
+              "qt_ms": 386,
+              "qtc_bazett_ms": 480.6,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -1,
+              "t_axis_deg": 37
+            },
+            "machine_reports": [
+              "Atrial fibrillation with PVC(s) or aberrant ventricular conduction.",
+              "Anteroseptal T wave changes are nonspecific",
+              "Abnormal ECG"
+            ]
+          },
+          {
+            "study_id": "42876190",
+            "ecg_time": "2185-08-05 17:52:00",
+            "hours_from_arrival": 106.62,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1111/p11119242/s42876190/42876190",
+            "intervals": {
+              "hr_bpm": 103.1,
+              "rr_ms": 582,
+              "pr_ms": null,
+              "qrs_ms": 80,
+              "qt_ms": 350,
+              "qtc_bazett_ms": 458.8,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -1,
+              "t_axis_deg": 44
+            },
+            "machine_reports": [
+              "Atrial fibrillation with rapid ventricular response.",
+              "Lead(s) unsuitable for analysis: V5",
+              "Anterior T wave changes are nonspecific",
+              "Abnormal ECG"
+            ]
+          },
+          {
+            "study_id": "44120793",
+            "ecg_time": "2185-08-08 11:45:00",
+            "hours_from_arrival": 172.5,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1111/p11119242/s44120793/44120793",
+            "intervals": {
+              "hr_bpm": 99.0,
+              "rr_ms": 606,
+              "pr_ms": null,
+              "qrs_ms": 82,
+              "qt_ms": 344,
+              "qtc_bazett_ms": 441.9,
+              "p_axis_deg": null,
+              "qrs_axis_deg": 9,
+              "t_axis_deg": 57
+            },
+            "machine_reports": [
+              "Atrial fibrillation.",
+              "Lead(s) unsuitable for analysis: V2",
+              "Anterior T wave changes are nonspecific",
+              "Abnormal ECG"
+            ]
+          },
+          {
+            "study_id": "46599584",
+            "ecg_time": "2185-08-09 08:24:00",
+            "hours_from_arrival": 193.15,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1111/p11119242/s46599584/46599584",
+            "intervals": {
+              "hr_bpm": 134.2,
+              "rr_ms": 447,
+              "pr_ms": null,
+              "qrs_ms": 78,
+              "qt_ms": 308,
+              "qtc_bazett_ms": 460.7,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -3,
+              "t_axis_deg": 100
+            },
+            "machine_reports": [
+              "Atrial fibrillation with rapid ventricular response.",
+              "Extensive ST-T changes are nonspecific",
+              "Abnormal ECG"
+            ]
+          }
+        ],
+        "icu_stays": []
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "1570",
+            "icd_version": 9,
+            "long_title": "Malignant neoplasm of head of pancreas",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "1962",
+            "icd_version": 9,
+            "long_title": "Secondary and unspecified malignant neoplasm of intra-abdominal lymph nodes",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "42731",
+            "icd_version": 9,
+            "long_title": "Atrial fibrillation",
+            "syndrome_tags": [
+              "AFib/Arrhythmia"
+            ]
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "9971",
+            "icd_version": 9,
+            "long_title": "Cardiac complications, not elsewhere classified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "4019",
+            "icd_version": 9,
+            "long_title": "Unspecified essential hypertension",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "V1582",
+            "icd_version": 9,
+            "long_title": "Personal history of tobacco use",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "2724",
+            "icd_version": 9,
+            "long_title": "Other and unspecified hyperlipidemia",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "79029",
+            "icd_version": 9,
+            "long_title": "Other abnormal glucose",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "V5861",
+            "icd_version": 9,
+            "long_title": "Long-term (current) use of anticoagulants",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "V6406",
+            "icd_version": 9,
+            "long_title": "Vaccination not carried out because of patient refusal",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "chartdate": "2185-08-01",
+            "icd_code": "527",
+            "long_title": "Radical pancreaticoduodenectomy"
+          },
+          {
+            "seq_num": 2,
+            "chartdate": "2185-08-01",
+            "icd_code": "5459",
+            "long_title": "Other lysis of peritoneal adhesions"
+          }
+        ],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "260",
+          "description": "MAJOR PANCREAS, LIVER & SHUNT PROCEDURES",
+          "severity": "3",
+          "mortality": "2"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 0.9,
+            "first_time": "2185-08-01 16:19:00",
+            "min": 0.6,
+            "max": 0.9,
+            "last": 0.8,
+            "last_time": "2185-08-11 09:20:00",
+            "n_measurements": 11
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 13.0,
+            "first_time": "2185-08-01 16:19:00",
+            "min": 7.0,
+            "max": 13.0,
+            "last": 12.0,
+            "last_time": "2185-08-11 09:20:00",
+            "n_measurements": 11
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 4.4,
+            "first_time": "2185-08-01 08:44:00",
+            "min": 3.5,
+            "max": 4.7,
+            "last": 4.2,
+            "last_time": "2185-08-11 09:20:00",
+            "n_measurements": 15
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 139.0,
+            "first_time": "2185-08-01 16:19:00",
+            "min": 133.0,
+            "max": 143.0,
+            "last": 135.0,
+            "last_time": "2185-08-11 09:20:00",
+            "n_measurements": 11
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 22.0,
+            "first_time": "2185-08-01 16:19:00",
+            "min": 22.0,
+            "max": 29.0,
+            "last": 28.0,
+            "last_time": "2185-08-11 09:20:00",
+            "n_measurements": 11
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 13.3,
+            "first_time": "2185-08-01 08:44:00",
+            "min": 9.5,
+            "max": 13.9,
+            "last": 10.4,
+            "last_time": "2185-08-11 09:20:00",
+            "n_measurements": 15
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 13.1,
+            "first_time": "2185-08-01 16:19:00",
+            "min": 4.8,
+            "max": 15.6,
+            "last": 13.2,
+            "last_time": "2185-08-11 09:20:00",
+            "n_measurements": 11
+          },
+          {
+            "biomarker": "Lactate",
+            "uom": "mmol/L",
+            "first": 1.1,
+            "first_time": "2185-08-01 08:44:00",
+            "min": 1.1,
+            "max": 2.2,
+            "last": 1.8,
+            "last_time": "2185-08-01 16:18:00",
+            "n_measurements": 4
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Heparin Flush": "1 mL (IV)",
+          "Heparin": "5000 UNIT (SC)",
+          "Metoprolol Tartrate": "7.5 mg (IV)",
+          "CefazoLIN": "2 g (IV)",
+          "MetRONIDAZOLE": "500 mg (IV)",
+          "Dextrose 50%": "12.5 gm (IV)",
+          "Glucagon": "1 mg (IM)",
+          "Glucose Gel": "15 g (PO)",
+          "Pantoprazole": "40 mg (IV)",
+          "Albumin 5%": "25 g (IV)"
+        },
+        "discharge_phase_active_medications": {
+          "Heparin Flush": "1 mL (IV)",
+          "Heparin": "5000 UNIT (SC)",
+          "Insulin": "0 UNIT (SC)",
+          "Digoxin": "0.25 mg (PO/NG)",
+          "Verapamil": "40 mg (PO)",
+          "Metoprolol Tartrate": "125 mg (PO/NG)",
+          "Levofloxacin": "500 mg (PO)",
+          "Warfarin": "2.5 mg (PO/NG)",
+          "Metoprolol Succinate XL": "200 mg (PO)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 0,
+          "within_visit_added_vs_first24h": [
+            "Digoxin",
+            "Insulin",
+            "Levofloxacin",
+            "Metoprolol Succinate XL",
+            "Verapamil",
+            "Warfarin"
+          ],
+          "within_visit_stopped_vs_first24h": [
+            "Albumin 5%",
+            "CefazoLIN",
+            "MetRONIDAZOLE"
+          ],
+          "cross_visit_added_vs_prev_discharge": [
+            "Heparin Flush [1 mL (IV)]",
+            "Heparin [5000 UNIT (SC)]",
+            "Insulin [0 UNIT (SC)]",
+            "Digoxin [0.25 mg (PO/NG)]",
+            "Verapamil [40 mg (PO)]",
+            "Levofloxacin [500 mg (PO)]",
+            "Warfarin [2.5 mg (PO/NG)]",
+            "Metoprolol Succinate XL [200 mg (PO)]"
+          ],
+          "cross_visit_stopped_vs_prev_discharge": [],
+          "cross_visit_dose_or_route_changed": [
+            "Metoprolol Tartrate: 100 mg (PO/NG) -> 125 mg (PO/NG)"
+          ]
+        }
+      }
+    },
+    {
+      "visit_number": 3,
+      "hadm_id": 25698881,
+      "basic_info": {
+        "admittime": "2187-02-06 05:47:00",
+        "dischtime": "2187-02-10 16:59:00",
+        "los_days": 4.47,
+        "days_since_prev_discharge": 542.7,
+        "is_30d_readmission": false,
+        "entered_icu": true,
+        "in_hospital_death": false,
+        "admission_type": "EW EMER.",
+        "admission_location": "EMERGENCY ROOM",
+        "discharge_location": "HOME HEALTH CARE",
+        "initial_service": "MED",
+        "careunit_trajectory": [
+          "Emergency Department",
+          "Medical/Surgical Intensive Care Unit (MICU/SICU)",
+          "Hematology/Oncology"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2187-02-06 04:20:00",
+          "t_cut": "2187-02-06 05:23:01",
+          "t_cut_hours_from_arrival": 1.05,
+          "t_first_escalation": "2187-02-06 05:48:21",
+          "first_escalation_trigger": "ICU admission (Medical/Surgical Intensive Care Unit (MICU/SICU))",
+          "task1a_pre_escalation_eligible": true
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": "2187-02-06 04:20:00",
+          "edouttime": "2187-02-06 08:00:00",
+          "ed_boarding_hours": 3.67,
+          "pre_t_cut_cxr_clinical_indication": "___-year-old male with shortness of breath."
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [
+          "Malignant neoplasm of head of pancreas",
+          "Other ascites",
+          "Atrial fibrillation",
+          "Other and unspecified hyperlipidemia",
+          "Long-term (current) use of anticoagulants",
+          "Unspecified pruritic disorder",
+          "Secondary and unspecified malignant neoplasm of intra-abdominal lymph nodes",
+          "Cardiac complications, not elsewhere classified",
+          "Unspecified essential hypertension",
+          "Personal history of tobacco use"
+        ],
+        "prior_visit_discharge_medications": {
+          "Heparin Flush": "1 mL (IV)",
+          "Heparin": "5000 UNIT (SC)",
+          "Insulin": "0 UNIT (SC)",
+          "Digoxin": "0.25 mg (PO/NG)",
+          "Verapamil": "40 mg (PO)",
+          "Metoprolol Tartrate": "125 mg (PO/NG)",
+          "Levofloxacin": "500 mg (PO)",
+          "Warfarin": "2.5 mg (PO/NG)",
+          "Metoprolol Succinate XL": "200 mg (PO)"
+        },
+        "pre_t_cut_initial_labs": []
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "54267369",
+            "study_time": "2187-02-06 05:23:01",
+            "hours_from_arrival": 1.05,
+            "is_pre_t_cut_input": true,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11119242/s54267369/a8346f44-63ef0725-eec2bbfc-a531ec9b-c87655fb.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11119242/s54267369.txt",
+            "chexpert_positive": [],
+            "indication": "___-year-old male with shortness of breath.",
+            "comparison": "Radiograph from ___, ___ and ___.",
+            "findings": "Bibasilar opacities likely reflect atelectasis, and the heart size is unchanged in size. A Port-A-Cath terminates within the right atrium. Known pulmonary metastases are better evaluated on the prior CT. No focal consolidation is seen.",
+            "impression": "No acute cardiopulmonary process. Known pulmonary metastases are better assessed on the prior CT."
+          },
+          {
+            "study_id": "57588667",
+            "study_time": "2187-02-06 15:11:25",
+            "hours_from_arrival": 10.86,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11119242/s57588667/be8c0f12-77979611-7b4d7e04-7e77d663-db81a20f.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11119242/s57588667.txt",
+            "chexpert_positive": [
+              "Atelectasis",
+              "Cardiomegaly",
+              "Pneumonia"
+            ],
+            "indication": "___/M w/ PMH of pancreatic CA s/p whipple w/ mets to lung, s/p chemo, currently on clinical trial (last chemo 5 days ago) who was transferred from ___ after presenting with cough x 5 days and fever to 102 at home. // eval for pulm edema",
+            "comparison": "___.",
+            "findings": "",
+            "impression": "As compared to the previous radiograph, no relevant change is seen. Right pectoral Port-A-Cath. Borderline size of the cardiac silhouette. No evidence of focal parenchymal opacities suggesting pneumonia. Minimal retrocardiac atelectasis."
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "46170957",
+            "ecg_time": "2187-02-06 05:23:00",
+            "hours_from_arrival": 1.05,
+            "is_pre_t_cut_input": true,
+            "waveform_rel_path": "files/p1111/p11119242/s46170957/46170957",
+            "intervals": {
+              "hr_bpm": 114.1,
+              "rr_ms": 526,
+              "pr_ms": null,
+              "qrs_ms": 84,
+              "qt_ms": 316,
+              "qtc_bazett_ms": 435.7,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -19,
+              "t_axis_deg": 109
+            },
+            "machine_reports": [
+              "Atrial fibrillation with rapid ventricular response",
+              "Ant/septal and lateral ST-T changes are nonspecific",
+              "Abnormal ECG"
+            ]
+          },
+          {
+            "study_id": "43912009",
+            "ecg_time": "2187-02-09 08:32:00",
+            "hours_from_arrival": 76.2,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1111/p11119242/s43912009/43912009",
+            "intervals": {
+              "hr_bpm": 101.0,
+              "rr_ms": 594,
+              "pr_ms": null,
+              "qrs_ms": 80,
+              "qt_ms": 334,
+              "qtc_bazett_ms": 433.4,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -15,
+              "t_axis_deg": 69
+            },
+            "machine_reports": [
+              "Atrial fibrillation with rapid ventricular response",
+              "Ant/septal and lateral ST-T changes are nonspecific",
+              "Abnormal ECG"
+            ]
+          }
+        ],
+        "icu_stays": [
+          {
+            "stay_id": 31650661,
+            "first_careunit": "Medical/Surgical Intensive Care Unit (MICU/SICU)",
+            "last_careunit": "Medical/Surgical Intensive Care Unit (MICU/SICU)",
+            "intime": "2187-02-06 05:48:21",
+            "outtime": "2187-02-08 15:12:38",
+            "los_days": 2.39,
+            "used_vasopressors": false,
+            "vasopressors": [],
+            "used_mechanical_ventilation": false,
+            "ventilation_procedures": [],
+            "ventilator_modes": [],
+            "vital_extremes": {
+              "Heart Rate": "min=73.0, max=127.0 bpm",
+              "NIBP SBP": "min=85.0, max=153.0 mmHg",
+              "NIBP MAP": "min=50.0, max=102.0 mmHg",
+              "Respiratory Rate": "min=20.0, max=44.0 /min",
+              "SpO2": "min=93.0, max=100.0 %",
+              "Temp (F)": "min=97.8, max=101.2 F"
+            }
+          }
+        ]
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "0389",
+            "icd_version": 9,
+            "long_title": "Unspecified septicemia",
+            "syndrome_tags": [
+              "Sepsis"
+            ]
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "486",
+            "icd_version": 9,
+            "long_title": "Pneumonia, organism unspecified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "28800",
+            "icd_version": 9,
+            "long_title": "Neutropenia, unspecified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "2536",
+            "icd_version": 9,
+            "long_title": "Other disorders of neurohypophysis",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "1977",
+            "icd_version": 9,
+            "long_title": "Malignant neoplasm of liver, secondary",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "1970",
+            "icd_version": 9,
+            "long_title": "Secondary malignant neoplasm of lung",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "2875",
+            "icd_version": 9,
+            "long_title": "Thrombocytopenia, unspecified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "99591",
+            "icd_version": 9,
+            "long_title": "Sepsis",
+            "syndrome_tags": [
+              "Sepsis"
+            ]
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "78061",
+            "icd_version": 9,
+            "long_title": "Fever presenting with conditions classified elsewhere",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "V1009",
+            "icd_version": 9,
+            "long_title": "Personal history of malignant neoplasm of other gastrointestinal tract",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "720",
+          "description": "SEPTICEMIA & DISSEMINATED INFECTIONS",
+          "severity": "3",
+          "mortality": "3"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 0.7,
+            "first_time": "2187-02-06 06:00:00",
+            "min": 0.6,
+            "max": 0.9,
+            "last": 0.6,
+            "last_time": "2187-02-10 05:00:00",
+            "n_measurements": 7
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 9.0,
+            "first_time": "2187-02-06 06:00:00",
+            "min": 9.0,
+            "max": 12.0,
+            "last": 11.0,
+            "last_time": "2187-02-10 05:00:00",
+            "n_measurements": 7
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 3.9,
+            "first_time": "2187-02-06 06:00:00",
+            "min": 3.5,
+            "max": 4.1,
+            "last": 4.1,
+            "last_time": "2187-02-10 05:00:00",
+            "n_measurements": 7
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 134.0,
+            "first_time": "2187-02-06 06:00:00",
+            "min": 130.0,
+            "max": 140.0,
+            "last": 140.0,
+            "last_time": "2187-02-10 05:00:00",
+            "n_measurements": 7
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 22.0,
+            "first_time": "2187-02-06 06:00:00",
+            "min": 22.0,
+            "max": 26.0,
+            "last": 25.0,
+            "last_time": "2187-02-10 05:00:00",
+            "n_measurements": 7
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 8.7,
+            "first_time": "2187-02-06 06:00:00",
+            "min": 7.7,
+            "max": 9.0,
+            "last": 8.2,
+            "last_time": "2187-02-10 05:00:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 1.2,
+            "first_time": "2187-02-06 06:00:00",
+            "min": 1.2,
+            "max": 3.3,
+            "last": 3.3,
+            "last_time": "2187-02-10 05:00:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "Lactate",
+            "uom": "mmol/L",
+            "first": 2.5,
+            "first_time": "2187-02-06 06:14:00",
+            "min": 1.4,
+            "max": 3.0,
+            "last": 1.4,
+            "last_time": "2187-02-06 20:54:00",
+            "n_measurements": 3
+          },
+          {
+            "biomarker": "NT-proBNP",
+            "uom": "pg/mL",
+            "first": 2480.0,
+            "first_time": "2187-02-06 06:00:00",
+            "min": 2480.0,
+            "max": 2480.0,
+            "last": 2480.0,
+            "last_time": "2187-02-06 06:00:00",
+            "n_measurements": 1
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Potassium Chloride Replacement": "40 mEq (PO)",
+          "Enoxaparin Sodium": "80 mg (SC)",
+          "Verapamil": "40 mg (PO)",
+          "Vancomycin": "1000 mg (IV)",
+          "Azithromycin": "500 mg (PO/NG)",
+          "Metoprolol Tartrate": "100 mg (PO/NG)",
+          "Insulin": "0 UNIT (SC)",
+          "CefePIME": "2 g (IV)",
+          "Furosemide": "20 mg (IV)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Ipratropium-Albuterol Neb": "1 NEB (NEB)"
+        },
+        "discharge_phase_active_medications": {
+          "Enoxaparin Sodium": "80 mg (SC)",
+          "Verapamil": "40 mg (PO)",
+          "Azithromycin": "500 mg (PO/NG)",
+          "Insulin": "6 UNIT (SC)",
+          "CefePIME": "2 g (IV)",
+          "Ipratropium-Albuterol Neb": "1 NEB (NEB)",
+          "Vancomycin": "1000 mg (IV)",
+          "Digoxin": "0.25 mg (PO/NG)",
+          "Heparin Flush": "5 mL (IV)",
+          "Potassium Chloride Replacement": "80 mEq (PO)",
+          "Metoprolol Tartrate": "125 mg (PO/NG)",
+          "Metoprolol Succinate XL": "200 mg (PO)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 2,
+          "within_visit_added_vs_first24h": [
+            "Digoxin",
+            "Heparin Flush",
+            "Metoprolol Succinate XL"
+          ],
+          "within_visit_stopped_vs_first24h": [
+            "Albuterol 0.083% Neb Soln",
+            "Furosemide"
+          ],
+          "cross_visit_added_vs_prev_discharge": [
+            "Enoxaparin Sodium [80 mg (SC)]",
+            "Azithromycin [500 mg (PO/NG)]",
+            "CefePIME [2 g (IV)]",
+            "Ipratropium-Albuterol Neb [1 NEB (NEB)]",
+            "Vancomycin [1000 mg (IV)]",
+            "Potassium Chloride Replacement [80 mEq (PO)]"
+          ],
+          "cross_visit_stopped_vs_prev_discharge": [
+            "Heparin [5000 UNIT (SC)]",
+            "Levofloxacin [500 mg (PO)]",
+            "Warfarin [2.5 mg (PO/NG)]"
+          ],
+          "cross_visit_dose_or_route_changed": [
+            "Insulin: 0 UNIT (SC) -> 6 UNIT (SC)",
+            "Heparin Flush: 1 mL (IV) -> 5 mL (IV)"
+          ]
+        }
+      }
+    },
+    {
+      "visit_number": 4,
+      "hadm_id": 26275000,
+      "basic_info": {
+        "admittime": "2187-04-10 19:32:00",
+        "dischtime": "2187-04-13 12:32:00",
+        "los_days": 2.71,
+        "days_since_prev_discharge": 59.11,
+        "is_30d_readmission": false,
+        "entered_icu": false,
+        "in_hospital_death": false,
+        "admission_type": "EW EMER.",
+        "admission_location": "EMERGENCY ROOM",
+        "discharge_location": "HOME HEALTH CARE",
+        "initial_service": "MED",
+        "careunit_trajectory": [
+          "Emergency Department",
+          "Med/Surg/GYN"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2187-04-10 17:35:00",
+          "t_cut": "2187-04-10 19:34:00",
+          "t_cut_hours_from_arrival": 1.98,
+          "t_first_escalation": null,
+          "first_escalation_trigger": null,
+          "task1a_pre_escalation_eligible": true
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": "2187-04-10 17:35:00",
+          "edouttime": "2187-04-10 21:33:00",
+          "ed_boarding_hours": 3.97,
+          "pre_t_cut_cxr_clinical_indication": "___ year old man with pancreatic ca p/w SOB // Pulmonary edema vs PNA"
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [
+          "Malignant neoplasm of head of pancreas",
+          "Other ascites",
+          "Atrial fibrillation",
+          "Other and unspecified hyperlipidemia",
+          "Long-term (current) use of anticoagulants",
+          "Unspecified pruritic disorder",
+          "Secondary and unspecified malignant neoplasm of intra-abdominal lymph nodes",
+          "Cardiac complications, not elsewhere classified",
+          "Unspecified essential hypertension",
+          "Personal history of tobacco use",
+          "Unspecified septicemia",
+          "Pneumonia, organism unspecified"
+        ],
+        "prior_visit_discharge_medications": {
+          "Enoxaparin Sodium": "80 mg (SC)",
+          "Verapamil": "40 mg (PO)",
+          "Azithromycin": "500 mg (PO/NG)",
+          "Insulin": "6 UNIT (SC)",
+          "CefePIME": "2 g (IV)",
+          "Ipratropium-Albuterol Neb": "1 NEB (NEB)",
+          "Vancomycin": "1000 mg (IV)",
+          "Digoxin": "0.25 mg (PO/NG)",
+          "Heparin Flush": "5 mL (IV)",
+          "Potassium Chloride Replacement": "80 mEq (PO)",
+          "Metoprolol Tartrate": "125 mg (PO/NG)",
+          "Metoprolol Succinate XL": "200 mg (PO)"
+        },
+        "pre_t_cut_initial_labs": [
+          {
+            "biomarker": "Creatinine",
+            "charttime": "2187-04-10 18:20:00",
+            "storetime": "2187-04-10 19:34:00",
+            "hours_from_arrival": 1.98,
+            "value": 0.7,
+            "uom": "mg/dL",
+            "flag": "",
+            "ref_range": "0.5-1.2",
+            "delta_vs_prev_visit_discharge": 0.1
+          },
+          {
+            "biomarker": "BUN",
+            "charttime": "2187-04-10 18:20:00",
+            "storetime": "2187-04-10 19:34:00",
+            "hours_from_arrival": 1.98,
+            "value": 9.0,
+            "uom": "mg/dL",
+            "flag": "",
+            "ref_range": "6-20",
+            "delta_vs_prev_visit_discharge": -2.0
+          },
+          {
+            "biomarker": "Potassium",
+            "charttime": "2187-04-10 18:20:00",
+            "storetime": "2187-04-10 19:34:00",
+            "hours_from_arrival": 1.98,
+            "value": 4.4,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "3.3-5.1",
+            "delta_vs_prev_visit_discharge": 0.3
+          },
+          {
+            "biomarker": "Sodium",
+            "charttime": "2187-04-10 18:20:00",
+            "storetime": "2187-04-10 19:34:00",
+            "hours_from_arrival": 1.98,
+            "value": 132.0,
+            "uom": "mEq/L",
+            "flag": "abnormal",
+            "ref_range": "133-145",
+            "delta_vs_prev_visit_discharge": -8.0
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "charttime": "2187-04-10 18:20:00",
+            "storetime": "2187-04-10 19:34:00",
+            "hours_from_arrival": 1.98,
+            "value": 23.0,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "22-32",
+            "delta_vs_prev_visit_discharge": -2.0
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "charttime": "2187-04-10 18:20:00",
+            "storetime": "2187-04-10 18:58:00",
+            "hours_from_arrival": 1.38,
+            "value": 7.8,
+            "uom": "g/dL",
+            "flag": "abnormal",
+            "ref_range": "14-18",
+            "delta_vs_prev_visit_discharge": -0.4
+          },
+          {
+            "biomarker": "WBC",
+            "charttime": "2187-04-10 18:20:00",
+            "storetime": "2187-04-10 18:58:00",
+            "hours_from_arrival": 1.38,
+            "value": 3.3,
+            "uom": "K/uL",
+            "flag": "abnormal",
+            "ref_range": "4-11",
+            "delta_vs_prev_visit_discharge": 0.0
+          },
+          {
+            "biomarker": "NT-proBNP",
+            "charttime": "2187-04-10 18:20:00",
+            "storetime": "2187-04-10 19:34:00",
+            "hours_from_arrival": 1.98,
+            "value": 2363.0,
+            "uom": "pg/mL",
+            "flag": "abnormal",
+            "ref_range": "0-229",
+            "delta_vs_prev_visit_discharge": -117.0
+          }
+        ]
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "54759054",
+            "study_time": "2187-04-10 17:54:33",
+            "hours_from_arrival": 0.33,
+            "is_pre_t_cut_input": true,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11119242/s54759054/ff18e979-b12103dc-f0244858-e5215f08-66a6e4c0.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11119242/s54759054.txt",
+            "chexpert_positive": [
+              "Edema",
+              "Lung Opacity",
+              "Pleural Effusion(?)",
+              "Pneumonia(?)"
+            ],
+            "indication": "___ year old man with pancreatic ca p/w SOB // Pulmonary edema vs PNA",
+            "comparison": "___",
+            "findings": "Right-sided Port-A-Cath is seen, similar in position. The pneumothorax is seen. There are low lung volumes and probable small bilateral pleural effusions. Bilateral perihilar opacities suggests mild pulmonary edema. Patchy right base opacity may be due to combination of pleural effusion and pulmonary edema, although infectious process is not excluded in the appropriate clinical setting. Cardiac and mediastinal silhouettes are stable.",
+            "impression": "Low lung volumes and probable small bilateral pleural effusions. Mild pulmonary edema. Patchy right base opacity may be due to combination of pleural effusion and pulmonary edema, although infectious process is not excluded in the appropriate clinical setting."
+          },
+          {
+            "study_id": "58568993",
+            "study_time": "2187-04-12 09:50:13",
+            "hours_from_arrival": 40.25,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "LL",
+              "PA"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11119242/s58568993/501e0e98-059b48bf-2c9825a7-6b5a8ce2-3b84ca2d.jpg",
+              "CXR/files/p11/p11119242/s58568993/a5ee54cf-1e6d96ad-4ee5331e-671b6b9f-85eac467.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11119242/s58568993.txt",
+            "chexpert_positive": [
+              "Atelectasis",
+              "Cardiomegaly",
+              "Pleural Effusion",
+              "Lung Opacity(?)"
+            ],
+            "indication": "___ year old man with noncardiogenic pulmonary edema and possible pna // pt has turned the corner and appears improved making noncardiogenic pulm edema likely source of cough/sob but evaluate for any improvement in the opacity seen to see if can rule out pna",
+            "comparison": "___.",
+            "findings": "",
+            "impression": "As compared to the previous image, the lung volumes have increased, likely reflecting improved ventilation. The pre-existing basal opacities have almost completely cleared, there only is a minimal atelectasis in the retrocardiac lung area. Better seen on the lateral than on the frontal radiograph are bilateral pleural effusions, restricted to the lateral and dorsal aspect 's of the costophrenic sinuses. No new focal parenchymal opacity. Borderline size of the cardiac silhouette. Mild elongation of the descending aorta. Unchanged position of the right pectoral Port-A-Cath."
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "45748127",
+            "ecg_time": "2187-04-10 17:45:00",
+            "hours_from_arrival": 0.17,
+            "is_pre_t_cut_input": true,
+            "waveform_rel_path": "files/p1111/p11119242/s45748127/45748127",
+            "intervals": {
+              "hr_bpm": 69.0,
+              "rr_ms": 869,
+              "pr_ms": null,
+              "qrs_ms": 84,
+              "qt_ms": 376,
+              "qtc_bazett_ms": 403.3,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -3,
+              "t_axis_deg": 46
+            },
+            "machine_reports": [
+              "Atrial fibrillation",
+              "Ant/septal and lateral ST-T changes are nonspecific",
+              "Abnormal ECG"
+            ]
+          }
+        ],
+        "icu_stays": []
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "514",
+            "icd_version": 9,
+            "long_title": "Pulmonary congestion and hypostasis",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "1970",
+            "icd_version": 9,
+            "long_title": "Secondary malignant neoplasm of lung",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "1977",
+            "icd_version": 9,
+            "long_title": "Malignant neoplasm of liver, secondary",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "1962",
+            "icd_version": 9,
+            "long_title": "Secondary and unspecified malignant neoplasm of intra-abdominal lymph nodes",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "42731",
+            "icd_version": 9,
+            "long_title": "Atrial fibrillation",
+            "syndrome_tags": [
+              "AFib/Arrhythmia"
+            ]
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "2859",
+            "icd_version": 9,
+            "long_title": "Anemia, unspecified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "24900",
+            "icd_version": 9,
+            "long_title": "Secondary diabetes mellitus without mention of complication, not stated as uncontrolled, or unspecified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "2761",
+            "icd_version": 9,
+            "long_title": "Hyposmolality and/or hyponatremia",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "496",
+            "icd_version": 9,
+            "long_title": "Chronic airway obstruction, not elsewhere classified",
+            "syndrome_tags": [
+              "COPD/Resp"
+            ]
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "4019",
+            "icd_version": 9,
+            "long_title": "Unspecified essential hypertension",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "143",
+          "description": "OTHER RESPIRATORY DIAGNOSES EXCEPT SIGNS, SYMPTOMS & MINOR DIAGNOSES",
+          "severity": "2",
+          "mortality": "3"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 0.7,
+            "first_time": "2187-04-10 18:20:00",
+            "min": 0.7,
+            "max": 0.7,
+            "last": 0.7,
+            "last_time": "2187-04-13 05:48:00",
+            "n_measurements": 5
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 9.0,
+            "first_time": "2187-04-10 18:20:00",
+            "min": 7.0,
+            "max": 10.0,
+            "last": 9.0,
+            "last_time": "2187-04-13 05:48:00",
+            "n_measurements": 5
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 4.4,
+            "first_time": "2187-04-10 18:20:00",
+            "min": 4.0,
+            "max": 4.4,
+            "last": 4.0,
+            "last_time": "2187-04-13 05:48:00",
+            "n_measurements": 5
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 132.0,
+            "first_time": "2187-04-10 18:20:00",
+            "min": 132.0,
+            "max": 138.0,
+            "last": 138.0,
+            "last_time": "2187-04-13 05:48:00",
+            "n_measurements": 5
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 23.0,
+            "first_time": "2187-04-10 18:20:00",
+            "min": 23.0,
+            "max": 29.0,
+            "last": 27.0,
+            "last_time": "2187-04-13 05:48:00",
+            "n_measurements": 5
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 7.8,
+            "first_time": "2187-04-10 18:20:00",
+            "min": 7.7,
+            "max": 8.1,
+            "last": 8.1,
+            "last_time": "2187-04-13 05:48:00",
+            "n_measurements": 4
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 3.3,
+            "first_time": "2187-04-10 18:20:00",
+            "min": 2.6,
+            "max": 3.5,
+            "last": 3.4,
+            "last_time": "2187-04-13 05:48:00",
+            "n_measurements": 4
+          },
+          {
+            "biomarker": "NT-proBNP",
+            "uom": "pg/mL",
+            "first": 2363.0,
+            "first_time": "2187-04-10 18:20:00",
+            "min": 976.0,
+            "max": 2363.0,
+            "last": 976.0,
+            "last_time": "2187-04-12 06:41:00",
+            "n_measurements": 2
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Ipratropium-Albuterol Neb": "1 NEB (NEB)",
+          "Insulin": "6 UNIT (SC)",
+          "Metoprolol Succinate XL": "350 mg (PO)",
+          "Heparin Flush": "5 mL (IV)",
+          "Furosemide": "40 mg (IV)",
+          "Digoxin": "0.25 mg (PO/NG)",
+          "Enoxaparin Sodium": "80 mg (SC)",
+          "Metoprolol Tartrate": "87.5 mg (PO/NG)"
+        },
+        "discharge_phase_active_medications": {
+          "Insulin": "0 UNIT (SC)",
+          "Heparin Flush": "5 mL (IV)",
+          "Digoxin": "0.25 mg (PO/NG)",
+          "Enoxaparin Sodium": "80 mg (SC)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Ipratropium-Albuterol Neb": "1 NEB (NEB)",
+          "Metoprolol Tartrate": "75 mg (PO/NG)",
+          "Verapamil": "40 mg (PO)",
+          "Furosemide": "40 mg (PO/NG)",
+          "Enoxaparin": "80 mg (SC)",
+          "Metoprolol Succinate XL": "300 mg (PO)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 89,
+          "within_visit_added_vs_first24h": [
+            "Enoxaparin",
+            "Verapamil"
+          ],
+          "within_visit_stopped_vs_first24h": [],
+          "cross_visit_added_vs_prev_discharge": [
+            "Albuterol 0.083% Neb Soln [1 NEB (IH)]",
+            "Furosemide [40 mg (PO/NG)]",
+            "Enoxaparin [80 mg (SC)]"
+          ],
+          "cross_visit_stopped_vs_prev_discharge": [
+            "Azithromycin [500 mg (PO/NG)]",
+            "CefePIME [2 g (IV)]",
+            "Vancomycin [1000 mg (IV)]",
+            "Potassium Chloride Replacement [80 mEq (PO)]"
+          ],
+          "cross_visit_dose_or_route_changed": [
+            "Insulin: 6 UNIT (SC) -> 0 UNIT (SC)",
+            "Metoprolol Tartrate: 125 mg (PO/NG) -> 75 mg (PO/NG)",
+            "Metoprolol Succinate XL: 200 mg (PO) -> 300 mg (PO)"
+          ]
+        }
+      }
+    },
+    {
+      "visit_number": 5,
+      "hadm_id": 25719666,
+      "basic_info": {
+        "admittime": "2187-06-14 10:35:00",
+        "dischtime": "2187-06-26 14:15:00",
+        "los_days": 12.15,
+        "days_since_prev_discharge": 61.92,
+        "is_30d_readmission": false,
+        "entered_icu": true,
+        "in_hospital_death": true,
+        "admission_type": "DIRECT EMER.",
+        "admission_location": "CLINIC REFERRAL",
+        "discharge_location": "DIED",
+        "initial_service": "OMED",
+        "careunit_trajectory": [
+          "Hematology/Oncology",
+          "Medical/Surgical Intensive Care Unit (MICU/SICU)"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2187-06-14 08:45:00",
+          "t_cut": "2187-06-14 13:09:06",
+          "t_cut_hours_from_arrival": 4.4,
+          "t_first_escalation": "2187-06-24 07:13:00",
+          "first_escalation_trigger": "ICU procedure (Endotracheal Intubation)",
+          "task1a_pre_escalation_eligible": true
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": null,
+          "edouttime": null,
+          "ed_boarding_hours": null,
+          "pre_t_cut_cxr_clinical_indication": "___ year old man with metastatic pancreatic cancer admitted with fever of 102 from clinic. // Please evaluate for pulmonary infection."
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [
+          "Malignant neoplasm of head of pancreas",
+          "Other ascites",
+          "Atrial fibrillation",
+          "Other and unspecified hyperlipidemia",
+          "Long-term (current) use of anticoagulants",
+          "Unspecified pruritic disorder",
+          "Secondary and unspecified malignant neoplasm of intra-abdominal lymph nodes",
+          "Cardiac complications, not elsewhere classified",
+          "Unspecified essential hypertension",
+          "Personal history of tobacco use",
+          "Unspecified septicemia",
+          "Pneumonia, organism unspecified"
+        ],
+        "prior_visit_discharge_medications": {
+          "Insulin": "0 UNIT (SC)",
+          "Heparin Flush": "5 mL (IV)",
+          "Digoxin": "0.25 mg (PO/NG)",
+          "Enoxaparin Sodium": "80 mg (SC)",
+          "Albuterol 0.083% Neb Soln": "1 NEB (IH)",
+          "Ipratropium-Albuterol Neb": "1 NEB (NEB)",
+          "Metoprolol Tartrate": "75 mg (PO/NG)",
+          "Verapamil": "40 mg (PO)",
+          "Furosemide": "40 mg (PO/NG)",
+          "Enoxaparin": "80 mg (SC)",
+          "Metoprolol Succinate XL": "300 mg (PO)"
+        },
+        "pre_t_cut_initial_labs": [
+          {
+            "biomarker": "Creatinine",
+            "charttime": "2187-06-14 08:45:00",
+            "storetime": "2187-06-14 09:35:00",
+            "hours_from_arrival": 0.83,
+            "value": 0.7,
+            "uom": "mg/dL",
+            "flag": "",
+            "ref_range": "0.5-1.2",
+            "delta_vs_prev_visit_discharge": 0.0
+          },
+          {
+            "biomarker": "BUN",
+            "charttime": "2187-06-14 08:45:00",
+            "storetime": "2187-06-14 09:35:00",
+            "hours_from_arrival": 0.83,
+            "value": 9.0,
+            "uom": "mg/dL",
+            "flag": "",
+            "ref_range": "6-20",
+            "delta_vs_prev_visit_discharge": 0.0
+          },
+          {
+            "biomarker": "Potassium",
+            "charttime": "2187-06-14 08:45:00",
+            "storetime": "2187-06-14 09:35:00",
+            "hours_from_arrival": 0.83,
+            "value": 3.1,
+            "uom": "mEq/L",
+            "flag": "abnormal",
+            "ref_range": "3.3-5.1",
+            "delta_vs_prev_visit_discharge": -0.9
+          },
+          {
+            "biomarker": "Sodium",
+            "charttime": "2187-06-14 08:45:00",
+            "storetime": "2187-06-14 09:35:00",
+            "hours_from_arrival": 0.83,
+            "value": 133.0,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "133-145",
+            "delta_vs_prev_visit_discharge": -5.0
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "charttime": "2187-06-14 08:45:00",
+            "storetime": "2187-06-14 09:35:00",
+            "hours_from_arrival": 0.83,
+            "value": 27.0,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "22-32",
+            "delta_vs_prev_visit_discharge": 0.0
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "charttime": "2187-06-14 08:45:00",
+            "storetime": "2187-06-14 09:05:00",
+            "hours_from_arrival": 0.33,
+            "value": 7.8,
+            "uom": "g/dL",
+            "flag": "abnormal",
+            "ref_range": "13.7-17.5",
+            "delta_vs_prev_visit_discharge": -0.3
+          },
+          {
+            "biomarker": "WBC",
+            "charttime": "2187-06-14 08:45:00",
+            "storetime": "2187-06-14 09:05:00",
+            "hours_from_arrival": 0.33,
+            "value": 5.5,
+            "uom": "K/uL",
+            "flag": "",
+            "ref_range": "4-10",
+            "delta_vs_prev_visit_discharge": 2.1
+          }
+        ]
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "52508967",
+            "study_time": "2187-06-14 13:09:06",
+            "hours_from_arrival": 4.4,
+            "is_pre_t_cut_input": true,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11119242/s52508967/d883a412-9884e947-4e6293ee-2bcd9ed8-5019025a.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11119242/s52508967.txt",
+            "chexpert_positive": [
+              "Atelectasis",
+              "Enlarged Cardiomediastinum",
+              "Lung Opacity",
+              "Pleural Effusion",
+              "Pneumonia(?)"
+            ],
+            "indication": "___ year old man with metastatic pancreatic cancer admitted with fever of 102 from clinic. // Please evaluate for pulmonary infection.",
+            "comparison": "",
+            "findings": "",
+            "impression": "As compared to ___ radiograph, lung volumes are lower with associated accentuation of cardiomediastinal contours in crowding of bronchovascular structures. New bibasilar patchy opacities have developed, left greater than right, which could potentially be due to developing pneumonia in the appropriate clinical setting, particularly at the left base. Aspiration is an additional consideration. Exam is otherwise remarkable for small left pleural effusion and linear atelectasis in the right lower lobe."
+          },
+          {
+            "study_id": "53455616",
+            "study_time": "2187-06-24 06:34:17",
+            "hours_from_arrival": 237.82,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11119242/s53455616/6c443fea-343389ef-d356aa38-c1c8dc7e-81e91161.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11119242/s53455616.txt",
+            "chexpert_positive": [
+              "Atelectasis",
+              "Cardiomegaly",
+              "Edema",
+              "Pleural Effusion"
+            ],
+            "indication": "___ year old man with dyspnea // ? pulmonary edema",
+            "comparison": "A ___.",
+            "findings": "",
+            "impression": "As compared to the previous radiograph, the patient has developed a moderate left pleural effusion with subsequent retrocardiac atelectasis. A new right pleural effusion is minimal. Signs of mild to moderate pulmonary edema and borderline size of the cardiac silhouette. The right pectoral Port-A-Cath is unchanged."
+          },
+          {
+            "study_id": "55619710",
+            "study_time": "2187-06-24 07:37:57",
+            "hours_from_arrival": 238.88,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11119242/s55619710/5aad4307-1fa1c078-72daf037-d096b8cd-e221b334.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11119242/s55619710.txt",
+            "chexpert_positive": [
+              "Atelectasis",
+              "Pleural Effusion",
+              "Support Devices"
+            ],
+            "indication": "___ year old man with new intubation // placement",
+            "comparison": "___.",
+            "findings": "",
+            "impression": "As compared to the previous image, the patient is now intubated. The tip of the endotracheal tube projects approximately 6 cm above the carina. The device could be advanced by 1-2 cm. A nasogastric tube shows a normal course, the tip projects over the proximal parts of the stomach. A pre-existing right central venous access line is constant. Unchanged low lung volumes and left pleural effusion with subsequent areas of atelectasis. Minimal fluid overload but no overt pulmonary edema. No pneumothorax."
+          },
+          {
+            "study_id": "53454319",
+            "study_time": "2187-06-25 09:22:14",
+            "hours_from_arrival": 264.62,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p11/p11119242/s53454319/d0bf3a00-bea58e9d-048f12db-0981a6d6-6606f1fb.jpg"
+            ],
+            "report_path": "cxr_report/p11/p11119242/s53454319.txt",
+            "chexpert_positive": [
+              "Edema",
+              "Pleural Effusion"
+            ],
+            "indication": "___-year-old man with a history of CHF, now with sepsis secondary to cholangitis and net positive 14 L. Concern for volume overload.",
+            "comparison": "Multiple prior chest radiographs, most recent from ___.",
+            "findings": "New right IJ catheter ends in the lower SVC. Right Port-A-Cath ends at the cavoatrial junction. Endotracheal tube ends 4.7 cm above the carina and NG tube extends into the stomach. New, mild to moderate pulmonary edema. Increased, moderate to large left pleural effusion and new, small right pleural effusion. Interval widening of the mediastinum suggests increased venous distention. Obscuration of the heart borders precludes assessment of heart size.",
+            "impression": "New, mild to moderate pulmonary edema and increasing, moderate left pleural effusion and new, moderate right pleural effusion indicate volume overload."
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "43709716",
+            "ecg_time": "2187-06-26 08:27:00",
+            "hours_from_arrival": 287.7,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1111/p11119242/s43709716/43709716",
+            "intervals": {
+              "hr_bpm": 117.2,
+              "rr_ms": 512,
+              "pr_ms": null,
+              "qrs_ms": 92,
+              "qt_ms": 348,
+              "qtc_bazett_ms": 486.3,
+              "p_axis_deg": null,
+              "qrs_axis_deg": 0,
+              "t_axis_deg": 7
+            },
+            "machine_reports": [
+              "Atrial fibrillation with rapid ventricular response.",
+              "Indeterminate axis",
+              "Possible anterior infarct - age undetermined",
+              "Generalized low QRS voltages",
+              "Abnormal ECG"
+            ]
+          }
+        ],
+        "icu_stays": [
+          {
+            "stay_id": 37392178,
+            "first_careunit": "Medical/Surgical Intensive Care Unit (MICU/SICU)",
+            "last_careunit": "Medical/Surgical Intensive Care Unit (MICU/SICU)",
+            "intime": "2187-06-24 07:13:29",
+            "outtime": "2187-06-26 17:29:29",
+            "los_days": 2.43,
+            "used_vasopressors": true,
+            "vasopressors": [
+              {
+                "agent": "Norepinephrine",
+                "events": 24,
+                "max_rate": 0.511,
+                "rate_uom": "mcg/kg/min"
+              },
+              {
+                "agent": "Phenylephrine",
+                "events": 6,
+                "max_rate": 2.002,
+                "rate_uom": "mcg/kg/min"
+              },
+              {
+                "agent": "Dopamine",
+                "events": 6,
+                "max_rate": 7.002,
+                "rate_uom": "mcg/kg/min"
+              },
+              {
+                "agent": "Vasopressin",
+                "events": 5,
+                "max_rate": 2.4,
+                "rate_uom": "units/hour"
+              }
+            ],
+            "used_mechanical_ventilation": true,
+            "ventilation_procedures": [
+              "Endotracheal Intubation",
+              "Invasive Mechanical Ventilation"
+            ],
+            "ventilator_modes": [
+              "CMV/ASSIST",
+              "CMV/ASSIST/AutoFlow",
+              "CPAP/PSV",
+              "Standby",
+              "VOL/AC"
+            ],
+            "vital_extremes": {
+              "Heart Rate": "min=64.0, max=145.0 bpm",
+              "Arterial SBP": "min=35.0, max=127.0 mmHg",
+              "Arterial MAP": "min=22.0, max=97.0 mmHg",
+              "NIBP SBP": "min=63.0, max=115.0 mmHg",
+              "NIBP MAP": "min=51.0, max=86.0 mmHg",
+              "Respiratory Rate": "min=8.0, max=39.0 /min",
+              "SpO2": "min=91.0, max=100.0 %",
+              "Temp (F)": "min=97.5, max=105.7 F",
+              "Temp (C)": "min=35.9, max=41.2 C",
+              "FiO2": "min=30.0, max=100.0 %",
+              "PEEP": "min=5.0, max=5.0 cmH2O"
+            }
+          }
+        ]
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "5761",
+            "icd_version": 9,
+            "long_title": "Cholangitis",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "5762",
+            "icd_version": 9,
+            "long_title": "Obstruction of bile duct",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "03843",
+            "icd_version": 9,
+            "long_title": "Septicemia due to pseudomonas",
+            "syndrome_tags": [
+              "Sepsis"
+            ]
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "51881",
+            "icd_version": 9,
+            "long_title": "Acute respiratory failure",
+            "syndrome_tags": [
+              "COPD/Resp"
+            ]
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "78552",
+            "icd_version": 9,
+            "long_title": "Septic shock",
+            "syndrome_tags": [
+              "Sepsis"
+            ]
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "5119",
+            "icd_version": 9,
+            "long_title": "Unspecified pleural effusion",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "99592",
+            "icd_version": 9,
+            "long_title": "Severe sepsis",
+            "syndrome_tags": [
+              "Sepsis"
+            ]
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "7907",
+            "icd_version": 9,
+            "long_title": "Bacteremia",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "1570",
+            "icd_version": 9,
+            "long_title": "Malignant neoplasm of head of pancreas",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "00845",
+            "icd_version": 9,
+            "long_title": "Intestinal infection due to Clostridium difficile",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "chartdate": "2187-06-18",
+            "icd_code": "9705",
+            "long_title": "Replacement of stent (tube) in biliary or pancreatic duct"
+          },
+          {
+            "seq_num": 2,
+            "chartdate": "2187-06-24",
+            "icd_code": "9671",
+            "long_title": "Continuous invasive mechanical ventilation for less than 96 consecutive hours"
+          },
+          {
+            "seq_num": 3,
+            "chartdate": "2187-06-17",
+            "icd_code": "5198",
+            "long_title": "Other percutaneous procedures on biliary tract"
+          },
+          {
+            "seq_num": 4,
+            "chartdate": "2187-06-24",
+            "icd_code": "9604",
+            "long_title": "Insertion of endotracheal tube"
+          },
+          {
+            "seq_num": 5,
+            "chartdate": "2187-06-24",
+            "icd_code": "5198",
+            "long_title": "Other percutaneous procedures on biliary tract"
+          },
+          {
+            "seq_num": 6,
+            "chartdate": "2187-06-24",
+            "icd_code": "3897",
+            "long_title": "Central venous catheter placement with guidance"
+          }
+        ],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "284",
+          "description": "DISORDERS OF GALLBLADDER & BILIARY TRACT",
+          "severity": "3",
+          "mortality": "3"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 0.7,
+            "first_time": "2187-06-14 08:45:00",
+            "min": 0.5,
+            "max": 2.9,
+            "last": 2.9,
+            "last_time": "2187-06-26 11:57:00",
+            "n_measurements": 15
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 9.0,
+            "first_time": "2187-06-14 08:45:00",
+            "min": 8.0,
+            "max": 20.0,
+            "last": 20.0,
+            "last_time": "2187-06-26 11:57:00",
+            "n_measurements": 15
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 3.1,
+            "first_time": "2187-06-14 08:45:00",
+            "min": 3.1,
+            "max": 6.5,
+            "last": 6.5,
+            "last_time": "2187-06-26 11:57:00",
+            "n_measurements": 16
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 133.0,
+            "first_time": "2187-06-14 08:45:00",
+            "min": 129.0,
+            "max": 139.0,
+            "last": 132.0,
+            "last_time": "2187-06-26 11:57:00",
+            "n_measurements": 16
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 27.0,
+            "first_time": "2187-06-14 08:45:00",
+            "min": 6.0,
+            "max": 30.0,
+            "last": 6.0,
+            "last_time": "2187-06-26 11:57:00",
+            "n_measurements": 15
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 7.8,
+            "first_time": "2187-06-14 08:45:00",
+            "min": 7.0,
+            "max": 11.3,
+            "last": 9.3,
+            "last_time": "2187-06-26 05:49:00",
+            "n_measurements": 13
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 5.5,
+            "first_time": "2187-06-14 08:45:00",
+            "min": 3.7,
+            "max": 39.5,
+            "last": 28.7,
+            "last_time": "2187-06-26 05:49:00",
+            "n_measurements": 13
+          },
+          {
+            "biomarker": "Lactate",
+            "uom": "mmol/L",
+            "first": 6.4,
+            "first_time": "2187-06-24 11:04:00",
+            "min": 6.4,
+            "max": 15.5,
+            "last": 15.5,
+            "last_time": "2187-06-26 12:12:00",
+            "n_measurements": 11
+          },
+          {
+            "biomarker": "Troponin-T",
+            "uom": "ng/mL",
+            "first": 0.03,
+            "first_time": "2187-06-26 11:57:00",
+            "min": 0.03,
+            "max": 0.03,
+            "last": 0.03,
+            "last_time": "2187-06-26 11:57:00",
+            "n_measurements": 1
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Heparin Flush": "5 mL (IV)",
+          "Heparin": "5000 UNIT (SC)",
+          "MetRONIDAZOLE": "500 mg (IV)",
+          "Vancomycin": "1000 mg (IV)",
+          "Potassium Chloride": "80 mEq (PO)",
+          "CefePIME": "2 g (IV)",
+          "CeftriaXONE": "2 gm (IV)",
+          "Digoxin": "0.25 mg (PO/NG)",
+          "Enoxaparin Sodium": "80 mg (SC)",
+          "Metoprolol Succinate XL": "300 mg (PO)",
+          "Insulin": "0 UNIT (SC)"
+        },
+        "discharge_phase_active_medications": {
+          "Diltiazem": "125 mg (IV DRIP)",
+          "Vancomycin": "1000 mg (IV)",
+          "Potassium Chloride": "80 mEq (IV)",
+          "NORepinephrine": "16 mg (IV DRIP)",
+          "Enoxaparin Sodium": "80 mg (SC)",
+          "Insulin": "6 UNIT (SC)",
+          "Vasopressin": "40 UNIT (IV DRIP)",
+          "CefePIME": "2 g (IV)",
+          "MetRONIDAZOLE": "500 mg (IV)",
+          "DOPamine": "400 mg (IV DRIP)",
+          "Sodium Bicarbonate": "150 mEq (IV)",
+          "Heparin Flush": "5 mL (IV)",
+          "PHENYLEPHrine": "60 mg (IV DRIP)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 2,
+          "within_visit_added_vs_first24h": [
+            "DOPamine",
+            "Diltiazem",
+            "NORepinephrine",
+            "PHENYLEPHrine",
+            "Sodium Bicarbonate",
+            "Vasopressin"
+          ],
+          "within_visit_stopped_vs_first24h": [
+            "CeftriaXONE",
+            "Digoxin",
+            "Heparin",
+            "Metoprolol Succinate XL"
+          ],
+          "cross_visit_added_vs_prev_discharge": [
+            "Diltiazem [125 mg (IV DRIP)]",
+            "Vancomycin [1000 mg (IV)]",
+            "Potassium Chloride [80 mEq (IV)]",
+            "NORepinephrine [16 mg (IV DRIP)]",
+            "Vasopressin [40 UNIT (IV DRIP)]",
+            "CefePIME [2 g (IV)]",
+            "MetRONIDAZOLE [500 mg (IV)]",
+            "DOPamine [400 mg (IV DRIP)]",
+            "Sodium Bicarbonate [150 mEq (IV)]",
+            "PHENYLEPHrine [60 mg (IV DRIP)]"
+          ],
+          "cross_visit_stopped_vs_prev_discharge": [
+            "Digoxin [0.25 mg (PO/NG)]",
+            "Albuterol 0.083% Neb Soln [1 NEB (IH)]",
+            "Ipratropium-Albuterol Neb [1 NEB (NEB)]",
+            "Metoprolol Tartrate [75 mg (PO/NG)]",
+            "Verapamil [40 mg (PO)]",
+            "Furosemide [40 mg (PO/NG)]",
+            "Enoxaparin [80 mg (SC)]",
+            "Metoprolol Succinate XL [300 mg (PO)]"
+          ],
+          "cross_visit_dose_or_route_changed": [
+            "Insulin: 0 UNIT (SC) -> 6 UNIT (SC)"
+          ]
+        }
+      }
+    }
+  ],
+  "inter_visit_outpatient_records": {
+    "outpatient_cxr_count": 3,
+    "outpatient_ecg_count": 15,
+    "outpatient_cxr_samples": [
+      {
+        "study_id": "55823924",
+        "study_time": "2186-10-02 15:23:09",
+        "view_positions": [
+          "PA",
+          "LL"
+        ],
+        "image_paths": [
+          "CXR/files/p11/p11119242/s55823924/08620671-ec15dfd8-7a30b0c5-605b532c-7d958ab3.jpg",
+          "CXR/files/p11/p11119242/s55823924/b2e63947-6f6e46e3-4f798955-0ae2fe4c-0c6ef686.jpg"
+        ],
+        "report_path": "cxr_report/p11/p11119242/s55823924.txt",
+        "chexpert_positive": [],
+        "indication": "___ year old man with crackles on b/l bases, right>left. metastatic pancreatic cancer to lungs. On gemcitabine chemotherapy. low grade temp. decreased BP // r/o pneumonia vs fluid overload. Wet ___ to NP ___",
+        "comparison": "Prior chest radiographs dating back to___.",
+        "findings": "There is a small nodular opacity in the left lower lung suggestive of metastatic disease, better evaluated by the CT chest dated ___, which demonstrated multiple radiographically occult pulmonary metastases.There is no focal consolidation, pleural effusion, pneumothorax, or pulmonary edema. The cardiomediastinal silhouette is within normal limits. The right chest wall port ends at the cavoatrial junction.",
+        "impression": "No evidence of acute cardiopulmonary process. NOTIFICATION: The findings were discussed by Dr. ___ with ___ ___, NP on the telephone on ___ at 3:40 PM, 3 minutes after the discovery of the findings."
+      },
+      {
+        "study_id": "53400355",
+        "study_time": "2186-11-04 13:42:12",
+        "view_positions": [
+          "LATERAL",
+          "PA",
+          "PA"
+        ],
+        "image_paths": [
+          "CXR/files/p11/p11119242/s53400355/427086ee-4110b7c5-1a448d4e-2390e3ea-3481d148.jpg",
+          "CXR/files/p11/p11119242/s53400355/517c3850-2a788add-c9ad2fe3-accae367-4b7f63c3.jpg",
+          "CXR/files/p11/p11119242/s53400355/93748776-e37bbc4a-0183ec33-68eea820-1b5034de.jpg"
+        ],
+        "report_path": "cxr_report/p11/p11119242/s53400355.txt",
+        "chexpert_positive": [
+          "Pleural Effusion"
+        ],
+        "indication": "History of afib, metastatic pancreatic ca, here with 1 day of chest pain. Evaluate for pneumonia or metastatic disease.",
+        "comparison": "Chest radiograph ___ and CT chest ___.",
+        "findings": "No focal consolidation is identified. There is mild atelectasis at the left lung base. Numerous bilateral known pulmonary metastases are better evaluated on previous CT chest. The cardiomediastinal silhouette is normal. There are small bilateral pleural effusions. No pneumothorax is seen. A right chest Port-A-Cath terminates within the right atrium. Surgical clips are seen in the upper abdomen. Osseous structures are grossly intact.",
+        "impression": "1. No focal consolidation. Small bilateral pleural effusions. 2. Numerous known bilateral pulmonary metastases are better evaluated on previous chest CT."
+      },
+      {
+        "study_id": "53181720",
+        "study_time": "2187-04-05 09:05:24",
+        "view_positions": [
+          "LL",
+          "PA",
+          "PA"
+        ],
+        "image_paths": [
+          "CXR/files/p11/p11119242/s53181720/6e82d5db-91a684f2-628548a1-83344283-0ef075ac.jpg",
+          "CXR/files/p11/p11119242/s53181720/9415d193-69a1ce04-e50280d5-16b03248-9b61ec97.jpg",
+          "CXR/files/p11/p11119242/s53181720/ebbbbeac-701531a3-2a8ae49c-c53e10a0-11b8c912.jpg"
+        ],
+        "report_path": "cxr_report/p11/p11119242/s53181720.txt",
+        "chexpert_positive": [
+          "Pleural Effusion"
+        ],
+        "indication": "___ year old man with metastatic pancreatic cancer, SOB, and decreased breath sounds on right base. Please compare to ___ CXR done in ___. // any increase in effusion, signs of infection or fluid overload.",
+        "comparison": "Multiple prior comparisons the most recent done on ___ and chest CT from ___",
+        "findings": "Right-sided Port-A-Cath is stable in position. The cardiomediastinal and hilar contours are within normal limits and stable from the prior exam. Small bilateral pleural effusions are minimally increased from the prior study. Thickening of the horizontal fissure on the right is seen in was consistent with trace fluid within the fissure. There is mild atelectasis involving the right lower lobe. No focal consolidation or pneumothorax is identified. No evidence of pulmonary edema.",
+        "impression": "Small bilateral pleural effusions are minimally increased. No focal consolidation or pneumothorax. No edema."
+      }
+    ],
+    "outpatient_ecg_samples": [
+      {
+        "study_id": "44571703",
+        "ecg_time": "2183-02-23 07:35:00",
+        "waveform_rel_path": "files/p1111/p11119242/s44571703/44571703",
+        "intervals": {
+          "hr_bpm": 89.0,
+          "rr_ms": 674,
+          "pr_ms": null,
+          "qrs_ms": 86,
+          "qt_ms": 350,
+          "qtc_bazett_ms": 426.3,
+          "p_axis_deg": null,
+          "qrs_axis_deg": -19,
+          "t_axis_deg": 50
+        },
+        "machine_reports": [
+          "Atrial fibrillation.",
+          "Abnormal ECG"
+        ]
+      },
+      {
+        "study_id": "43844132",
+        "ecg_time": "2183-02-23 09:33:00",
+        "waveform_rel_path": "files/p1111/p11119242/s43844132/43844132",
+        "intervals": {
+          "hr_bpm": 83.1,
+          "rr_ms": 722,
+          "pr_ms": null,
+          "qrs_ms": 82,
+          "qt_ms": 376,
+          "qtc_bazett_ms": 442.5,
+          "p_axis_deg": null,
+          "qrs_axis_deg": -28,
+          "t_axis_deg": 37
+        },
+        "machine_reports": [
+          "Atrial fibrillation.",
+          "Leftward axis",
+          "Abnormal ECG"
+        ]
+      },
+      {
+        "study_id": "44774667",
+        "ecg_time": "2183-04-13 06:57:00",
+        "waveform_rel_path": "files/p1111/p11119242/s44774667/44774667",
+        "intervals": {
+          "hr_bpm": 89.0,
+          "rr_ms": 674,
+          "pr_ms": null,
+          "qrs_ms": 92,
+          "qt_ms": 364,
+          "qtc_bazett_ms": 443.4,
+          "p_axis_deg": null,
+          "qrs_axis_deg": -25,
+          "t_axis_deg": 43
+        },
+        "machine_reports": [
+          "Atrial fibrillation",
+          "Leftward axis",
+          "ST junctional depression is nonspecific",
+          "Abnormal ECG"
+        ]
+      },
+      {
+        "study_id": "46548156",
+        "ecg_time": "2183-04-13 08:45:00",
+        "waveform_rel_path": "files/p1111/p11119242/s46548156/46548156",
+        "intervals": {
+          "hr_bpm": 62.0,
+          "rr_ms": 967,
+          "pr_ms": 196,
+          "qrs_ms": 90,
+          "qt_ms": 420,
+          "qtc_bazett_ms": 427.1,
+          "p_axis_deg": 58,
+          "qrs_axis_deg": -33,
+          "t_axis_deg": 38
+        },
+        "machine_reports": [
+          "Sinus rhythm",
+          "Left axis deviation",
+          "Borderline ECG"
+        ]
+      },
+      {
+        "study_id": "45126669",
+        "ecg_time": "2186-09-29 12:20:00",
+        "waveform_rel_path": "files/p1111/p11119242/s45126669/45126669",
+        "intervals": {
+          "hr_bpm": 59.1,
+          "rr_ms": 1016,
+          "pr_ms": null,
+          "qrs_ms": 84,
+          "qt_ms": 408,
+          "qtc_bazett_ms": 404.8,
+          "p_axis_deg": null,
+          "qrs_axis_deg": -23,
+          "t_axis_deg": -17
+        },
+        "machine_reports": [
+          "Atrial fibrillation with slow ventricular response",
+          "Leftward axis",
+          "Inferior ST-T changes are nonspecific",
+          "Abnormal ECG"
+        ]
+      },
+      {
+        "study_id": "47088258",
+        "ecg_time": "2186-09-29 12:21:00",
+        "waveform_rel_path": "files/p1111/p11119242/s47088258/47088258",
+        "intervals": {
+          "hr_bpm": 64.0,
+          "rr_ms": 937,
+          "pr_ms": null,
+          "qrs_ms": 80,
+          "qt_ms": 380,
+          "qtc_bazett_ms": 392.6,
+          "p_axis_deg": null,
+          "qrs_axis_deg": -23,
+          "t_axis_deg": -4
+        },
+        "machine_reports": [
+          "Atrial fibrillation",
+          "Leftward axis",
+          "Inferior ST-T changes are nonspecific",
+          "Abnormal ECG"
+        ]
+      }
+    ]
+  }
+}

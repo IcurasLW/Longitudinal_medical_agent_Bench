@@ -1,0 +1,1845 @@
+{
+  "subject_id": 12509843,
+  "data_modules_status": {
+    "ehr_core_hosp_icu": true,
+    "mimic_cxr_images_and_txt_reports": true,
+    "mimic_iv_ecg": true,
+    "mimic_iv_note_discharge_csv": false,
+    "mimic_iv_ed_module": false
+  },
+  "patient_overview": {
+    "gender": "M",
+    "anchor_age": 68,
+    "anchor_year_group": "2011 - 2013",
+    "dod_recorded": false,
+    "total_admissions": 4,
+    "total_icu_stays": 2,
+    "total_cxr_studies_all": 7,
+    "total_cxr_studies_in_visits": 7,
+    "total_ecgs_all": 7,
+    "total_ecgs_in_visits": 7,
+    "primary_archetype": "Heart Failure",
+    "syndrome_tags": [
+      "AFib/Arrhythmia",
+      "CAD/ACS",
+      "CKD/Renal",
+      "Diabetes",
+      "Heart Failure",
+      "Sepsis"
+    ],
+    "recurring_diagnoses_summary": [
+      "Atrial fibrillation (4 visits)",
+      "Unspecified essential hypertension (4 visits)",
+      "Ulcer of heel and midfoot (4 visits)",
+      "Venous (peripheral) insufficiency, unspecified (3 visits)",
+      "Hereditary edema of legs (3 visits)",
+      "Long-term (current) use of insulin (2 visits)",
+      "Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled (2 visits)",
+      "Congestive heart failure, unspecified (2 visits)"
+    ]
+  },
+  "visits": [
+    {
+      "visit_number": 1,
+      "hadm_id": 29318329,
+      "basic_info": {
+        "admittime": "2168-05-24 11:46:00",
+        "dischtime": "2168-05-29 15:19:00",
+        "los_days": 5.15,
+        "days_since_prev_discharge": null,
+        "is_30d_readmission": false,
+        "entered_icu": false,
+        "in_hospital_death": false,
+        "admission_type": "EW EMER.",
+        "admission_location": "EMERGENCY ROOM",
+        "discharge_location": "CHRONIC/LONG TERM ACUTE CARE",
+        "initial_service": "MED",
+        "careunit_trajectory": [
+          "Emergency Department",
+          "Medicine"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2168-05-24 10:32:00",
+          "t_cut": "2168-05-24 12:22:00",
+          "t_cut_hours_from_arrival": 1.83,
+          "t_first_escalation": null,
+          "first_escalation_trigger": null,
+          "task1a_pre_escalation_eligible": true
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": "2168-05-24 10:32:00",
+          "edouttime": "2168-05-24 13:38:00",
+          "ed_boarding_hours": 3.1,
+          "pre_t_cut_cxr_clinical_indication": null
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [],
+        "prior_visit_discharge_medications": {},
+        "pre_t_cut_initial_labs": [
+          {
+            "biomarker": "Creatinine",
+            "charttime": "2168-05-24 11:30:00",
+            "storetime": "2168-05-24 12:22:00",
+            "hours_from_arrival": 1.83,
+            "value": 1.1,
+            "uom": "mg/dL",
+            "flag": "",
+            "ref_range": "0.5-1.2",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "BUN",
+            "charttime": "2168-05-24 11:30:00",
+            "storetime": "2168-05-24 12:22:00",
+            "hours_from_arrival": 1.83,
+            "value": 27.0,
+            "uom": "mg/dL",
+            "flag": "abnormal",
+            "ref_range": "6-20",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "Potassium",
+            "charttime": "2168-05-24 11:30:00",
+            "storetime": "2168-05-24 12:22:00",
+            "hours_from_arrival": 1.83,
+            "value": 4.6,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "3.3-5.1",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "Sodium",
+            "charttime": "2168-05-24 11:30:00",
+            "storetime": "2168-05-24 12:22:00",
+            "hours_from_arrival": 1.83,
+            "value": 135.0,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "133-145",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "charttime": "2168-05-24 11:30:00",
+            "storetime": "2168-05-24 12:22:00",
+            "hours_from_arrival": 1.83,
+            "value": 25.0,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "22-32",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "charttime": "2168-05-24 11:30:00",
+            "storetime": "2168-05-24 12:02:00",
+            "hours_from_arrival": 1.5,
+            "value": 10.8,
+            "uom": "g/dL",
+            "flag": "abnormal",
+            "ref_range": "14-18",
+            "delta_vs_prev_visit_discharge": null
+          },
+          {
+            "biomarker": "WBC",
+            "charttime": "2168-05-24 11:30:00",
+            "storetime": "2168-05-24 12:02:00",
+            "hours_from_arrival": 1.5,
+            "value": 13.7,
+            "uom": "K/uL",
+            "flag": "abnormal",
+            "ref_range": "4-11",
+            "delta_vs_prev_visit_discharge": null
+          }
+        ]
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "55487194",
+            "study_time": "2168-05-25 11:51:37",
+            "hours_from_arrival": 25.33,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "UNK",
+              "LL"
+            ],
+            "image_paths": [
+              "CXR/files/p12/p12509843/s55487194/1cc0320e-4b6e4412-2aa7e0d9-48ded132-ee3ad732.jpg",
+              "CXR/files/p12/p12509843/s55487194/c2040917-82bd2a00-4930cb52-1375f435-a8e7f0a8.jpg"
+            ],
+            "report_path": "cxr_report/p12/p12509843/s55487194.txt",
+            "chexpert_positive": [
+              "Cardiomegaly"
+            ],
+            "indication": "Patient with chronic lower extremity edema, elevated BNP and crackles, question pulmonary edema.",
+            "comparison": "None available.",
+            "findings": "Frontal and lateral chest radiographs were obtained. Lung volumes are extremely low with resulting bronchovascular crowding. The heart is mildly enlarged without pulmonary edema. There is no pleural effusion or pneumothorax.",
+            "impression": "Low lung volumes. Mild cardiomegaly without pulmonary edema."
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "45906615",
+            "ecg_time": "2168-05-24 21:19:00",
+            "hours_from_arrival": 10.78,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1250/p12509843/s45906615/45906615",
+            "intervals": {
+              "hr_bpm": 100.0,
+              "rr_ms": 600,
+              "pr_ms": null,
+              "qrs_ms": 102,
+              "qt_ms": 338,
+              "qtc_bazett_ms": 436.4,
+              "p_axis_deg": null,
+              "qrs_axis_deg": 7,
+              "t_axis_deg": 51
+            },
+            "machine_reports": [
+              "Atrial fibrillation with rapid ventricular response",
+              "Abnormal ECG"
+            ]
+          }
+        ],
+        "icu_stays": []
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "25060",
+            "icd_version": 9,
+            "long_title": "Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled",
+            "syndrome_tags": [
+              "Diabetes"
+            ]
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "6828",
+            "icd_version": 9,
+            "long_title": "Cellulitis and abscess of other specified sites",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "70714",
+            "icd_version": 9,
+            "long_title": "Ulcer of heel and midfoot",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "42731",
+            "icd_version": 9,
+            "long_title": "Atrial fibrillation",
+            "syndrome_tags": [
+              "AFib/Arrhythmia"
+            ]
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "4280",
+            "icd_version": 9,
+            "long_title": "Congestive heart failure, unspecified",
+            "syndrome_tags": [
+              "Heart Failure"
+            ]
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "V8541",
+            "icd_version": 9,
+            "long_title": "Body Mass Index 40.0-44.9, adult",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "6827",
+            "icd_version": 9,
+            "long_title": "Cellulitis and abscess of foot, except toes",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "7078",
+            "icd_version": 9,
+            "long_title": "Chronic ulcer of other specified sites",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "4019",
+            "icd_version": 9,
+            "long_title": "Unspecified essential hypertension",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "0417",
+            "icd_version": 9,
+            "long_title": "Pseudomonas infection in conditions classified elsewhere and of unspecified site",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "chartdate": "2168-05-26",
+            "icd_code": "8344",
+            "long_title": "Other fasciectomy"
+          },
+          {
+            "seq_num": 2,
+            "chartdate": "2168-05-28",
+            "icd_code": "8628",
+            "long_title": "Nonexcisional debridement of wound, infection or burn"
+          },
+          {
+            "seq_num": 3,
+            "chartdate": "2168-05-26",
+            "icd_code": "8628",
+            "long_title": "Nonexcisional debridement of wound, infection or burn"
+          },
+          {
+            "seq_num": 4,
+            "chartdate": "2168-05-28",
+            "icd_code": "3893",
+            "long_title": "Venous catheterization, not elsewhere classified"
+          }
+        ],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "026",
+          "description": "OTHER NERVOUS SYSTEM & RELATED PROCEDURES",
+          "severity": "3",
+          "mortality": "2"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 1.1,
+            "first_time": "2168-05-24 11:30:00",
+            "min": 0.9,
+            "max": 1.1,
+            "last": 0.9,
+            "last_time": "2168-05-29 05:47:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 27.0,
+            "first_time": "2168-05-24 11:30:00",
+            "min": 16.0,
+            "max": 27.0,
+            "last": 16.0,
+            "last_time": "2168-05-29 05:47:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 4.6,
+            "first_time": "2168-05-24 11:30:00",
+            "min": 3.9,
+            "max": 4.6,
+            "last": 4.0,
+            "last_time": "2168-05-29 05:47:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 135.0,
+            "first_time": "2168-05-24 11:30:00",
+            "min": 135.0,
+            "max": 138.0,
+            "last": 136.0,
+            "last_time": "2168-05-29 05:47:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 25.0,
+            "first_time": "2168-05-24 11:30:00",
+            "min": 25.0,
+            "max": 29.0,
+            "last": 29.0,
+            "last_time": "2168-05-29 05:47:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 10.8,
+            "first_time": "2168-05-24 11:30:00",
+            "min": 10.6,
+            "max": 10.9,
+            "last": 10.6,
+            "last_time": "2168-05-29 05:47:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 13.7,
+            "first_time": "2168-05-24 11:30:00",
+            "min": 10.1,
+            "max": 13.7,
+            "last": 10.1,
+            "last_time": "2168-05-29 05:47:00",
+            "n_measurements": 6
+          },
+          {
+            "biomarker": "NT-proBNP",
+            "uom": "pg/mL",
+            "first": 2718.0,
+            "first_time": "2168-05-24 11:30:00",
+            "min": 2718.0,
+            "max": 2718.0,
+            "last": 2718.0,
+            "last_time": "2168-05-24 11:30:00",
+            "n_measurements": 1
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Amlodipine": "10 mg (PO/NG)",
+          "Vancomycin": "1500 mg (IV)",
+          "Heparin": "5000 UNIT (SC)",
+          "MetRONIDAZOLE": "500 mg (IV)",
+          "CefePIME": "2 g (IV)",
+          "Insulin": "0 UNIT (SC)",
+          "Metoprolol Tartrate": "12.5 mg (PO/NG)",
+          "Aspirin": "81 mg (PO/NG)",
+          "Furosemide": "10 mg (IV)"
+        },
+        "discharge_phase_active_medications": {
+          "Vancomycin": "1500 mg (IV)",
+          "MetRONIDAZOLE": "500 mg (IV)",
+          "CefePIME": "2 g (IV)",
+          "Metoprolol Tartrate": "12.5 mg (PO/NG)",
+          "Aspirin": "81 mg (PO/NG)",
+          "Heparin Flush": "2 mL (IV)",
+          "Furosemide": "80 mg (PO/NG)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 0,
+          "within_visit_added_vs_first24h": [
+            "Heparin Flush"
+          ],
+          "within_visit_stopped_vs_first24h": [
+            "Amlodipine",
+            "Heparin",
+            "Insulin"
+          ],
+          "cross_visit_added_vs_prev_discharge": [],
+          "cross_visit_stopped_vs_prev_discharge": [],
+          "cross_visit_dose_or_route_changed": []
+        }
+      }
+    },
+    {
+      "visit_number": 2,
+      "hadm_id": 25317700,
+      "basic_info": {
+        "admittime": "2168-07-12 11:15:00",
+        "dischtime": "2168-07-21 16:31:00",
+        "los_days": 9.22,
+        "days_since_prev_discharge": 43.83,
+        "is_30d_readmission": false,
+        "entered_icu": true,
+        "in_hospital_death": false,
+        "admission_type": "EW EMER.",
+        "admission_location": "EMERGENCY ROOM",
+        "discharge_location": "CHRONIC/LONG TERM ACUTE CARE",
+        "initial_service": "MED",
+        "careunit_trajectory": [
+          "Emergency Department",
+          "Medical/Surgical Intensive Care Unit (MICU/SICU)",
+          "Med/Surg/GYN"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2168-07-12 10:02:00",
+          "t_cut": "2168-07-12 11:32:29",
+          "t_cut_hours_from_arrival": 1.51,
+          "t_first_escalation": "2168-07-12 12:50:00",
+          "first_escalation_trigger": "ICU admission (Medical/Surgical Intensive Care Unit (MICU/SICU))",
+          "task1a_pre_escalation_eligible": true
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": "2168-07-12 10:02:00",
+          "edouttime": "2168-07-12 12:50:00",
+          "ed_boarding_hours": 2.8,
+          "pre_t_cut_cxr_clinical_indication": "Pulmonary edema, followup. AP radiograph of the chest was reviewed in comparison to ___. Heart size and mediastinum are grossly stable. Vascular engorgement is noted, but no overt pulmonary edema is seen. Azygous lobe, anatomical variant is present."
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [
+          "Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled",
+          "Cellulitis and abscess of other specified sites",
+          "Ulcer of heel and midfoot",
+          "Atrial fibrillation",
+          "Congestive heart failure, unspecified",
+          "Body Mass Index 40.0-44.9, adult"
+        ],
+        "prior_visit_discharge_medications": {
+          "Vancomycin": "1500 mg (IV)",
+          "MetRONIDAZOLE": "500 mg (IV)",
+          "CefePIME": "2 g (IV)",
+          "Metoprolol Tartrate": "12.5 mg (PO/NG)",
+          "Aspirin": "81 mg (PO/NG)",
+          "Heparin Flush": "2 mL (IV)",
+          "Furosemide": "80 mg (PO/NG)"
+        },
+        "pre_t_cut_initial_labs": [
+          {
+            "biomarker": "Creatinine",
+            "charttime": "2168-07-12 10:23:00",
+            "storetime": "2168-07-12 11:15:00",
+            "hours_from_arrival": 1.22,
+            "value": 2.0,
+            "uom": "mg/dL",
+            "flag": "abnormal",
+            "ref_range": "0.5-1.2",
+            "delta_vs_prev_visit_discharge": 1.1
+          },
+          {
+            "biomarker": "BUN",
+            "charttime": "2168-07-12 10:23:00",
+            "storetime": "2168-07-12 11:15:00",
+            "hours_from_arrival": 1.22,
+            "value": 70.0,
+            "uom": "mg/dL",
+            "flag": "abnormal",
+            "ref_range": "6-20",
+            "delta_vs_prev_visit_discharge": 54.0
+          },
+          {
+            "biomarker": "Potassium",
+            "charttime": "2168-07-12 10:23:00",
+            "storetime": "2168-07-12 11:15:00",
+            "hours_from_arrival": 1.22,
+            "value": 3.9,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "3.3-5.1",
+            "delta_vs_prev_visit_discharge": -0.1
+          },
+          {
+            "biomarker": "Sodium",
+            "charttime": "2168-07-12 10:23:00",
+            "storetime": "2168-07-12 11:15:00",
+            "hours_from_arrival": 1.22,
+            "value": 131.0,
+            "uom": "mEq/L",
+            "flag": "abnormal",
+            "ref_range": "133-145",
+            "delta_vs_prev_visit_discharge": -5.0
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "charttime": "2168-07-12 10:23:00",
+            "storetime": "2168-07-12 11:15:00",
+            "hours_from_arrival": 1.22,
+            "value": 28.0,
+            "uom": "mEq/L",
+            "flag": "",
+            "ref_range": "22-32",
+            "delta_vs_prev_visit_discharge": -1.0
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "charttime": "2168-07-12 10:23:00",
+            "storetime": "2168-07-12 10:47:00",
+            "hours_from_arrival": 0.75,
+            "value": 9.7,
+            "uom": "g/dL",
+            "flag": "abnormal",
+            "ref_range": "14-18",
+            "delta_vs_prev_visit_discharge": -0.9
+          },
+          {
+            "biomarker": "WBC",
+            "charttime": "2168-07-12 10:23:00",
+            "storetime": "2168-07-12 10:47:00",
+            "hours_from_arrival": 0.75,
+            "value": 14.3,
+            "uom": "K/uL",
+            "flag": "abnormal",
+            "ref_range": "4-11",
+            "delta_vs_prev_visit_discharge": 4.2
+          },
+          {
+            "biomarker": "Lactate",
+            "charttime": "2168-07-12 10:33:00",
+            "storetime": "2168-07-12 10:35:00",
+            "hours_from_arrival": 0.55,
+            "value": 2.1,
+            "uom": "mmol/L",
+            "flag": "abnormal",
+            "ref_range": "0.5-2",
+            "delta_vs_prev_visit_discharge": null
+          }
+        ]
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "57077653",
+            "study_time": "2168-07-12 11:32:29",
+            "hours_from_arrival": 1.51,
+            "is_pre_t_cut_input": true,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p12/p12509843/s57077653/628d2a11-0358d4a6-63e3ee31-9a59a4c6-52c05433.jpg"
+            ],
+            "report_path": "cxr_report/p12/p12509843/s57077653.txt",
+            "chexpert_positive": [
+              "Cardiomegaly(?)",
+              "Enlarged Cardiomediastinum(?)"
+            ],
+            "indication": "Pulmonary edema, followup. AP radiograph of the chest was reviewed in comparison to ___. Heart size and mediastinum are grossly stable. Vascular engorgement is noted, but no overt pulmonary edema is seen. Azygous lobe, anatomical variant is present.",
+            "comparison": "",
+            "findings": "",
+            "impression": ""
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "42847472",
+            "ecg_time": "2168-07-12 10:26:00",
+            "hours_from_arrival": 0.4,
+            "is_pre_t_cut_input": true,
+            "waveform_rel_path": "files/p1250/p12509843/s42847472/42847472",
+            "intervals": {
+              "hr_bpm": 87.1,
+              "rr_ms": 689,
+              "pr_ms": null,
+              "qrs_ms": 108,
+              "qt_ms": 410,
+              "qtc_bazett_ms": 493.9,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -17,
+              "t_axis_deg": 0
+            },
+            "machine_reports": [
+              "Atrial fibrillation",
+              "Inferior and ant/septal T wave changes are nonspecific",
+              "Low QRS voltages in limb leads",
+              "Abnormal ECG"
+            ]
+          },
+          {
+            "study_id": "48906170",
+            "ecg_time": "2168-07-12 10:30:00",
+            "hours_from_arrival": 0.47,
+            "is_pre_t_cut_input": true,
+            "waveform_rel_path": "files/p1250/p12509843/s48906170/48906170",
+            "intervals": {
+              "hr_bpm": 86.1,
+              "rr_ms": 697,
+              "pr_ms": null,
+              "qrs_ms": 110,
+              "qt_ms": 412,
+              "qtc_bazett_ms": 493.5,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -22,
+              "t_axis_deg": -2
+            },
+            "machine_reports": [
+              "Atrial fibrillation",
+              "Leftward axis",
+              "Extensive T wave changes are nonspecific",
+              "Abnormal ECG"
+            ]
+          },
+          {
+            "study_id": "47031985",
+            "ecg_time": "2168-07-12 20:28:00",
+            "hours_from_arrival": 10.43,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1250/p12509843/s47031985/47031985",
+            "intervals": {
+              "hr_bpm": 85.1,
+              "rr_ms": 705,
+              "pr_ms": null,
+              "qrs_ms": 112,
+              "qt_ms": 416,
+              "qtc_bazett_ms": 495.4,
+              "p_axis_deg": null,
+              "qrs_axis_deg": 18,
+              "t_axis_deg": -9
+            },
+            "machine_reports": [
+              "Atrial fibrillation.",
+              "Possible anterior infarct - age undetermined",
+              "Inferior/lateral T wave changes are nonspecific",
+              "Abnormal ECG"
+            ]
+          },
+          {
+            "study_id": "43081732",
+            "ecg_time": "2168-07-13 09:41:00",
+            "hours_from_arrival": 23.65,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1250/p12509843/s43081732/43081732",
+            "intervals": {
+              "hr_bpm": 86.1,
+              "rr_ms": 697,
+              "pr_ms": null,
+              "qrs_ms": 112,
+              "qt_ms": 412,
+              "qtc_bazett_ms": 493.5,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -15,
+              "t_axis_deg": -12
+            },
+            "machine_reports": [
+              "--- Warning: Data quality may affect interpretation ---",
+              "Atrial fibrillation",
+              "Extensive T wave changes are nonspecific",
+              "Low QRS voltages in limb leads",
+              "Abnormal ECG"
+            ]
+          }
+        ],
+        "icu_stays": [
+          {
+            "stay_id": 38133194,
+            "first_careunit": "Medical/Surgical Intensive Care Unit (MICU/SICU)",
+            "last_careunit": "Medical/Surgical Intensive Care Unit (MICU/SICU)",
+            "intime": "2168-07-12 12:50:00",
+            "outtime": "2168-07-14 21:36:02",
+            "los_days": 2.37,
+            "used_vasopressors": true,
+            "vasopressors": [
+              {
+                "agent": "Phenylephrine",
+                "events": 3,
+                "max_rate": 0.5,
+                "rate_uom": "mcg/kg/min"
+              }
+            ],
+            "used_mechanical_ventilation": false,
+            "ventilation_procedures": [],
+            "ventilator_modes": [],
+            "vital_extremes": {
+              "Heart Rate": "min=82.0, max=120.0 bpm",
+              "NIBP SBP": "min=72.0, max=155.0 mmHg",
+              "NIBP MAP": "min=54.0, max=107.0 mmHg",
+              "Respiratory Rate": "min=14.0, max=28.0 /min",
+              "SpO2": "min=91.0, max=100.0 %",
+              "Temp (F)": "min=97.4, max=99.9 F"
+            }
+          }
+        ]
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "03811",
+            "icd_version": 9,
+            "long_title": "Methicillin susceptible Staphylococcus aureus septicemia",
+            "syndrome_tags": [
+              "Sepsis"
+            ]
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "78552",
+            "icd_version": 9,
+            "long_title": "Septic shock",
+            "syndrome_tags": [
+              "Sepsis"
+            ]
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "5849",
+            "icd_version": 9,
+            "long_title": "Acute kidney failure, unspecified",
+            "syndrome_tags": [
+              "CKD/Renal"
+            ]
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "25080",
+            "icd_version": 9,
+            "long_title": "Diabetes with other specified manifestations, type II or unspecified type, not stated as uncontrolled",
+            "syndrome_tags": [
+              "Diabetes"
+            ]
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "41189",
+            "icd_version": 9,
+            "long_title": "Other acute and subacute forms of ischemic heart disease, other",
+            "syndrome_tags": [
+              "CAD/ACS"
+            ]
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "2851",
+            "icd_version": 9,
+            "long_title": "Acute posthemorrhagic anemia",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "73027",
+            "icd_version": 9,
+            "long_title": "Unspecified osteomyelitis, ankle and foot",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "70714",
+            "icd_version": 9,
+            "long_title": "Ulcer of heel and midfoot",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "V8541",
+            "icd_version": 9,
+            "long_title": "Body Mass Index 40.0-44.9, adult",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "2761",
+            "icd_version": 9,
+            "long_title": "Hyposmolality and/or hyponatremia",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "chartdate": "2168-07-13",
+            "icd_code": "7788",
+            "long_title": "Other partial ostectomy, tarsals and metatarsals"
+          },
+          {
+            "seq_num": 2,
+            "chartdate": "2168-07-13",
+            "icd_code": "3897",
+            "long_title": "Central venous catheter placement with guidance"
+          },
+          {
+            "seq_num": 3,
+            "chartdate": "2168-07-20",
+            "icd_code": "8872",
+            "long_title": "Diagnostic ultrasound of heart"
+          }
+        ],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "710",
+          "description": "INFECTIOUS & PARASITIC DISEASES INCLUDING HIV W O.R. PROCEDURE",
+          "severity": "4",
+          "mortality": "4"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 2.0,
+            "first_time": "2168-07-12 10:23:00",
+            "min": 0.9,
+            "max": 2.0,
+            "last": 1.0,
+            "last_time": "2168-07-21 06:15:00",
+            "n_measurements": 11
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 70.0,
+            "first_time": "2168-07-12 10:23:00",
+            "min": 9.0,
+            "max": 72.0,
+            "last": 12.0,
+            "last_time": "2168-07-21 06:15:00",
+            "n_measurements": 11
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 3.9,
+            "first_time": "2168-07-12 10:23:00",
+            "min": 3.3,
+            "max": 4.3,
+            "last": 4.3,
+            "last_time": "2168-07-21 06:15:00",
+            "n_measurements": 10
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 131.0,
+            "first_time": "2168-07-12 10:23:00",
+            "min": 131.0,
+            "max": 141.0,
+            "last": 137.0,
+            "last_time": "2168-07-21 06:15:00",
+            "n_measurements": 10
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 28.0,
+            "first_time": "2168-07-12 10:23:00",
+            "min": 25.0,
+            "max": 30.0,
+            "last": 30.0,
+            "last_time": "2168-07-21 06:15:00",
+            "n_measurements": 10
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 9.7,
+            "first_time": "2168-07-12 10:23:00",
+            "min": 7.4,
+            "max": 11.1,
+            "last": 8.0,
+            "last_time": "2168-07-20 06:31:00",
+            "n_measurements": 9
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 14.3,
+            "first_time": "2168-07-12 10:23:00",
+            "min": 8.9,
+            "max": 19.7,
+            "last": 16.5,
+            "last_time": "2168-07-20 06:31:00",
+            "n_measurements": 9
+          },
+          {
+            "biomarker": "Lactate",
+            "uom": "mmol/L",
+            "first": 2.1,
+            "first_time": "2168-07-12 10:33:00",
+            "min": 1.6,
+            "max": 2.1,
+            "last": 1.6,
+            "last_time": "2168-07-13 18:20:00",
+            "n_measurements": 3
+          },
+          {
+            "biomarker": "Troponin-T",
+            "uom": "ng/mL",
+            "first": 0.12,
+            "first_time": "2168-07-12 10:23:00",
+            "min": 0.12,
+            "max": 0.19,
+            "last": 0.17,
+            "last_time": "2168-07-13 11:23:00",
+            "n_measurements": 5
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Heparin": "5000 UNIT (SC)",
+          "Piperacillin-Tazobactam": "4.5 g (IV)",
+          "Insulin": "0 UNIT (SC)",
+          "Aspirin": "81 mg (PO/NG)",
+          "Vancomycin": "1000 mg (IV)",
+          "Potassium Chloride": "20 mEq (PO)"
+        },
+        "discharge_phase_active_medications": {
+          "Piperacillin-Tazobactam": "4.5 g (IV)",
+          "Lactulose": "15 mL (PO/NG)",
+          "Insulin": "0 UNIT (SC)",
+          "Heparin Flush": "2 mL (IV)",
+          "Heparin": "7500 UNIT (SC)",
+          "Metoprolol Succinate XL": "25 mg (PO)",
+          "Furosemide": "40 mg (PO/NG)",
+          "Vancomycin": "1000 mg (IV)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 189,
+          "within_visit_added_vs_first24h": [
+            "Furosemide",
+            "Heparin Flush",
+            "Lactulose",
+            "Metoprolol Succinate XL"
+          ],
+          "within_visit_stopped_vs_first24h": [
+            "Aspirin",
+            "Potassium Chloride"
+          ],
+          "cross_visit_added_vs_prev_discharge": [
+            "Piperacillin-Tazobactam [4.5 g (IV)]",
+            "Lactulose [15 mL (PO/NG)]",
+            "Insulin [0 UNIT (SC)]",
+            "Heparin [7500 UNIT (SC)]",
+            "Metoprolol Succinate XL [25 mg (PO)]"
+          ],
+          "cross_visit_stopped_vs_prev_discharge": [
+            "MetRONIDAZOLE [500 mg (IV)]",
+            "CefePIME [2 g (IV)]",
+            "Metoprolol Tartrate [12.5 mg (PO/NG)]",
+            "Aspirin [81 mg (PO/NG)]"
+          ],
+          "cross_visit_dose_or_route_changed": [
+            "Furosemide: 80 mg (PO/NG) -> 40 mg (PO/NG)",
+            "Vancomycin: 1500 mg (IV) -> 1000 mg (IV)"
+          ]
+        }
+      }
+    },
+    {
+      "visit_number": 3,
+      "hadm_id": 24606602,
+      "basic_info": {
+        "admittime": "2168-08-02 13:04:00",
+        "dischtime": "2168-08-09 16:12:00",
+        "los_days": 7.13,
+        "days_since_prev_discharge": 11.86,
+        "is_30d_readmission": true,
+        "entered_icu": true,
+        "in_hospital_death": false,
+        "admission_type": "ELECTIVE",
+        "admission_location": "PHYSICIAN REFERRAL",
+        "discharge_location": "CHRONIC/LONG TERM ACUTE CARE",
+        "initial_service": "VSURG",
+        "careunit_trajectory": [
+          "Vascular",
+          "Cardiac Vascular Intensive Care Unit (CVICU)",
+          "Vascular"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2168-08-02 13:04:00",
+          "t_cut": "2168-08-02 19:02:41",
+          "t_cut_hours_from_arrival": 5.98,
+          "t_first_escalation": "2168-08-05 10:16:55",
+          "first_escalation_trigger": "ICU admission (Cardiac Vascular Intensive Care Unit (CVICU))",
+          "task1a_pre_escalation_eligible": true
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": null,
+          "edouttime": null,
+          "ed_boarding_hours": null,
+          "pre_t_cut_cxr_clinical_indication": "PICC line placement."
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [
+          "Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled",
+          "Cellulitis and abscess of other specified sites",
+          "Ulcer of heel and midfoot",
+          "Atrial fibrillation",
+          "Congestive heart failure, unspecified",
+          "Body Mass Index 40.0-44.9, adult",
+          "Methicillin susceptible Staphylococcus aureus septicemia",
+          "Septic shock",
+          "Acute kidney failure, unspecified",
+          "Diabetes with other specified manifestations, type II or unspecified type, not stated as uncontrolled",
+          "Other acute and subacute forms of ischemic heart disease, other",
+          "Acute posthemorrhagic anemia"
+        ],
+        "prior_visit_discharge_medications": {
+          "Piperacillin-Tazobactam": "4.5 g (IV)",
+          "Lactulose": "15 mL (PO/NG)",
+          "Insulin": "0 UNIT (SC)",
+          "Heparin Flush": "2 mL (IV)",
+          "Heparin": "7500 UNIT (SC)",
+          "Metoprolol Succinate XL": "25 mg (PO)",
+          "Furosemide": "40 mg (PO/NG)",
+          "Vancomycin": "1000 mg (IV)"
+        },
+        "pre_t_cut_initial_labs": []
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "54289496",
+            "study_time": "2168-08-02 19:02:41",
+            "hours_from_arrival": 5.98,
+            "is_pre_t_cut_input": true,
+            "view_positions": [
+              "AP",
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p12/p12509843/s54289496/a6bf38e7-5b941e5a-12661069-4e9511c7-e2aa27f7.jpg",
+              "CXR/files/p12/p12509843/s54289496/e0bdebb5-908f2839-8b85d603-a290bdaa-04c7517d.jpg"
+            ],
+            "report_path": "cxr_report/p12/p12509843/s54289496.txt",
+            "chexpert_positive": [
+              "Cardiomegaly",
+              "Support Devices"
+            ],
+            "indication": "PICC line placement.",
+            "comparison": "___. As compared to the previous radiograph, there still is a PICC line on the right in place. The line shows a normal course and can be followed to the level of the lower SVC but not beyond that point, given overlaying anatomical structures. Lateral radiograph could be obtained to clarify precise line position. Moderate cardiomegaly persists. There is no evidence of pneumonia. No pneumothorax. Mild fluid overload.",
+            "findings": "",
+            "impression": ""
+          },
+          {
+            "study_id": "58379197",
+            "study_time": "2168-08-05 12:51:27",
+            "hours_from_arrival": 71.79,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p12/p12509843/s58379197/501736de-bae32e8f-67f60c55-b4c7ba62-009fc31b.jpg"
+            ],
+            "report_path": "cxr_report/p12/p12509843/s58379197.txt",
+            "chexpert_positive": [
+              "Edema",
+              "Support Devices",
+              "Cardiomegaly(?)",
+              "Enlarged Cardiomediastinum(?)"
+            ],
+            "indication": "Postoperative below-knee amputation, reassessment. AP radiograph of the chest was reviewed in comparison to ___. The ET tube tip is 4.3 cm above the carina. The NG tube is in the stomach. Heart size and mediastinum are grossly unchanged. Mild pulmonary edema is noted, slightly progressed since the prior study. There is no evidence of pneumothorax. The right PICC line tip terminates most likely at the level of low SVC.",
+            "comparison": "",
+            "findings": "",
+            "impression": ""
+          },
+          {
+            "study_id": "59323074",
+            "study_time": "2168-08-06 08:05:22",
+            "hours_from_arrival": 91.02,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP",
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p12/p12509843/s59323074/63efbf97-29cf479b-2cae809f-626084cf-1ae41883.jpg",
+              "CXR/files/p12/p12509843/s59323074/b2965bef-eea83fcc-f752f310-ee1b9799-88b91ec5.jpg"
+            ],
+            "report_path": "cxr_report/p12/p12509843/s59323074.txt",
+            "chexpert_positive": [
+              "Atelectasis",
+              "Cardiomegaly",
+              "Lung Opacity",
+              "Pleural Effusion",
+              "Support Devices",
+              "Edema(?)"
+            ],
+            "indication": "The patient is status post massive volume resuscitation. Comparison is made with prior study, ___. Moderate-to-severe cardiomegaly is stable. ET tube is in standard position. NG tube tip is out of view below the diaphragm. Right PICC tip is in the mid SVC. Vascular congestion has improved. Left lower lobe opacities are a combination of small effusion and atelectasis, unchanged from prior study.",
+            "comparison": "",
+            "findings": "",
+            "impression": ""
+          },
+          {
+            "study_id": "52478547",
+            "study_time": "2168-08-06 17:40:54",
+            "hours_from_arrival": 100.62,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p12/p12509843/s52478547/cf9b0828-dc8becef-c849f459-a8fb00f3-fdf5c417.jpg"
+            ],
+            "report_path": "cxr_report/p12/p12509843/s52478547.txt",
+            "chexpert_positive": [
+              "Cardiomegaly",
+              "Support Devices",
+              "Edema(?)"
+            ],
+            "indication": "A ___-year-old man with rapid atrial fibrillation after amputation. History of pulmonary edema.",
+            "comparison": "",
+            "findings": "",
+            "impression": "AP chest compared to ___: Previous pulmonary edema has resolved. The heart is moderately enlarged. Pulmonary vascular congestion is relatively mild. Right PIC line ends in the upper-to-mid SVC. No pleural effusion or pneumothorax."
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "43912610",
+            "ecg_time": "2168-08-06 17:34:00",
+            "hours_from_arrival": 100.5,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1250/p12509843/s43912610/43912610",
+            "intervals": {
+              "hr_bpm": 103.1,
+              "rr_ms": 582,
+              "pr_ms": null,
+              "qrs_ms": 98,
+              "qt_ms": 378,
+              "qtc_bazett_ms": 495.5,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -26,
+              "t_axis_deg": -48
+            },
+            "machine_reports": [
+              "Atrial fibrillation with rapid ventricular response",
+              "Leftward axis",
+              "Possible anterior infarct - age undetermined",
+              "Inferior/lateral T wave changes are nonspecific",
+              "Abnormal ECG"
+            ]
+          }
+        ],
+        "icu_stays": [
+          {
+            "stay_id": 32934021,
+            "first_careunit": "Cardiac Vascular Intensive Care Unit (CVICU)",
+            "last_careunit": "Cardiac Vascular Intensive Care Unit (CVICU)",
+            "intime": "2168-08-05 10:16:55",
+            "outtime": "2168-08-06 16:06:29",
+            "los_days": 1.24,
+            "used_vasopressors": true,
+            "vasopressors": [
+              {
+                "agent": "Phenylephrine",
+                "events": 19,
+                "max_rate": 1.001,
+                "rate_uom": "mcg/kg/min"
+              }
+            ],
+            "used_mechanical_ventilation": true,
+            "ventilation_procedures": [
+              "Invasive Mechanical Ventilation"
+            ],
+            "ventilator_modes": [
+              "CMV/ASSIST/AutoFlow",
+              "CPAP/PSV"
+            ],
+            "vital_extremes": {
+              "Heart Rate": "min=64.0, max=106.0 bpm",
+              "Arterial SBP": "min=77.0, max=144.0 mmHg",
+              "Arterial MAP": "min=51.0, max=93.0 mmHg",
+              "NIBP SBP": "min=108.0, max=108.0 mmHg",
+              "NIBP MAP": "min=67.0, max=67.0 mmHg",
+              "Respiratory Rate": "min=2.0, max=38.0 /min",
+              "SpO2": "min=93.0, max=100.0 %",
+              "Temp (F)": "min=97.5, max=99.1 F",
+              "FiO2": "min=40.0, max=100.0 %",
+              "PEEP": "min=5.0, max=5.0 cmH2O"
+            }
+          }
+        ]
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "25060",
+            "icd_version": 9,
+            "long_title": "Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled",
+            "syndrome_tags": [
+              "Diabetes"
+            ]
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "70714",
+            "icd_version": 9,
+            "long_title": "Ulcer of heel and midfoot",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "V8542",
+            "icd_version": 9,
+            "long_title": "Body Mass Index 45.0-49.9, adult",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "42731",
+            "icd_version": 9,
+            "long_title": "Atrial fibrillation",
+            "syndrome_tags": [
+              "AFib/Arrhythmia"
+            ]
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "99811",
+            "icd_version": 9,
+            "long_title": "Hemorrhage complicating a procedure",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "3572",
+            "icd_version": 9,
+            "long_title": "Polyneuropathy in diabetes",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "4019",
+            "icd_version": 9,
+            "long_title": "Unspecified essential hypertension",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "7570",
+            "icd_version": 9,
+            "long_title": "Hereditary edema of legs",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "27800",
+            "icd_version": 9,
+            "long_title": "Obesity, unspecified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "E8785",
+            "icd_version": 9,
+            "long_title": "Amputation of limb(s) causing abnormal patient reaction, or later complication, without mention of misadventure at time of operation",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "chartdate": "2168-08-05",
+            "icd_code": "8415",
+            "long_title": "Other amputation below knee"
+          }
+        ],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "305",
+          "description": "AMPUTATION OF LOWER LIMB EXCEPT TOES",
+          "severity": "2",
+          "mortality": "1"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 1.0,
+            "first_time": "2168-08-02 21:06:00",
+            "min": 0.7,
+            "max": 1.0,
+            "last": 0.8,
+            "last_time": "2168-08-09 07:45:00",
+            "n_measurements": 10
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 16.0,
+            "first_time": "2168-08-02 21:06:00",
+            "min": 11.0,
+            "max": 17.0,
+            "last": 11.0,
+            "last_time": "2168-08-09 07:45:00",
+            "n_measurements": 10
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 4.2,
+            "first_time": "2168-08-02 21:06:00",
+            "min": 3.6,
+            "max": 4.2,
+            "last": 4.2,
+            "last_time": "2168-08-09 07:45:00",
+            "n_measurements": 19
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 139.0,
+            "first_time": "2168-08-02 21:06:00",
+            "min": 137.0,
+            "max": 141.0,
+            "last": 141.0,
+            "last_time": "2168-08-09 07:45:00",
+            "n_measurements": 10
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 29.0,
+            "first_time": "2168-08-02 21:06:00",
+            "min": 25.0,
+            "max": 30.0,
+            "last": 28.0,
+            "last_time": "2168-08-09 07:45:00",
+            "n_measurements": 10
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 8.0,
+            "first_time": "2168-08-02 21:06:00",
+            "min": 6.5,
+            "max": 9.9,
+            "last": 8.4,
+            "last_time": "2168-08-09 07:45:00",
+            "n_measurements": 17
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 5.7,
+            "first_time": "2168-08-02 21:06:00",
+            "min": 5.3,
+            "max": 11.4,
+            "last": 6.2,
+            "last_time": "2168-08-09 07:45:00",
+            "n_measurements": 11
+          },
+          {
+            "biomarker": "Lactate",
+            "uom": "mmol/L",
+            "first": 1.0,
+            "first_time": "2168-08-05 09:08:00",
+            "min": 1.0,
+            "max": 3.3,
+            "last": 1.4,
+            "last_time": "2168-08-05 22:11:00",
+            "n_measurements": 7
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Heparin": "5000 UNIT (SC)",
+          "Ciprofloxacin HCl": "500 mg (PO/NG)",
+          "MetRONIDAZOLE": "500 mg (PO/NG)",
+          "Vancomycin": "1500 mg (IV)",
+          "Insulin": "0 UNIT (SC)",
+          "Metoprolol Succinate XL": "25 mg (PO)",
+          "Aspirin": "81 mg (PO/NG)",
+          "Lisinopril": "10 mg (PO/NG)",
+          "Furosemide": "40 mg (PO/NG)"
+        },
+        "discharge_phase_active_medications": {
+          "Ciprofloxacin": "400 mg (IV)",
+          "MetRONIDAZOLE": "500 mg (IV)",
+          "Heparin": "5000 UNIT (SC)",
+          "Vancomycin": "1000 mg (IV)",
+          "Heparin Flush": "2 mL (IV)",
+          "Insulin": "0 UNIT (SC)",
+          "CefePIME": "2 g (IV)",
+          "Metoprolol Succinate XL": "25 mg (PO)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 0,
+          "within_visit_added_vs_first24h": [
+            "CefePIME",
+            "Ciprofloxacin",
+            "Heparin Flush"
+          ],
+          "within_visit_stopped_vs_first24h": [
+            "Aspirin",
+            "Ciprofloxacin HCl",
+            "Furosemide",
+            "Lisinopril"
+          ],
+          "cross_visit_added_vs_prev_discharge": [
+            "Ciprofloxacin [400 mg (IV)]",
+            "MetRONIDAZOLE [500 mg (IV)]",
+            "CefePIME [2 g (IV)]"
+          ],
+          "cross_visit_stopped_vs_prev_discharge": [
+            "Piperacillin-Tazobactam [4.5 g (IV)]",
+            "Lactulose [15 mL (PO/NG)]",
+            "Furosemide [40 mg (PO/NG)]"
+          ],
+          "cross_visit_dose_or_route_changed": [
+            "Heparin: 7500 UNIT (SC) -> 5000 UNIT (SC)"
+          ]
+        }
+      }
+    },
+    {
+      "visit_number": 4,
+      "hadm_id": 21735979,
+      "basic_info": {
+        "admittime": "2168-09-19 14:00:00",
+        "dischtime": "2168-09-25 17:30:00",
+        "los_days": 6.15,
+        "days_since_prev_discharge": 40.91,
+        "is_30d_readmission": false,
+        "entered_icu": false,
+        "in_hospital_death": false,
+        "admission_type": "URGENT",
+        "admission_location": "PHYSICIAN REFERRAL",
+        "discharge_location": "REHAB",
+        "initial_service": "VSURG",
+        "careunit_trajectory": [
+          "Vascular"
+        ]
+      },
+      "admission_input_snapshot": {
+        "causal_decision_anchor": {
+          "t_arrival": "2168-09-19 14:00:00",
+          "t_cut": null,
+          "t_cut_hours_from_arrival": null,
+          "t_first_escalation": null,
+          "first_escalation_trigger": null,
+          "task1a_pre_escalation_eligible": false
+        },
+        "ed_pathway": {
+          "ed_module_installed": false,
+          "edregtime": null,
+          "edouttime": null,
+          "ed_boarding_hours": null,
+          "pre_t_cut_cxr_clinical_indication": null
+        },
+        "discharge_note_preadmission_sections": null,
+        "leak_free_prior_history_from_earlier_visits": [
+          "Diabetes with neurological manifestations, type II or unspecified type, not stated as uncontrolled",
+          "Cellulitis and abscess of other specified sites",
+          "Ulcer of heel and midfoot",
+          "Atrial fibrillation",
+          "Congestive heart failure, unspecified",
+          "Body Mass Index 40.0-44.9, adult",
+          "Methicillin susceptible Staphylococcus aureus septicemia",
+          "Septic shock",
+          "Acute kidney failure, unspecified",
+          "Diabetes with other specified manifestations, type II or unspecified type, not stated as uncontrolled",
+          "Other acute and subacute forms of ischemic heart disease, other",
+          "Acute posthemorrhagic anemia"
+        ],
+        "prior_visit_discharge_medications": {
+          "Ciprofloxacin": "400 mg (IV)",
+          "MetRONIDAZOLE": "500 mg (IV)",
+          "Heparin": "5000 UNIT (SC)",
+          "Vancomycin": "1000 mg (IV)",
+          "Heparin Flush": "2 mL (IV)",
+          "Insulin": "0 UNIT (SC)",
+          "CefePIME": "2 g (IV)",
+          "Metoprolol Succinate XL": "25 mg (PO)"
+        },
+        "pre_t_cut_initial_labs": []
+      },
+      "multimodal_records": {
+        "cxr_studies": [
+          {
+            "study_id": "58910770",
+            "study_time": "2168-09-19 21:19:11",
+            "hours_from_arrival": 7.32,
+            "is_pre_t_cut_input": false,
+            "view_positions": [
+              "AP",
+              "AP"
+            ],
+            "image_paths": [
+              "CXR/files/p12/p12509843/s58910770/0d637067-051e4206-a4c49c59-48283f15-b7efae35.jpg",
+              "CXR/files/p12/p12509843/s58910770/89400773-2f19f132-bbd27d94-d1712cff-5f763a4e.jpg"
+            ],
+            "report_path": "cxr_report/p12/p12509843/s58910770.txt",
+            "chexpert_positive": [
+              "Cardiomegaly",
+              "Support Devices"
+            ],
+            "indication": "Chronic non-healing ulcer. Pre-operative radiograph.",
+            "comparison": "___.",
+            "findings": "As compared to the previous radiograph, the right PICC line has been removed. Moderate cardiomegaly persists. No pulmonary edema. No pleural effusions. No pneumonia.",
+            "impression": "As compared to the previous radiograph, the right PICC line has been removed. Moderate cardiomegaly persists. No pulmonary edema. No pleural effusions. No pneumonia."
+          }
+        ],
+        "ecg_studies": [
+          {
+            "study_id": "40388410",
+            "ecg_time": "2168-09-20 05:19:00",
+            "hours_from_arrival": 15.32,
+            "is_pre_t_cut_input": false,
+            "waveform_rel_path": "files/p1250/p12509843/s40388410/40388410",
+            "intervals": {
+              "hr_bpm": 79.1,
+              "rr_ms": 759,
+              "pr_ms": null,
+              "qrs_ms": 108,
+              "qt_ms": 418,
+              "qtc_bazett_ms": 479.8,
+              "p_axis_deg": null,
+              "qrs_axis_deg": -38,
+              "t_axis_deg": 7
+            },
+            "machine_reports": [
+              "Atrial fibrillation with PVC(s)",
+              "Left axis deviation",
+              "Inferior T wave changes are nonspecific",
+              "Abnormal ECG"
+            ]
+          }
+        ],
+        "icu_stays": []
+      },
+      "ground_truth_outcomes": {
+        "top10_diagnoses_icd": [
+          {
+            "seq_num": 1,
+            "icd_code": "99769",
+            "icd_version": 9,
+            "long_title": "Other amputation stump complication",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 2,
+            "icd_code": "70714",
+            "icd_version": 9,
+            "long_title": "Ulcer of heel and midfoot",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 3,
+            "icd_code": "7885",
+            "icd_version": 9,
+            "long_title": "Oliguria and anuria",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 4,
+            "icd_code": "25080",
+            "icd_version": 9,
+            "long_title": "Diabetes with other specified manifestations, type II or unspecified type, not stated as uncontrolled",
+            "syndrome_tags": [
+              "Diabetes"
+            ]
+          },
+          {
+            "seq_num": 5,
+            "icd_code": "42731",
+            "icd_version": 9,
+            "long_title": "Atrial fibrillation",
+            "syndrome_tags": [
+              "AFib/Arrhythmia"
+            ]
+          },
+          {
+            "seq_num": 6,
+            "icd_code": "27800",
+            "icd_version": 9,
+            "long_title": "Obesity, unspecified",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 7,
+            "icd_code": "3569",
+            "icd_version": 9,
+            "long_title": "Unspecified hereditary and idiopathic peripheral neuropathy",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 8,
+            "icd_code": "4019",
+            "icd_version": 9,
+            "long_title": "Unspecified essential hypertension",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 9,
+            "icd_code": "99679",
+            "icd_version": 9,
+            "long_title": "Other complications due to other internal prosthetic device, implant, and graft",
+            "syndrome_tags": []
+          },
+          {
+            "seq_num": 10,
+            "icd_code": "6930",
+            "icd_version": 9,
+            "long_title": "Dermatitis due to drugs and medicines taken internally",
+            "syndrome_tags": []
+          }
+        ],
+        "procedures_icd": [
+          {
+            "seq_num": 1,
+            "chartdate": "2168-09-20",
+            "icd_code": "8669",
+            "long_title": "Other skin graft to other sites"
+          },
+          {
+            "seq_num": 2,
+            "chartdate": "2168-09-20",
+            "icd_code": "8669",
+            "long_title": "Other skin graft to other sites"
+          },
+          {
+            "seq_num": 3,
+            "chartdate": "2168-09-20",
+            "icd_code": "863",
+            "long_title": "Other local excision or destruction of lesion or tissue of skin and subcutaneous tissue"
+          },
+          {
+            "seq_num": 4,
+            "chartdate": "2168-09-20",
+            "icd_code": "8628",
+            "long_title": "Nonexcisional debridement of wound, infection or burn"
+          }
+        ],
+        "drg": {
+          "drg_type": "APR",
+          "drg_code": "312",
+          "description": "SKIN GRAFT, EXCEPT HAND, FOR MUSCULOSKELETAL & CONNECTIVE TISSUE DIAGNOSES",
+          "severity": "2",
+          "mortality": "3"
+        },
+        "discharge_note_outcome_sections": null,
+        "in_stay_organ_biomarker_trajectories": [
+          {
+            "biomarker": "Creatinine",
+            "uom": "mg/dL",
+            "first": 0.9,
+            "first_time": "2168-09-19 21:00:00",
+            "min": 0.9,
+            "max": 0.9,
+            "last": 0.9,
+            "last_time": "2168-09-19 21:00:00",
+            "n_measurements": 1
+          },
+          {
+            "biomarker": "BUN",
+            "uom": "mg/dL",
+            "first": 25.0,
+            "first_time": "2168-09-19 21:00:00",
+            "min": 25.0,
+            "max": 25.0,
+            "last": 25.0,
+            "last_time": "2168-09-19 21:00:00",
+            "n_measurements": 1
+          },
+          {
+            "biomarker": "Potassium",
+            "uom": "mEq/L",
+            "first": 4.3,
+            "first_time": "2168-09-19 21:00:00",
+            "min": 4.3,
+            "max": 4.3,
+            "last": 4.3,
+            "last_time": "2168-09-19 21:00:00",
+            "n_measurements": 1
+          },
+          {
+            "biomarker": "Sodium",
+            "uom": "mEq/L",
+            "first": 137.0,
+            "first_time": "2168-09-19 21:00:00",
+            "min": 137.0,
+            "max": 137.0,
+            "last": 137.0,
+            "last_time": "2168-09-19 21:00:00",
+            "n_measurements": 1
+          },
+          {
+            "biomarker": "Bicarbonate",
+            "uom": "mEq/L",
+            "first": 26.0,
+            "first_time": "2168-09-19 21:00:00",
+            "min": 26.0,
+            "max": 26.0,
+            "last": 26.0,
+            "last_time": "2168-09-19 21:00:00",
+            "n_measurements": 1
+          },
+          {
+            "biomarker": "Hemoglobin",
+            "uom": "g/dL",
+            "first": 11.6,
+            "first_time": "2168-09-19 21:00:00",
+            "min": 11.6,
+            "max": 11.6,
+            "last": 11.6,
+            "last_time": "2168-09-19 21:00:00",
+            "n_measurements": 1
+          },
+          {
+            "biomarker": "WBC",
+            "uom": "K/uL",
+            "first": 8.1,
+            "first_time": "2168-09-19 21:00:00",
+            "min": 8.1,
+            "max": 8.1,
+            "last": 8.1,
+            "last_time": "2168-09-19 21:00:00",
+            "n_measurements": 1
+          }
+        ],
+        "in_hospital_first_24h_orders_post_arrival": {
+          "Ciprofloxacin": "400 mg (IV)",
+          "MetRONIDAZOLE": "500 mg (IV)",
+          "Metoprolol Tartrate": "5 mg (IV)",
+          "Heparin": "5000 UNIT (SC)",
+          "Vancomycin": "1000 mg (IV)",
+          "Sodium Chloride 0.9% Flush": "3 mL (IV)",
+          "OxycoDONE": "5-10 mg (PO/NG)"
+        },
+        "discharge_phase_active_medications": {
+          "Heparin": "5000 UNIT (SC)",
+          "Lisinopril": "10 mg (PO/NG)",
+          "Aspirin": "81 mg (PO/NG)",
+          "Metoprolol Succinate XL": "25 mg (PO)",
+          "Sodium Chloride 0.9% Flush": "3 mL (IV)",
+          "OxycoDONE": "5-10 mg (PO/NG)",
+          "Bisacodyl": "10 mg (PR)",
+          "ClonazePAM": "0.5 mg (PO/NG)",
+          "ALPRAZolam": "0.25 mg (PO/NG)"
+        },
+        "medication_adjustments": {
+          "emar_administered_events_count": 0,
+          "within_visit_added_vs_first24h": [
+            "ALPRAZolam",
+            "Aspirin",
+            "Bisacodyl",
+            "ClonazePAM",
+            "Lisinopril",
+            "Metoprolol Succinate XL"
+          ],
+          "within_visit_stopped_vs_first24h": [
+            "Ciprofloxacin",
+            "MetRONIDAZOLE",
+            "Metoprolol Tartrate",
+            "Vancomycin"
+          ],
+          "cross_visit_added_vs_prev_discharge": [
+            "Lisinopril [10 mg (PO/NG)]",
+            "Aspirin [81 mg (PO/NG)]",
+            "Sodium Chloride 0.9% Flush [3 mL (IV)]",
+            "OxycoDONE [5-10 mg (PO/NG)]",
+            "Bisacodyl [10 mg (PR)]",
+            "ClonazePAM [0.5 mg (PO/NG)]",
+            "ALPRAZolam [0.25 mg (PO/NG)]"
+          ],
+          "cross_visit_stopped_vs_prev_discharge": [
+            "Ciprofloxacin [400 mg (IV)]",
+            "MetRONIDAZOLE [500 mg (IV)]",
+            "Vancomycin [1000 mg (IV)]",
+            "Heparin Flush [2 mL (IV)]",
+            "Insulin [0 UNIT (SC)]",
+            "CefePIME [2 g (IV)]"
+          ],
+          "cross_visit_dose_or_route_changed": []
+        }
+      }
+    }
+  ],
+  "inter_visit_outpatient_records": {
+    "outpatient_cxr_count": 0,
+    "outpatient_ecg_count": 0,
+    "outpatient_cxr_samples": [],
+    "outpatient_ecg_samples": []
+  }
+}

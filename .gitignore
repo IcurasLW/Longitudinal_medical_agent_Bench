@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+artifacts/
+sample_cases/v2/
+qa_v2_pilot/

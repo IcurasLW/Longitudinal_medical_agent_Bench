@@ -201,12 +201,34 @@ def order_key(row):
 
 
 TEMPLATES = {
-    "peak_qtc": "过去哪次住院的肌酐峰值最高？与当次末份有效 ECG 相比，本次首份有效 ECG 的 QTc 更高、更低还是相同？",
-    "icu_cxr": "最近两次既进过 ICU 又拍过胸片的既往住院中，首次进入 ICU 和首份胸片各是哪项在先？分别相隔多少秒？哪次间隔更短？",
-    "nearest": "在有 ECG 的既往住院中，哪次血钾末测最接近本次首测？哪次末份有效 ECG 的 QTc 最接近本次首份有效 ECG 的 QTc？是同一次住院吗？",
-    "beta_count": "既往有几次住院同时有 ECG 和出院前 48 小时的 β 受体阻滞剂医嘱？其中哪几次末份有效 ECG 的心率低于本次首份有效 ECG？",
-    "hemoglobin_claim": "既往血红蛋白首测低于参考下限且有 ECG 的住院中，每次首份有效 ECG 的心率都高于本次首份有效 ECG 吗？若否，请举一次反例。",
-    "peak_cxr": "过去哪次住院的肌酐峰值最高？请分别判断当次末份胸片和本次首份胸片上是否可见胸腔积液。",
+    "peak_qtc": (
+        "Which prior admission had the highest peak creatinine? Compared with the last valid ECG from that admission, "
+        "is the QTc on the first valid ECG of the current admission higher, lower, or equal?"
+    ),
+    "icu_cxr": (
+        "Consider the two most recent prior admissions that had both an ICU stay and a chest X-ray (CXR). "
+        "In each admission, did the first ICU admission or the first CXR occur earlier, what is the absolute time interval "
+        "in seconds between them, and which admission had the shorter interval?"
+    ),
+    "nearest": (
+        "Among prior admissions that have a valid ECG, which admission had the last potassium value closest to the first "
+        "potassium value of the current admission, and which admission had the last valid ECG QTc closest to the first "
+        "valid ECG QTc of the current admission? Are they the same admission?"
+    ),
+    "beta_count": (
+        "How many prior admissions had both an ECG and a Beta_Blockers order within the 48 hours before discharge? "
+        "Among those admissions, which ones had a last valid ECG heart rate lower than the first valid ECG heart rate "
+        "of the current admission?"
+    ),
+    "hemoglobin_claim": (
+        "Consider all prior admissions that had an ECG and a first hemoglobin below the lower reference limit. "
+        "Is it true that the first valid ECG heart rate in every such admission was strictly higher than the first valid "
+        "ECG heart rate of the current admission? If not, provide one counterexample admission."
+    ),
+    "peak_cxr": (
+        "Which prior admission had the highest peak creatinine? Determine whether pleural effusion is present (1) or "
+        "absent (0) on the last CXR of that prior admission and on the first CXR of the current admission."
+    ),
 }
 
 

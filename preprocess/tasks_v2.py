@@ -8,9 +8,9 @@ from .qa_v2 import order_key
 
 
 PHENOTYPES = {
-    "Creatinine": "肌酐高于参考上限",
-    "Hemoglobin": "血红蛋白低于参考下限",
-    "Potassium": "血钾超出参考区间",
+    "Creatinine": "creatinine above the upper reference limit",
+    "Hemoglobin": "hemoglobin below the lower reference limit",
+    "Potassium": "potassium outside the reference interval",
 }
 LAB_UNITS = {"Creatinine": "mg/dL", "Hemoglobin": "g/dL", "Potassium": "mEq/L"}
 COURSES = ("never_observed", "first_observed", "recurrent", "ongoing", "prior_only")

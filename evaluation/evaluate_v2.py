@@ -9,7 +9,7 @@ from pathlib import Path
 from evaluation.evaluate import LabelCounts, average, quotient
 from preprocess.benchmark_rules import DRUGS
 from preprocess.qa_v2 import TEMPLATES
-from preprocess.tasks_v2 import ACTIONS, COURSES, DIRECTIONS, DOSES
+from preprocess.tasks_v2 import ACTIONS, COURSES, DIRECTIONS, DOSES, PHENOTYPES
 from preprocess.tools_v2 import MODES, ToolSession, connect
 
 
@@ -70,17 +70,19 @@ def score_case(key, submission, session):
         return {**result, "rows": rows, "answer": average(r["correct"] for r in rows),
                 "joint": average(r["correct"] and r["evidence"] for r in rows)}
 
-    if task == "task1":
+    if key["kind"] in PHENOTYPES:
         if answer["course"] not in COURSES or answer["direction"] not in (*DIRECTIONS, None):
             raise ValueError("Unknown course or direction")
         correct = answer["course"] == target["course"] and (
             key["direction_masked"] or answer["direction"] == target["direction"])
-        result.update(actual=target["course"], prediction=answer["course"], direction=target["direction"],
+        result.update(subtype="phenotype", modality="structured",
+                      actual=target["course"], prediction=answer["course"], direction=target["direction"],
                       predicted_direction=answer["direction"], last_negative=key["last_negative"],
                       history_changes_answer=target["course"] != key["recent_course"])
     else:
         correct = qa_equal(key, answer)
-        result.update(modality=key["modality"])
+        result.update(subtype="cross_modal_qa",
+                      modality=key.get("modality", "image" if key["kind"] == "peak_cxr" else "structured"))
     proofs = [p for p in key["proofs"] if "counterexample_hadm_id" not in p or
               p["counterexample_hadm_id"] == answer.get("counterexample_hadm_id")]
     cited = set(submission.get("evidence", []))
@@ -109,17 +111,31 @@ def basic(rows):
 
 
 def metrics(results):
-    t1, t2, t3 = (results[k] for k in ("task1", "task2", "task3"))
+    t1, t2 = (results[k] for k in ("task1", "task2"))
+    pheno = [r for r in t1 if r["subtype"] == "phenotype"]
+    qa = [r for r in t1 if r["subtype"] == "cross_modal_qa"]
     drugs = [d for r in t2 for d in r["rows"]]
     absent = [d for d in drugs if d["actual"] == "absent_both"]
     false_positives = sum(d["prediction"] != "absent_both" for d in absent)
     actions = categorical(drugs, "actual", "prediction", ACTIONS)
     return {
-        "task1": {**basic(t1), "course": categorical(t1, "actual", "prediction", COURSES),
-                  "direction": categorical([r for r in t1 if r["direction"]], "direction", "predicted_direction", DIRECTIONS),
-                  "last_two_01": basic([r for r in t1 if r["actual"] in ("first_observed", "recurrent")]),
-                  "last_two_00": basic([r for r in t1 if r["last_negative"] and r["actual"] in ("never_observed", "prior_only")]),
-                  "history_changes_answer": basic([r for r in t1 if r["history_changes_answer"]])},
+        "task1": {
+            **basic(t1),
+            "by_modality": {k: basic([r for r in t1 if r["modality"] == k]) for k in ("structured", "image")},
+            "phenotype": {
+                **basic(pheno),
+                "course": categorical(pheno, "actual", "prediction", COURSES),
+                "direction": categorical([r for r in pheno if r["direction"]], "direction", "predicted_direction", DIRECTIONS),
+                "last_two_01": basic([r for r in pheno if r["actual"] in ("first_observed", "recurrent")]),
+                "last_two_00": basic([r for r in pheno if r["last_negative"] and r["actual"] in ("never_observed", "prior_only")]),
+                "history_changes_answer": basic([r for r in pheno if r["history_changes_answer"]]),
+            },
+            "cross_modal_qa": {
+                **basic(qa),
+                "by_modality": {k: basic([r for r in qa if r["modality"] == k]) for k in ("structured", "image")},
+                "by_kind": {k: basic([r for r in qa if r["kind"] == k]) for k in TEMPLATES},
+            },
+        },
         "task2": {**basic(t2), "actions": actions,
                   "action_macro_f1": average(actions["by_class"][k]["f1"] for k in ACTIONS if k != "absent_both"),
                   "restart_f1": actions["by_class"]["restart"]["f1"],
@@ -127,9 +143,6 @@ def metrics(results):
                   "absent_both": {"n": len(absent), "false_positives": false_positives,
                                   "false_positive_rate": quotient(false_positives, len(absent))},
                   "visible_citation_rate": average(d["evidence"] for d in drugs)},
-        "task3": {**basic(t3),
-                  "by_modality": {k: basic([r for r in t3 if r["modality"] == k]) for k in ("structured", "image")},
-                  "by_kind": {k: basic([r for r in t3 if r["kind"] == k]) for k in TEMPLATES}},
     }
 
 

@@ -9,6 +9,7 @@ from pathlib import Path
 
 from evaluation.evaluate_v2 import cases, score_case
 from .benchmark_rules import timestamp
+from .tasks_v2 import PHENOTYPES
 from .tools_v2 import ToolSession, connect
 
 
@@ -27,7 +28,7 @@ def reference(key):
         return result
     proof = key["proofs"][0]
     result["evidence"] = [group[0] for group in proof["groups"]]
-    if task == "task1":
+    if kind in PHENOTYPES:
         query("labs", name=kind, position="first")
     elif kind in ("peak_qtc", "peak_cxr"):
         query("labs", name="Creatinine", position="max")
@@ -100,7 +101,7 @@ def verify(directory, root):
                     raise ValueError("Alternative citation missing from retrieved records")
             counts[key["task"]] += 1
     audit = json.loads((directory / "audit.json").read_text())
-    if any(counts[t] != sum(audit["counts"].get(t, {}).values()) for t in ("task1", "task2", "task3")):
+    if any(counts[t] != sum(audit["counts"].get(t, {}).values()) for t in ("task1", "task2")):
         raise ValueError("Audit totals differ from exported records")
     return {"verified_cases": len(seen), "by_task": dict(counts), "verified_windows": len(windows)}
 

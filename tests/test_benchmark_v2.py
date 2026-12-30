@@ -142,7 +142,8 @@ class ToolAndScoreTests(unittest.TestCase):
         self.assertFalse(score_case(self.key, pred, self.session())["joint"])
 
     def test_image_requires_open_and_supports_equivalent_proofs(self):
-        key = {**self.prompt, "task": "task3", "kind": "peak_cxr", "modality": "image", "answer": {"ok": True},
+        key = {**self.prompt, "task": "task1", "subtype": "cross_modal_qa", "kind": "peak_cxr", "modality": "image",
+               "answer": {"ok": True},
                "proofs": [{"groups": [["lab:1", "lab:2"], ["cxr:3"]], "open": ["cxr:3"]}]}
         pred = reference(key)
         pred["calls"][1]["args"]["filters"] = {}
@@ -152,7 +153,8 @@ class ToolAndScoreTests(unittest.TestCase):
         self.assertFalse(score_case(key, pred, self.session())["joint"])
 
     def test_counterexample_and_citations_must_match(self):
-        key = {**self.prompt, "task": "task3", "kind": "hemoglobin_claim", "modality": "structured",
+        key = {**self.prompt, "task": "task1", "subtype": "cross_modal_qa", "kind": "hemoglobin_claim",
+               "modality": "structured",
                "answer": {"supported": False, "valid_counterexamples": [1, 2]},
                "proofs": [{"groups": [[f"lab:{i}"]], "counterexample_hadm_id": i} for i in (1, 2)]}
         pred = reference(key)
@@ -167,8 +169,19 @@ class ToolAndScoreTests(unittest.TestCase):
         pred = reference(key)
         pred["answer"]["medications"]["CCB"]["action"] = "stop"
         rows = defaultdict(list)
+        rows["task1"].append(score_case(self.key, reference(self.key), self.session()))
+        qa_key = {**self.prompt, "task": "task1", "subtype": "cross_modal_qa", "kind": "peak_cxr", "modality": "image",
+                  "answer": {"ok": True}, "proofs": [{"groups": [["lab:1"], ["cxr:3"]], "open": ["cxr:3"]}]}
+        qa_pred = reference(qa_key)
+        qa_pred["calls"][1]["args"]["filters"] = {}
+        rows["task1"].append(score_case(qa_key, qa_pred, self.session()))
         rows["task2"].append(score_case(key, pred, self.session()))
-        self.assertEqual(metrics(rows)["task2"]["absent_both"]["false_positives"], 1)
+        report = metrics(rows)
+        self.assertEqual(set(report), {"task1", "task2"})
+        self.assertEqual(report["task1"]["n"], 2)
+        self.assertEqual(report["task1"]["phenotype"]["n"], 1)
+        self.assertEqual(report["task1"]["cross_modal_qa"]["n"], 1)
+        self.assertEqual(report["task2"]["absent_both"]["false_positives"], 1)
         bad = deepcopy(pred)
         del bad["answer"]["medications"]["CCB"]
         with self.assertRaises(ValueError):

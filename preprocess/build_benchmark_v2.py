@@ -1,4 +1,4 @@
-"""Build the three tasks in benchmark_v2.md from the time-indexed MIMIC cohort."""
+"""Build the two tasks in benchmark_v2.md from the time-indexed MIMIC cohort."""
 
 import argparse
 from collections import Counter, defaultdict
@@ -74,9 +74,12 @@ def patient_cases(db, patient, sources, skipped, stats):
             stats["courses"][target["answer"]["course"]] += 1
             stats["history"]["changed"] += target["recent_course"] != target["answer"]["course"]
             stats["history"]["potassium_flip"] += target["direction_masked"]
-            question = (f"判定「{condition}」的历史模式和近期方向。按时间从最早一次已发布住院起，"
-                        "逐次取首测，本次取截点前首测。比较最近两次超出参考界限的距离，并引用关键化验。")
-            yield case("task1", name, question, target, courses=COURSES, directions=[*DIRECTIONS, None])
+            question = (f"Determine the longitudinal course and recent direction for '{condition}'. "
+                        "Use the first measurement from each released prior admission in chronological order and the "
+                        "first pre-cutoff measurement from the current admission. Compare the distance beyond the "
+                        "reference limit between the previous and current admissions, and cite the key lab records.")
+            yield case("task1", name, question, {**target, "subtype": "phenotype", "modality": "structured"},
+                       subtype="phenotype", courses=COURSES, directions=[*DIRECTIONS, None])
 
         target = medication_target(view, visit, covered)
         stats["medication_windows"][target["status"]] += 1
@@ -85,8 +88,11 @@ def patient_cases(db, patient, sources, skipped, stats):
                 stats["actions"][item["action"] or "masked"] += 1
                 stats["doses"][item["dose_direction"] or "not_comparable"] += 1
             stats["history"]["complex_classes"] += len(target["complex_classes"])
-            question = ("预测本次相对上次出院前 48 小时的医嘱变化。按八类药物分别提交动作和可比日剂量方向，"
-                        "增减至少 50% 记为上调或下调，不可比填 null。仅引用截点前的证据。")
+            question = ("Predict the medication regimen changes for the current admission's final 48 hours before "
+                        "discharge relative to the previous admission's final 48 hours before discharge. For each of "
+                        "the eight medication classes, submit the predicted action, comparable daily dose direction "
+                        "(up or down for >=50% change, otherwise within_band, or null if not comparable), and "
+                        "pre-cutoff supporting evidence.")
             yield case("task2", "medications", question, target, drug_classes=list(DRUGS),
                        actions=ACTIONS, dose_directions=[*DOSES, None])
         else:
@@ -94,8 +100,10 @@ def patient_cases(db, patient, sources, skipped, stats):
 
         for prompt, key in qa:
             target = {"answer": key["answer"], "proofs": qa_proofs(key, summaries, choices), "evidence": key["evidence"],
-                      "qa_id": prompt["qa_id"], "modality": "image" if prompt["kind"] == "peak_cxr" else "structured"}
-            yield case("task3", prompt["kind"], prompt["question"], target, qa_id=prompt["qa_id"])
+                      "qa_id": prompt["qa_id"], "subtype": "cross_modal_qa",
+                      "modality": "image" if prompt["kind"] == "peak_cxr" else "structured"}
+            yield case("task1", prompt["kind"], prompt["question"], target,
+                       subtype="cross_modal_qa", qa_id=prompt["qa_id"])
 
 
 def export(cohort, read, root, output):
@@ -116,7 +124,10 @@ def export(cohort, read, root, output):
                 raise ValueError("Timeline does not match the split")
             sources = Sources(patient, read(sid), root, secondary)
             for prompt, key in patient_cases(db, patient, sources, skipped, stats):
-                for group in (prompt["task"], prompt["kind"]):
+                groups = [prompt["task"], prompt["kind"]]
+                if "subtype" in prompt:
+                    groups.append(prompt["subtype"])
+                for group in groups:
                     stats[group][split] += 1
                     subjects[group].add(sid)
                     windows[group].add(prompt["hadm_id"])
@@ -158,7 +169,7 @@ def main():
             report = export(cohort, read, args.data_dir, draft)
         write_json(draft / "verification.json", verify(draft, args.data_dir))
         draft.rename(args.out_dir)
-    print(json.dumps({t: report["counts"].get(t, {}) for t in ("task1", "task2", "task3")}))
+    print(json.dumps({t: report["counts"].get(t, {}) for t in ("task1", "phenotype", "cross_modal_qa", "task2")}))
 
 
 if __name__ == "__main__":

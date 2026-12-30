@@ -1,5 +1,7 @@
 __pycache__/
 .pytest_cache/
+.env
+.env.*
 artifacts/
 sample_cases/v2/
 qa_v2_pilot/

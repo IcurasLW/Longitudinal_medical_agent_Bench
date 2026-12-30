@@ -2,7 +2,8 @@
 """Minimal ReAct / Tool-Calling pilot script for benchmark_v2 using OpenRouter.
 
 Usage:
-    1. Fill in OPENROUTER_API_KEY below (or export OPENROUTER_API_KEY=sk-or-...).
+    1. Put OPENROUTER_API_KEY=sk-or-... in a gitignored `.env` file at the repo root
+       (or export OPENROUTER_API_KEY in your shell).
     2. Run from repo root:
        /home/a1866823/.conda/envs/lang_wm/bin/python -m evaluation.pilot_openrouter_test --limit 3
 """
@@ -26,16 +27,34 @@ from preprocess.tasks_v2 import ACTIONS, COURSES, DIRECTIONS, DOSES, PHENOTYPES
 from preprocess.tools_v2 import MODES, ToolSession, connect
 
 # =============================================================================
-# 1. 手动配置区：把你的 OpenRouter API Key 填在引号里（注意不要把 key 提交到 git）
-#    也可以留空，在命令行通过 `export OPENROUTER_API_KEY="sk-or-..."` 传入
+# 1. Configuration (loads OPENROUTER_API_KEY from environment or repo-root .env)
 # =============================================================================
-OPENROUTER_API_KEY = ""
+REPO_ROOT = Path(__file__).resolve().parent.parent
 # DEFAULT_MODEL = "google/gemma-4-31b-it:free"
 DEFAULT_MODEL = "openrouter/free"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
 DEFAULT_BENCHMARK_DIR = Path("artifacts/benchmark_v2_pilot")
 DEFAULT_DATA_DIR = Path("/home/a1866823/Project/Dataset/MIMIC-IV")
+
+
+def load_api_key(env_name: str = "OPENROUTER_API_KEY") -> str:
+    """Load API key from environment variable, falling back to a local .env file."""
+    if value := os.environ.get(env_name, "").strip():
+        return value
+    for candidate in (Path(".env"), REPO_ROOT / ".env"):
+        if not candidate.is_file():
+            continue
+        for raw_line in candidate.read_text(encoding="utf-8").splitlines():
+            line = raw_line.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            if k.strip() == env_name:
+                val = v.strip().strip("\"'")
+                if val:
+                    return val
+    return ""
 
 
 # =============================================================================
@@ -744,9 +763,9 @@ def main():
     parser.add_argument("--sleep", type=float, default=2.0, help="Seconds to pause between cases to avoid free-tier rate limits.")
     args = parser.parse_args()
 
-    api_key = OPENROUTER_API_KEY.strip() or os.environ.get("OPENROUTER_API_KEY", "").strip()
+    api_key = load_api_key("OPENROUTER_API_KEY")
     if not api_key:
-        raise SystemExit("Please set OPENROUTER_API_KEY at the top of the script or via the OPENROUTER_API_KEY environment variable.")
+        raise SystemExit("Please set OPENROUTER_API_KEY in a local .env file or via the OPENROUTER_API_KEY environment variable.")
 
     all_pairs = list(cases(args.benchmark_dir, args.split))
     selected = select_cases(all_pairs, args.task, args.subtype, args.kind, args.limit)
